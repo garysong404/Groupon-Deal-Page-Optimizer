@@ -1,0 +1,103 @@
+{
+  "deal_slug": "bayride-tours-1",
+  "researched_at": "2026-05-08T21:00:00Z",
+  "_groupon_price_used": 35.0,
+  "_limited_sale_price": 31.5,
+  "_groupon_original_price": 60.0,
+  "direct_booking": {
+    "price_per_person": 30.0,
+    "source_url": "https://www.bayridetours.com/",
+    "notes": "Bayride Tours at 401 Biscayne Boulevard, Downtown Miami. 90-minute sightseeing cruise covering Millionaire's Row, Star Island celebrity homes, Port Miami, Miami Beach skyline, and Brickell waterfront. Multiple daily departure times: weekdays 10:30am–7pm, weekends 10:30am–7:30pm. Tickets for 1 (sold out on Groupon), 2 ($35, limited sale $31.50), and 4 ($69, limited sale $62.10). Promo code MOM drops two-person to $28.35. 'Best Rated' badge, 25,000+ sold, 4.7★.",
+    "booking_friction": "Book on bayridetours.com with 10-digit Groupon code during checkout. Arrive 30 minutes early to guarantee spot. Single-person option currently sold out. Limit 2 per person (up to 2 additional as gifts). Promotional value expires 120 days after purchase."
+  },
+  "competitors": [
+    {
+      "name": "Island Queen Cruises",
+      "city": "Miami, FL",
+      "price_per_person": 30.0,
+      "price_notes": "Millionaire Homes cruise Miami ~$30/person direct",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.groupon.com",
+      "distance_from_subject": "Same Biscayne Blvd dock area",
+      "key_differentiator": "Competitor on Groupon: '90-Min Millionaire Homes Sightseeing Cruise with Mojito Bar on Board' — highlights the bar as a differentiator"
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": null,
+    "google_rating": 4.65,
+    "google_review_count": 19044,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Engaging, funny tour guide",
+      "Great experience for tourists and families",
+      "Easy boarding process, well organized",
+      "Good value for money",
+      "Beautiful scenic views of Miami waterfront"
+    ],
+    "negative_themes": [
+      "Some buyers wished the tour was longer than 90 minutes",
+      "GPS can be confusing — dock is below/behind a restaurant at the Bayside Marketplace"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "Great experience and great price. Guide was engaging and funny. Wished it was longer"
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Our GPS took us through a restaurant and down to the boat dock. The boat was really nice and the tour guide was great. We would take this again to tour the water and city."
+      }
+    ],
+    "review_quotes_negative": []
+  },
+  "deal_value_assessment": {
+    "groupon_price": 35.0,
+    "direct_price": 60.0,
+    "actual_savings_dollars": 25.0,
+    "actual_savings_pct": 41.7,
+    "groupon_displayed_discount": "-48%",
+    "verdict": "good",
+    "verdict_reasoning": "Bayride Tours at 25,000+ sold and 4.7★ is one of Miami's top-performing Groupon boat tour deals. The two-person price ($35 base, $28.35 with MOM) is highly competitive for a 90-minute Miami waterfront experience. The FAQ section on Groupon references sights covering Miami Beach art district, skyline, and celebrity mansions — key selling points not fully elaborated in highlights.",
+    "best_competitor_price": 30.0,
+    "groupon_vs_competitor": "Bayride's two-person Groupon ($35 = $17.50/person) is competitive vs. direct prices ($30/person). With MOM promo ($28.35 for two = $14.18/person), Bayride is among the most affordable Miami sightseeing cruises."
+  },
+  "category_context": {
+    "category": "Boat Tours — Sightseeing Cruise, Miami FL",
+    "typical_price_range": "$25–$45 per person for Miami sightseeing cruises",
+    "typical_groupon_discount": "35–55% off for Miami boat tour deals",
+    "market_position": "Bayride Tours is a top-tier performer in the Miami boat tour category with Best Rated badge and 25,000+ sold. The 90-minute format covers Miami Beach's premier sights. The FAQ schema references sights: celebrity mansions (Star Island), skyline, and art district — but highlights don't specifically name these, missing a key conversion opportunity.",
+    "notes": "The boarding dock location can be confusing (behind/below a restaurant at Bayside Marketplace). A clear arrival tip would reduce friction. No parking at 401 Biscayne Blvd."
+  },
+  "content_gaps": [
+    {
+      "gap": "Key sights not named in highlights — celebrity homes, Star Island, port, Brickell skyline not mentioned",
+      "evidence": "FAQ on page references 'Miami Beach's art district, skyline, and celebrity mansions' but highlights only say 'turquoise waters of Miami Beach... scenic views, historic landmarks, luxury estates, and an artsy atmosphere' — vague descriptions without naming the actual sights buyers want to see.",
+      "impact": "high"
+    },
+    {
+      "gap": "Dock navigation tip not in highlights — GPS directs through a restaurant to reach the boat",
+      "evidence": "Reviewer: 'Our GPS took us through a restaurant and down to the boat dock.' A specific navigation tip (enter via Bayside Marketplace, look for boat dock below street level) would reduce late arrivals.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Promo code MOM drops two-person to $28.35 — not visible in highlights",
+      "evidence": "Promo code MOM applies to 2-person ($28.35) and 4-person ($55.89) options. Not mentioned in highlights. At $14.18 per person, this is a compelling price point.",
+      "impact": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bayride Tours — Groupon Deal",
+      "url": "https://www.groupon.com/deals/bayride-tours-1"
+    },
+    {
+      "title": "Bayride Tours — Official Website",
+      "url": "https://www.bayridetours.com/"
+    }
+  ]
+}

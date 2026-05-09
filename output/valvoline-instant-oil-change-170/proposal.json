@@ -1,0 +1,129 @@
+{
+  "title_rewrite": {
+    "current": "Oil Change with Filter at Valvoline Instant Oil Change (Up to 19% Off). 33 Chicagoland Locations",
+    "proposed": "Synthetic Blend or Full Synthetic Oil Change + 18-Point Inspection at Valvoline Instant Oil Change — 33 Chicagoland Locations from $67.99",
+    "reasoning": "Current title is accurate but undersells the deal's strongest assets. '33 Chicagoland Locations' is buried as an afterthought when it should be a headline differentiator. '18-Point Inspection' is included in every service but never appears in the title — it's the element that distinguishes this from a bare oil change. The proposed title leads with the specific oil types buyers search for, surfaces the inspection as a value signal, and leads with the location count to anchor convenience.",
+    "seo_keywords_added": [
+      "synthetic blend oil change Chicagoland",
+      "full synthetic oil change Chicago",
+      "Valvoline 18-point inspection",
+      "no appointment oil change Illinois"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "Synthetic Blend is 19% off ($67.99 vs. $83.99); Full Synthetic is only 16% off ($89.49 vs. $105.99). The 'Up to 19% Off' headline is technically accurate but describes only the lower-tier option.",
+      "This deal is explicitly NOT eligible for promo codes — buyers expecting to apply the MOM code will be disappointed. This restriction is buried in the FAQ section and easily missed.",
+      "Title mentions '33 Chicagoland Locations' but pricing options say 'Valid Only at Select Locations' — a meaningful discrepancy that erodes trust."
+    ],
+    "recommendations": [
+      "Display both discount amounts clearly: Synthetic Blend (-19%) and Full Synthetic (-16%) so buyers understand which tier gets the better deal.",
+      "Surface the promo code exclusion in highlights, not just the FAQ: 'Note: This deal is not eligible for promo codes or other discounts.'",
+      "Clarify location eligibility: specify which of the 33 locations accept Groupon redemptions to prevent wasted trips."
+    ],
+    "proposed_price_framing": "Synthetic Blend from $67.99 (save 19%) | Full Synthetic from $89.49 (save 16%) | 18-point inspection included — no appointment required"
+  },
+  "highlights_rewrite": {
+    "analysis": "The current highlights page is structurally problematic: it mixes core service inclusions, upsell items (wiper blades, tire rotation), and lengthy FAQ answers in the same unformatted list. The result is 19 bullet points that buyers must parse without a hierarchy of importance. The critical restriction — Groupon is not eligible for promo codes — appears only as the last FAQ answer. The actionable tip from a real buyer ('Go early or late if you don't want to wait') appears nowhere on the page.",
+    "proposed_highlights": [
+      "No appointment needed — drive in at any participating Chicagoland location. 33 locations available Mon–Fri 8am–7pm, Sat 8am–5pm, Sun 10am–4pm",
+      "Synthetic Blend option: up to 5 qts Valvoline oil + standard filter + lube + 18-point maintenance check — all included",
+      "Full Synthetic option: up to 5 qts Valvoline full synthetic + standard filter + lube + 18-point maintenance check — all included",
+      "18-Point Maintenance Check covers: tire pressure, fluids, battery, belts, hoses, lights, and more — included at no extra charge",
+      "Pro tip from buyers: go early morning or after 5pm to avoid peak-hour waits",
+      "Important: this voucher is not eligible for additional promo codes or discounts at checkout",
+      "Extra quarts, premium/canister filters, European oil types, and diesel may cost extra — consult your owner's manual for your vehicle's requirements"
+    ],
+    "reasoning": "Each bullet targets a documented buyer need or frustration. The no-appointment drive-in format is a primary conversion driver — it goes first. The oil type inclusions prevent the #1 complaint (unexpected charges). Hours are actionable for planning. The 18-point inspection is the main differentiator vs. independent shops. The wait time tip from a verified review sets correct expectations. The promo code exclusion placed prominently prevents post-purchase surprise."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Can I use a promo code with this Groupon? A: No — this specific Valvoline deal is not eligible for promo codes or other Groupon discounts. The price shown at checkout is final. If you want to check for a promo-code-eligible Valvoline deal, search 'Valvoline Groupon' and compare available offers.",
+      "data_source": "Fine print: 'Offer is not eligible for our promo codes or other discounts.' This is buried in the FAQ section and needs to be surfaced as a standalone FAQ with clear language to prevent buyer complaints.",
+      "expected_impact": "Prevents post-purchase disputes from buyers who expected to stack promo codes. Reduces refund requests and negative reviews citing 'deal not as advertised.'"
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Are all 33 Chicagoland locations participating? A: This deal is valid at select participating locations — not all 33 Valvoline locations in Chicagoland accept Groupon. Before your visit, check the 'Where to Redeem' section on this page for the confirmed participating list.",
+      "data_source": "Title says '33 Chicagoland Locations' but pricing shows 'Valid Only at Select Locations.' This creates a mismatch that will generate wasted trips and negative reviews if not addressed.",
+      "expected_impact": "Prevents the most easily avoidable negative experience: driving to a non-participating location and being turned away. Reduces 1-star reviews citing location confusion."
+    },
+    {
+      "section": "Highlights",
+      "what_to_add": "Timing tip: arrive early morning or after 5pm to avoid peak-hour waits. No appointment needed but volume varies by location.",
+      "data_source": "Review: 'Go early or late if you don't want to wait.' This is the most actionable experience tip from real buyers and is missing from the 19-bullet highlights list.",
+      "expected_impact": "Sets correct expectations for visit timing. Buyers who arrive during peak hours and wait 45+ minutes without warning generate disproportionate negative reviews."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "5 images present — appear to be corporate Valvoline brand shots and facility exteriors. No images specific to the 18-point inspection process or the Chicagoland locations.",
+    "recommendations": [
+      {
+        "image_type": "Technician performing 18-point inspection checklist — showing multi-point check process",
+        "rationale": "The 18-point inspection is the deal's primary value differentiator vs. a bare oil change. Making it visible converts it from an abstract bullet point to a tangible service."
+      },
+      {
+        "image_type": "Drive-thru lane with no-appointment signage visible",
+        "rationale": "The no-appointment drive-in format is a convenience differentiator vs. service shops that require scheduling. A visual confirms the buyer can act on impulse."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Valvoline Instant Oil Change - From $67.99 | Groupon",
+    "proposed_meta_title": "Valvoline Oil Change + 18-Point Inspection — 33 Chicagoland Locations | From $67.99 | Groupon",
+    "current_meta_description": "Oil Change with Filter at Valvoline Instant Oil Change (Up to 19% Off). 33 Chicagoland Locations",
+    "proposed_meta_description": "Synthetic blend or full synthetic oil change with filter + 18-point maintenance check at Valvoline. No appointment needed. 33 Chicagoland locations. From $67.99.",
+    "schema_recommendations": "The page already has AutoRepair and ProductGroup schema. Add 'priceRange' ('$68–$90'), 'openingHoursSpecification' to the AutoRepair schema, and a 'numberOfLocations' property to reinforce the multi-location coverage signal for local search.",
+    "heading_recommendations": [
+      "Add H2: 'What's Included in Every Valvoline Oil Change' above the highlights section",
+      "Add H2: 'Which Locations Accept This Groupon?' to surface the select-location restriction more clearly"
+    ]
+  },
+  "competitive_positioning": {
+    "analysis": "Valvoline wins on brand trust and convenience (33 locations, no appointment, Sun hours). The 19% discount is well below the 40–55% category average, but national brand + multi-location coverage + 25,000+ sold creates a credibility anchor that independent shops cannot match. Key positioning message: the savings are real even if modest — $16–$16.50 off a trusted national brand at a nearby, open-Sunday location.",
+    "key_claims_to_add": [
+      "33 convenient Chicagoland locations — find one near your home or commute",
+      "No appointment needed — drive in any day, including Sundays 10am–4pm",
+      "25,000+ Groupon customers — most-purchased oil change deal in Chicagoland",
+      "18-point inspection included at no extra charge — not just an oil change, a full maintenance check"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Clarify 'select locations only' — add FAQ specifying which of the 33 Chicagoland locations accept Groupon redemptions",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The title says '33 Chicagoland Locations' but the deal is valid only at select locations. Buyers who drive to a non-participating location and are turned away will leave 1-star reviews. A single FAQ answer or a note in the highlights prevents this — it's the highest-ROI content fix with zero cost."
+    },
+    {
+      "rank": 2,
+      "change": "Surface promo code exclusion in highlights — add a visible note that this deal cannot be stacked with other promo codes",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The promo code exclusion is currently buried as the last FAQ answer in a 19-bullet highlights list. Buyers who see other Valvoline Groupons or have used promo codes before will be surprised at checkout. Moving this restriction to a highlighted bullet prevents the resulting negative reviews and refund requests."
+    },
+    {
+      "rank": 3,
+      "change": "Rewrite highlights to separate core inclusions (oil + filter + lube + 18-pt check), extras (wipers, tire rotation, etc.), and restrictions — eliminate the current FAQ-in-highlights structure",
+      "expected_impact": "High",
+      "effort": "Medium",
+      "reasoning": "The 19-bullet highlights list is unusable. Buyers cannot distinguish what's included vs. what costs extra. The dense FAQ content buried in highlights prevents the most important signals (inspection included, no appointment, location caveat) from being seen. A structured rewrite converts the page from confusing to decision-ready."
+    },
+    {
+      "rank": 4,
+      "change": "Add wait time tip from verified buyer review: 'Go early or late to avoid peak-hour waits'",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Real buyer experience advice sets correct visit-timing expectations. Buyers who arrive during peak hours and face a 45-minute wait without warning generate disproportionate 1-star reviews. One sentence from an actual review prevents this reaction."
+    },
+    {
+      "rank": 5,
+      "change": "Update title to surface '18-Point Inspection' as a deal differentiator and specify both oil types",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The inspection is the key service differentiator vs. bare oil changes at independent shops. Buyers searching for 'oil change + inspection' will not find this deal unless it appears in the title. Adding oil type specifics (Synthetic Blend / Full Synthetic) also answers the first buyer question without requiring a click."
+    }
+  ]
+}

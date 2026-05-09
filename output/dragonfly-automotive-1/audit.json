@@ -1,0 +1,396 @@
+{
+  "url": "https://www.groupon.com/deals/dragonfly-automotive-1?redemptionLocationId=c286a387-0bec-b06a-768a-013d9bd84e4d",
+  "final_url": "https://www.groupon.com/deals/dragonfly-automotive-1?redemptionLocationId=c286a387-0bec-b06a-768a-013d9bd84e4d",
+  "slug": "dragonfly-automotive-1",
+  "scraped_at": "2026-05-08T19:56:17Z",
+  "title": "Up to 35% Off on Oil Change at Dragonfly Automotive",
+  "subtitle": "",
+  "seo_title": "Dragonfly Automotive - From $81.90 - San Diego | Groupon",
+  "deal_url": "https://www.groupon.com/deals/dragonfly-automotive-1",
+  "merchant_name": "Dragonfly Automotive",
+  "merchant_website": "http://www.dragonflyauto.com/welcome.html",
+  "merchant_rating": 4.77,
+  "merchant_review_total": 737,
+  "category_path": [
+    "Local",
+    "Automotive",
+    "Auto Repair",
+    "Oil Change"
+  ],
+  "breadcrumbs": [
+    "local",
+    "automotive",
+    "auto-repair",
+    "oil-change"
+  ],
+  "badges": [
+    "Best Rated",
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": true
+  },
+  "groupon_rating": "4.8",
+  "sold_quantity_message": "1,000+",
+  "pricing_options": [
+    {
+      "id": "90edebe2-29f5-4897-9653-74cc70d36a23",
+      "title": "One Full-Synthetic Oil Change",
+      "deal_price": 91.0,
+      "original_price": 140.0,
+      "discount_pct": 42.0,
+      "discount_label": "-42%",
+      "savings": 49.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2027-05-03T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $9.10 Off Ends 5/8",
+        "price": 81.9,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 73.71,
+      "promo_message": "Extra $8.19 off",
+      "address": "4055 Pacific Hwy, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/dragonfly-automotive-1/confirmation?pledge_id=90edebe2-29f5-4897-9653-74cc70d36a23"
+    },
+    {
+      "id": "7be3638b-4f82-4881-a169-91dc041504ee",
+      "title": "Oil Change with Tire Rotation, Break Inspection, and 40-Point Safety Inspection",
+      "deal_price": 179.0,
+      "original_price": 299.0,
+      "discount_pct": 40.0,
+      "discount_label": "-40%",
+      "savings": 120.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "",
+      "expires_at": "2027-05-03T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "MOM",
+      "promo_price": 143.2,
+      "promo_message": "Extra $35.8 off",
+      "address": "4055 Pacific Hwy, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/dragonfly-automotive-1/confirmation?pledge_id=7be3638b-4f82-4881-a169-91dc041504ee"
+    }
+  ],
+  "highlights": [
+    "What's included: Oil and filter change, vehicle digital inspection, top all fluid, 24-point inspection.",
+    "*Most engine oils and oil filters (0w8 ,0W16 and other new oils not included. Up to $8.00 Oil Filter (specialty filters not included) please call the shop for details.",
+    "Tax and disposal fees not included,",
+    "up to 5qts of oil only,",
+    "SORRY BUT NOT VALID FOR EUROPEANS OR EXOTIC CARS.",
+    "How often should I change my oil? : It depends on your individual car. A safe bet is to refer to the mileage on the windshield sticker from your last oil change.",
+    "What kind of oil should I use? : It all depends on your individual vehicle. Check your owners manual or call the shop before purchasing your voucher to make sure you get the right type.",
+    "tax and oil disposal fees not included"
+  ],
+  "fine_print": [
+    "Redemption & Booking Appointment required, same day appointments accepted.",
+    "Appointment required, same day appointments accepted.",
+    "Inclusions & Limitations Not valid toward taxes.",
+    "Not valid toward taxes.",
+    "Terms & Conditions Limit 1 per person(s), may buy 1 additional as gift(s). Valid only for option purchased. Not valid with other offers or promotions. May be repurchased every 365 days. Limit 1 per visit. All goods or services must be used by the same person.",
+    "Limit 1 per person(s), may buy 1 additional as gift(s).",
+    "Valid only for option purchased.",
+    "Not valid with other offers or promotions.",
+    "May be repurchased every 365 days.",
+    "Limit 1 per visit.",
+    "All goods or services must be used by the same person.",
+    "Legal Disclosures Promotional value expires 360 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+    "Promotional value expires 360 days after purchase. Amount paid never expires.",
+    "Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services.",
+    "Learn about Strike-Through Pricing and Savings"
+  ],
+  "fine_print_raw": "Redemption & Booking Appointment required, same day appointments accepted. Inclusions & Limitations Not valid toward taxes. Terms & Conditions Limit 1 per person(s), may buy 1 additional as gift(s). Valid only for option purchased. Not valid with other offers or promotions. May be repurchased every 365 days. Limit 1 per visit. All goods or services must be used by the same person. Legal Disclosures Promotional value expires 360 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "__ref": "FaqItem:b87dbc4e-871e-4319-b36c-8ba25c0d2318"
+    },
+    {
+      "__ref": "FaqItem:c525e2c7-8bda-4a82-afdd-bbe2ed0a21d9"
+    },
+    {
+      "__ref": "FaqItem:e59ab48f-2aae-408d-a9ce-97e344352194"
+    }
+  ],
+  "reviews": {
+    "total": 737,
+    "rating": "4.8",
+    "distribution": {
+      "_5": {
+        "count": 657,
+        "percentage": 88
+      },
+      "_4": {
+        "count": 41,
+        "percentage": 6
+      },
+      "_3": {
+        "count": 12,
+        "percentage": 2
+      },
+      "_2": {
+        "count": 4,
+        "percentage": 1
+      },
+      "_1": {
+        "count": 23,
+        "percentage": 3
+      }
+    },
+    "samples": [
+      {
+        "id": "05b39cca-3837-11f1-844d-42010ab7caaf",
+        "rating": 5,
+        "text": "Everyone at Dragonfly are very helpful. Bill took care of me to check in and the service was fast! Great people, great deal! I will be back for future service for sure! Thank you Dragonfly Team! Take care. :)",
+        "created_at": "2026-04-14T19:20:39.551Z",
+        "author": "Socorro",
+        "has_media": false
+      },
+      {
+        "id": "9b17911e-1ce3-11f1-b9fc-42010ab7caaf",
+        "rating": 5,
+        "text": "Staff was nice and fast service. Thanks Dragonfly!",
+        "created_at": "2026-03-11T00:45:31.072Z",
+        "author": "Purisima",
+        "has_media": false
+      },
+      {
+        "id": "278554f8-8084-11f0-a3c7-42010ab7ca86",
+        "rating": 5,
+        "text": "Excellent. Making an appointment was easy and customer service was great. The oil change took about 1 1/2 hours. Would recommend.",
+        "created_at": "2025-08-24T00:49:13.576Z",
+        "author": "Jennifer",
+        "has_media": false
+      },
+      {
+        "id": "b9255d4a-35c5-11f0-9daa-42010ab7ca86",
+        "rating": 5,
+        "text": "Friendly professional staff. Good price point. Finished the job within minutes of the estimated completion time.",
+        "created_at": "2025-05-20T21:59:37.980Z",
+        "author": "brian",
+        "has_media": false
+      },
+      {
+        "id": "946dc73a-c41e-11ef-9ad7-42010ab7c6ab",
+        "rating": 5,
+        "text": "…..",
+        "created_at": "2024-12-27T06:48:29.041Z",
+        "author": "pierre",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/iam/qbWoUW9BWP77waUksszq/Ym-2386x1258/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/iam/qbWoUW9BWP77waUksszq/Ym-2386x1258/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/iam/qbWoUW9BWP77waUksszq/Ym-2386x1258/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [
+    {
+      "__typename": "DealVideo",
+      "youtubeId": "wmGbT5sufdM",
+      "thumbnailUrl": "https://img.youtube.com/vi/wmGbT5sufdM/hqdefault.jpg",
+      "url": "https://www.youtube.com/embed/wmGbT5sufdM"
+    }
+  ],
+  "location": {
+    "name": "Middle Town ",
+    "address": "4055 Pacific Hwy, San Diego",
+    "street": "4055 Pacific Hwy",
+    "city": "Middle Town ",
+    "state": "CA",
+    "country": "US",
+    "lat": 32.743861,
+    "lng": -117.190887,
+    "phone": "+16197042280",
+    "website": "http://www.dragonflyauto.com/welcome.html",
+    "google_place_id": "GOChIJN4gJqF9T2YARyQYU2UWTEQw",
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=32.743861,-117.190887",
+    "distance": "1.7K mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "08:00 - 17:00",
+        "openNow": true,
+        "startTime": "2026-05-08T08:00:00-07:00",
+        "endTime": "2026-05-08T17:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 6,
+        "displayTime": "08:00 - 16:00",
+        "openNow": false,
+        "startTime": "2026-05-09T08:00:00-07:00",
+        "endTime": "2026-05-09T16:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 1,
+        "displayTime": "08:00 - 17:00",
+        "openNow": false,
+        "startTime": "2026-05-11T08:00:00-07:00",
+        "endTime": "2026-05-11T17:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 2,
+        "displayTime": "08:00 - 17:00",
+        "openNow": false,
+        "startTime": "2026-05-12T08:00:00-07:00",
+        "endTime": "2026-05-12T17:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 3,
+        "displayTime": "08:00 - 17:00",
+        "openNow": false,
+        "startTime": "2026-05-13T08:00:00-07:00",
+        "endTime": "2026-05-13T17:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 4,
+        "displayTime": "08:00 - 17:00",
+        "openNow": false,
+        "startTime": "2026-05-14T08:00:00-07:00",
+        "endTime": "2026-05-14T17:00:00-07:00"
+      }
+    ],
+    "amenities": []
+  },
+  "urgency": {
+    "text": "10+ viewed today",
+    "count": 10,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [],
+  "ends_at": "2043-02-09T07:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": true,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Dragonfly Automotive - From $81.90 - San Diego | Groupon",
+    "meta_description": "Up to 35% Off on Oil Change at Dragonfly Automotive",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/iam/qbWoUW9BWP77waUksszq/Ym-2386x1258/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/dragonfly-automotive-1",
+    "h1": [
+      "Up to 35% Off on Oil Change at Dragonfly Automotive"
+    ],
+    "h2": [
+      "One Full-Synthetic Oil Change",
+      "Oil Change with Tire Rotation, Break Inspection, and 40-Point Safety Inspection",
+      "Need To Know Info",
+      "Frequently Asked Questions",
+      "About Dragonfly Automotive",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "Redemption & Booking",
+      "Inclusions & Limitations",
+      "Terms & Conditions",
+      "Legal Disclosures",
+      "What type of oil change does Dragonfly Automotive offer with this deal?",
+      "Where is the Oil Change at Dragonfly Automotive located?",
+      "Can customers schedule an appointment online for the Oil Change at Dragonfly Automotive?",
+      "Middle Town",
+      "Discover Ultimate Indoor Climbing Adventures",
+      "CocuSocial Dumpling Class Deals: Make Chinese Dumplings from Scratch",
+      "Sushi Making Class Deals & Discounts for One or Two at CocuSocial",
+      "55-Min Hypnotherapy Session For Deep Relaxation And Focus",
+      "Enhance Your Fitness with DXA Body Scan or RMR Metabolic Health Test",
+      "Up to 20% Off on SAN Airport Parking at Fox Auto Parks",
+      "Parking Near San Diego Airport",
+      "Parking at Congress & Harney Lot",
+      "Up to 53% Off Synthetic Oil Changes with Filter Replacement at Evans Tire & Service Center",
+      "Window Tinting and Ceramic Strip with Lifetime Warranty",
+      "Up to 20% Off on SAN Airport Parking at Fox Auto Parks",
+      "Parking Near San Diego Airport",
+      "Parking at Congress & Harney Lot",
+      "Parking at Hotel Hacienda Garage",
+      "Parking at 2727 Congress St. Lot",
+      "Parking at San Diego Airport Parking SAN",
+      "Up to 29% Off on Oil Change at Midwest Auto Care Inc",
+      "Professional Oil Change, Oil Filter Change and Tire Rotation Services",
+      "Valvoline Instant Oil Change (Up to 28% Off)",
+      "Valvoline Instant Oil Change (Up to 19% Off) - 33 Locations",
+      "Valvoline Instant Oil Change (Up to 19% Off)",
+      "Oil Change at Auto Plus Inc",
+      "Up to 63% Off on Oil Change at Pulse Auto Care",
+      "Oil Change at CCP Automotive",
+      "Explore Wilke Automotive And Marathon Gas for oil change options up to 45% off, featuring comprehensive inspections.",
+      "Synthetic Blend or Full Synthetic Oil Change &Complimenatry Inspection",
+      "Expert Wheel Alignment Services for Two or Four Wheels",
+      "Up to 32% Off on Oil Change at Pro Stop - 10 Minute Oil Change",
+      "Up to 20% Off on Nano-Ceramic Technology at Tint City",
+      "Complete air-conditioning recharge service for your car",
+      "For Balanced Drives: 2-Wheel Alignment at Meineke",
+      "Front and/or Back Brake Pad Replacement",
+      "$39.50 For A Full Synthetic Oil Change (Reg. $79)",
+      "Up to 37% Off on Automotive Window Tinting at Car Guys Chicago",
+      "Professional 4-Wheel Alignment at Meineke - Bolingbrook!",
+      "Get Your Two Front Windows Tinted with Digital Precision Today",
+      "Tire Rotation, Balancing & Comprehensive Vehicle Safety Inspections",
+      "Window Tinting for Truck, Sedan, or SUV – Up to 5 Windows",
+      "Quick and Reliable Windshield Chip Repair Service Available",
+      "Front or Rear Brake Pads with Optional Rotor Replacement at Meineke Addison"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Oil Change & Maintenance",
+      "Auto Repair & Maintenance",
+      "Oil Change"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1736426,
+    "script_count": 158,
+    "stylesheet_count": 3,
+    "image_tag_count": 55,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "AutoRepair",
+      "ProductGroup",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "url": "https://www.groupon.com/deals/auto-paradise-car-wash-detailing-ii-llc-1?redemptionLocationId=e1b103ff-0008-b0e3-68d9-018d440831d7",
+  "final_url": "https://www.groupon.com/deals/auto-paradise-car-wash-detailing-ii-llc-1?redemptionLocationId=e1b103ff-0008-b0e3-68d9-018d440831d7",
+  "slug": "auto-paradise-car-wash-detailing-ii-llc-1",
+  "scraped_at": "2026-05-08T19:57:01Z",
+  "title": "Dive into the Premium Wash Experience with Auto Paradise, offering a range of wash options up to 56% off",
+  "subtitle": "",
+  "seo_title": "Auto Paradise Car Wash & Detailing - From $7.20 | Groupon",
+  "deal_url": "https://www.groupon.com/deals/auto-paradise-car-wash-detailing-ii-llc-1",
+  "merchant_name": "Auto Paradise Car Wash & Detailing",
+  "merchant_website": "https://www.autoparadisewash.com",
+  "merchant_rating": 3.68,
+  "merchant_review_total": 242,
+  "category_path": [
+    "Local",
+    "Automotive",
+    "Auto Cleaning",
+    "Car Wash"
+  ],
+  "breadcrumbs": [
+    "local",
+    "automotive",
+    "auto-cleaning",
+    "car-wash"
+  ],
+  "badges": [
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": false
+  },
+  "groupon_rating": "3.7",
+  "sold_quantity_message": "890+",
+  "pricing_options": [
+    {
+      "id": "0e460f98-f3a8-47b6-a335-1f3c9f59a193",
+      "title": "One Basic Wash Voucher",
+      "deal_price": 8.0,
+      "original_price": 10.0,
+      "discount_pct": 28.0,
+      "discount_label": "-28%",
+      "savings": 2.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "270+",
+      "expires_at": "2027-05-03T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $0.80 Off Ends 5/8",
+        "price": 7.2,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 6.48,
+      "promo_message": "Extra $0.72 off",
+      "address": "7300 South Orange Blossom Trail, Orlando, FL US",
+      "buy_url": "https://www.groupon.com/deals/auto-paradise-car-wash-detailing-ii-llc-1/confirmation?pledge_id=0e460f98-f3a8-47b6-a335-1f3c9f59a193"
+    },
+    {
+      "id": "9425cae2-5741-4252-8b37-533e7b89bc0f",
+      "title": "One Tiki Wash Voucher",
+      "deal_price": 12.0,
+      "original_price": 15.0,
+      "discount_pct": 28.0,
+      "discount_label": "-28%",
+      "savings": 3.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "140+",
+      "expires_at": "2027-05-03T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $1.20 Off Ends 5/8",
+        "price": 10.8,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 9.72,
+      "promo_message": "Extra $1.08 off",
+      "address": "7300 South Orange Blossom Trail, Orlando, FL US",
+      "buy_url": "https://www.groupon.com/deals/auto-paradise-car-wash-detailing-ii-llc-1/confirmation?pledge_id=9425cae2-5741-4252-8b37-533e7b89bc0f"
+    },
+    {
+      "id": "5582539f-8038-48f7-aab7-6894684601b8",
+      "title": "One Oasis Wash",
+      "deal_price": 16.0,
+      "original_price": 20.0,
+      "discount_pct": 28.0,
+      "discount_label": "-28%",
+      "savings": 4.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "120+",
+      "expires_at": "2027-05-03T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $1.60 Off Ends 5/8",
+        "price": 14.4,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 12.96,
+      "promo_message": "Extra $1.44 off",
+      "address": "7300 South Orange Blossom Trail, Orlando, FL US",
+      "buy_url": "https://www.groupon.com/deals/auto-paradise-car-wash-detailing-ii-llc-1/confirmation?pledge_id=5582539f-8038-48f7-aab7-6894684601b8"
+    },
+    {
+      "id": "a1eae1eb-9fd0-4017-925d-8cf3b40c4f31",
+      "title": "One Paradise Wash",
+      "deal_price": 20.0,
+      "original_price": 25.0,
+      "discount_pct": 28.0,
+      "discount_label": "-28%",
+      "savings": 5.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "350+",
+      "expires_at": "2027-05-03T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $2 Off Ends 5/8",
+        "price": 18.0,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 16.2,
+      "promo_message": "Extra $1.8 off",
+      "address": "7300 South Orange Blossom Trail, Orlando, FL US",
+      "buy_url": "https://www.groupon.com/deals/auto-paradise-car-wash-detailing-ii-llc-1/confirmation?pledge_id=a1eae1eb-9fd0-4017-925d-8cf3b40c4f31"
+    }
+  ],
+  "highlights": [
+    "One Basic Wash Voucher: A quick and effective exterior clean.",
+    "One Tiki Wash Voucher: Mid-tier wash with extra shine benefits.",
+    "One Oasis Wash: Enhanced wash with added protective features.",
+    "One Paradise Wash: Comprehensive care including advanced coatings."
+  ],
+  "fine_print": [
+    "Terms & Conditions May be repurchased every 30 days. Limit 2 per booking. Limit 1 per visit. Not valid with other offers or promotions.",
+    "May be repurchased every 30 days.",
+    "Limit 2 per booking.",
+    "Limit 1 per visit.",
+    "Not valid with other offers or promotions.",
+    "Legal Disclosures Promotional value expires 360 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+    "Promotional value expires 360 days after purchase. Amount paid never expires.",
+    "Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services.",
+    "Learn about Strike-Through Pricing and Savings"
+  ],
+  "fine_print_raw": "Terms & Conditions May be repurchased every 30 days. Limit 2 per booking. Limit 1 per visit. Not valid with other offers or promotions. Legal Disclosures Promotional value expires 360 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "__ref": "FaqItem:d4a01cd8-3929-4c79-b6d1-24a362004e9b"
+    },
+    {
+      "__ref": "FaqItem:8d6d898e-0d29-4595-a2fc-6867a5aaaf8f"
+    },
+    {
+      "__ref": "FaqItem:733125ea-9f62-4437-9df8-7c819c127280"
+    },
+    {
+      "__ref": "FaqItem:d6f4b596-bed7-4278-a09e-c23337eb3428"
+    }
+  ],
+  "reviews": {
+    "total": 242,
+    "rating": "3.7",
+    "distribution": {
+      "_5": {
+        "count": 131,
+        "percentage": 54
+      },
+      "_4": {
+        "count": 22,
+        "percentage": 9
+      },
+      "_3": {
+        "count": 23,
+        "percentage": 10
+      },
+      "_2": {
+        "count": 13,
+        "percentage": 5
+      },
+      "_1": {
+        "count": 53,
+        "percentage": 22
+      }
+    },
+    "samples": [
+      {
+        "id": "fb876772-48f3-11f1-9e31-42010ab7ca22",
+        "rating": 5,
+        "text": "Top Notch!",
+        "created_at": "2026-05-06T04:20:48.986Z",
+        "author": "Laura",
+        "has_media": false
+      },
+      {
+        "id": "77f09954-41b1-11f1-9dce-42010ab7caaf",
+        "rating": 5,
+        "text": "Very pleased!",
+        "created_at": "2026-04-26T20:49:50.277Z",
+        "author": "Patsy",
+        "has_media": false
+      },
+      {
+        "id": "f05861f4-2084-11f1-ba0a-42010ab7caaf",
+        "rating": 5,
+        "text": "Efficient and friendly",
+        "created_at": "2026-03-15T15:37:56.561Z",
+        "author": "lorraine",
+        "has_media": false
+      },
+      {
+        "id": "75d5d3e0-15b1-11f1-9c9d-42010ab7caaf",
+        "rating": 5,
+        "text": "Awesome and quick service!!",
+        "created_at": "2026-03-01T20:58:55.583Z",
+        "author": "Ariel",
+        "has_media": false
+      },
+      {
+        "id": "6f91dd6c-beb3-11f0-a826-42010ab7ca0e",
+        "rating": 5,
+        "text": "What a great experience. The staff was ultra friendly and my ride shines!",
+        "created_at": "2025-11-11T04:03:52.903Z",
+        "author": "Laura",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/iam/fTya2eL6Xykk9iRzRbk5/C7-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/iam/fTya2eL6Xykk9iRzRbk5/C7-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/iam/fTya2eL6Xykk9iRzRbk5/C7-2048x1229/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [],
+  "location": {
+    "name": "Orlando",
+    "address": "7300 South Orange Blossom Trail, Orlando",
+    "street": "7300 South Orange Blossom Trail",
+    "city": "Orlando",
+    "state": "FL",
+    "country": "US",
+    "lat": 28.4600787,
+    "lng": -81.39857540000001,
+    "phone": null,
+    "website": "https://www.autoparadisewash.com",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=28.4600787,-81.39857540000001",
+    "distance": "990 mi",
+    "open_hours": [],
+    "amenities": []
+  },
+  "urgency": {
+    "text": "20+ viewed today",
+    "count": 20,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [],
+  "ends_at": "2048-06-06T03:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": false,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Auto Paradise Car Wash & Detailing - From $7.20 | Groupon",
+    "meta_description": "Dive into the Premium Wash Experience with Auto Paradise, offering a range of wash options up to 56% off",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/iam/fTya2eL6Xykk9iRzRbk5/C7-2048x1229/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/auto-paradise-car-wash-detailing-ii-llc-1",
+    "h1": [
+      "Dive into the Premium Wash Experience with Auto Paradise, offering a range of wash options up to 56% off"
+    ],
+    "h2": [
+      "One Basic Wash Voucher",
+      "One Tiki Wash Voucher",
+      "One Oasis Wash",
+      "One Paradise Wash",
+      "Need To Know Info",
+      "Frequently Asked Questions",
+      "About Auto Paradise Car Wash & Detailing",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "Terms & Conditions",
+      "Legal Disclosures",
+      "What wash options are available through Auto Paradise Car Wash & Detailing's Premium Wash Experience?",
+      "Where are the Auto Paradise Car Wash & Detailing locations where this deal can be redeemed?",
+      "What do customers say about the staff at Auto Paradise Car Wash & Detailing?",
+      "Have customers found that the services received at Auto Paradise Car Wash & Detailing matched what was advertised in their package?",
+      "Orlando",
+      "Kissimmee",
+      "Four Ultimate Car Washes at Circle K, Multiple Locations",
+      "Up to 15% Off on Exterior & Interior Detail - Car at Skokie Hand Car Wash",
+      "Interior & Exterior Car Wash or Full Detail for All Vehicle Sizes",
+      "Interior, Exterior, or Full Detailing Package for Medium/Small Vehicle",
+      "Exterior and Interior Detailing Services for All Vehicle Sizes",
+      "Up to 55% Off Ceramic Coating and Auto Detailing at Mr. Kleen",
+      "Up to 37% Off Interior & Exterior Detail at Quiroga Car Washes",
+      "Full Service Detail for Car or Truck/SUV at Precision Auto Detailing",
+      "Signature Winter Interior Detail for Sedan/SUV and Truck",
+      "Up to 55% Off on Toward Mobile Detailing at Automaid cleaning",
+      "Refresh Your Ride with Interior Detailing or Full Service Detailing",
+      "Premium Car Care – Wash, Detail & Shine for All Vehicle Sizes",
+      "Complete air-conditioning recharge service for your car",
+      "Front and/or Back Brake Pad Replacement",
+      "Complete interior and exterior car detailing services",
+      "$39.50 For A Full Synthetic Oil Change (Reg. $79)",
+      "Carrectly's car detailing options Interior Car Detailing Package",
+      "Front or Rear Brake Pads with Optional Rotor Replacement at Meineke Addison",
+      "Exterior and Interior Car Detail at Final Finish (Up to 20% Off)"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Oil Change & Maintenance",
+      "Auto Cleaning",
+      "Car Wash"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1454626,
+    "script_count": 162,
+    "stylesheet_count": 3,
+    "image_tag_count": 37,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "AutomotiveBusiness",
+      "ProductGroup",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
+  }
+}

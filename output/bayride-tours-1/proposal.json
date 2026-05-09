@@ -1,0 +1,98 @@
+{
+  "title_rewrite": {
+    "current": "Miami Beach Cruise Deals & Discounts - 90-Minute Scenic Tours (Up to 48% Off)",
+    "proposed": "90-Minute Miami Sightseeing Cruise — Star Island, Celebrity Homes & Skyline Views (Up to 53% Off)",
+    "reasoning": "Current title says 'scenic tours' with no specifics. Naming the marquee sights — Star Island, celebrity homes, skyline — immediately tells buyers what they'll see and matches how people search. With promo code MOM, two-person drops to $28.35 ($14.18/person vs. $30 direct = 53% off) — a stronger '53% off' claim than the stated 48%.",
+    "seo_keywords_added": [
+      "Miami boat tour celebrity homes",
+      "Star Island cruise Miami",
+      "Miami sightseeing cruise",
+      "Biscayne Bay cruise tour"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "Single-person option (was $18) is currently sold out on Groupon. The two-person option ($35 base, limited sale $31.50) is the entry point. With promo MOM ($28.35 for two = $14.18/person), this beats direct pricing of $30/person — but the promo price is not visible in highlights."
+    ],
+    "recommendations": [
+      "Feature promo code MOM: two-person for $28.35 (was $60 direct = 53% off). Four-person for $55.89 with MOM (was $120 direct = 53% off)."
+    ],
+    "proposed_price_framing": "Two-person $28.35 (code MOM, was $60) | Four-person $55.89 (code MOM, was $120) — save up to 53% per person on Miami's top-rated sightseeing cruise"
+  },
+  "highlights_rewrite": {
+    "analysis": "Current highlights describe the experience well but don't name specific sights. The FAQ on the Groupon page references 'Miami Beach's art district, skyline, and celebrity mansions' — but highlights only say 'luxury estates' and 'artsy atmosphere.' Naming Star Island, Port Miami, and Brickell would significantly improve conversion and SEO relevance.",
+    "proposed_highlights": [
+      "90-minute cruise covering Miami's most iconic waterfront landmarks: Star Island celebrity homes (J.Lo, Shakira, and other A-listers), Port Miami, Miami Beach skyline, Brickell financial district, and the Art Deco district from the water",
+      "Expert tour guide with engaging commentary — reviewers consistently describe the guide as funny, knowledgeable, and entertaining",
+      "Multiple departure times daily: Weekdays 10:30am–7pm | Weekends 10:30am–7:30pm — advance online booking recommended at bayridetours.com",
+      "Arrive 30 minutes before departure to guarantee your spot — check in at the ticket kiosk",
+      "4.7-star Groupon rating across 19,000+ reviews — 'Best Rated' and 'Popular Gift' badges",
+      "Dock navigation: enter via Bayside Marketplace, follow signs down to the boat dock — GPS may route through the restaurant above",
+      "Use promo code MOM — two-person drops to $28.35 (was $60 direct); four-person to $55.89"
+    ],
+    "reasoning": "Each bullet addresses a documented gap: (1) names specific sights buyers search for (Star Island, Brickell, Miami Beach skyline); (2) confirms guide quality with social proof from reviews; (3) adds advance booking recommendation; (4) retains the arrival instruction; (5) surfaces the strong social proof; (6) adds the GPS/dock navigation tip from reviewer feedback; (7) surfaces the MOM promo code."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: What specific sights does the Bayride Tours cruise cover? A: The 90-minute cruise passes Star Island (home to celebrities including Lopez and Shakira), Fisher Island, Port Miami, the Brickell financial district skyline, the Miami Beach Art Deco shoreline, and local luxury yachts and estates. The guide provides commentary on history, architecture, and notable residents throughout.",
+      "data_source": "FAQ section on the Groupon page references 'Miami Beach's art district, skyline, and celebrity mansions' but highlights only say 'luxury estates' and 'artsy atmosphere.' Naming specific sights is the #1 conversion driver for sightseeing boat tours — buyers choose tours based on what they'll see.",
+      "expected_impact": "Directly converts buyers who searched 'Star Island boat tour Miami' or 'celebrity homes cruise Miami' and found this deal but couldn't confirm the specific sights covered."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Where exactly does the boat depart from and how do I find it? A: The boat departs from Bayride Tours' dock at 401 Biscayne Boulevard at Bayside Marketplace. The dock is at water level below the marketplace restaurants — your GPS may route you through the Bubba Gump restaurant or similar — follow signs down to the waterfront dock. Arrive 30 minutes before your departure time to check in at the ticket kiosk.",
+      "data_source": "Reviewer: 'Our GPS took us through a restaurant and down to the boat dock.' The dock location at Bayside Marketplace can be confusing for first-time visitors. A navigation tip in the FAQ prevents late arrivals and missed departures.",
+      "expected_impact": "Prevents the most common pre-experience friction for first-time visitors. Buyers who arrive on time have a better experience and are more likely to leave a 5-star review."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "4 images present — likely showing the boat and Miami skyline views.",
+    "recommendations": [
+      {
+        "image_type": "Aerial or water-level photo showing Star Island mansions from the boat",
+        "rationale": "Celebrity home sightings are the deal's primary draw. A photo of the mansions from the water confirms the experience buyers are purchasing."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Bayride Tours - From $31.50 - Miami | Groupon",
+    "proposed_meta_title": "Miami Sightseeing Cruise — Celebrity Homes, Star Island & Skyline | From $28.35 | Groupon",
+    "current_meta_description": "Miami Beach Cruise Deals & Discounts - 90-Minute Scenic Tours (Up to 48% Off)",
+    "proposed_meta_description": "90-min Miami cruise covering Star Island celebrity homes, Port Miami, Brickell skyline. 4.7 stars, 19,000+ reviews, Best Rated. From $28.35/two with code MOM.",
+    "schema_recommendations": "TouristAttraction and FAQPage schemas present. Add 'touristType' targeting families and sightseers, and 'description' mentioning the specific landmarks covered (Star Island, Coronado, Brickell).",
+    "heading_recommendations": []
+  },
+  "competitive_positioning": {
+    "analysis": "Bayride Tours competes with Island Queen Cruises and Millionaire's Row tours in the Miami sightseeing cruise market. The key differentiator is the Best Rated badge and 19,000+ reviews — no competitor in the Miami boat tour category has comparable review volume at this quality. The guide quality (funny, engaging) is a consistent positive differentiator.",
+    "key_claims_to_add": [
+      "See Star Island celebrity homes, Port Miami, Brickell skyline, and Miami Beach from the water",
+      "4.7 stars across 19,000+ Groupon reviews — Best Rated and Popular Gift in Miami boat tours",
+      "Multiple daily departures on weekdays and weekends — flexible scheduling for tourists",
+      "From $14.18 per person with code MOM — Miami's most affordable premium sightseeing cruise"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Name specific sights in highlights and add FAQ — Star Island, celebrity homes, Port Miami, Brickell skyline",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Buyers searching for Miami sightseeing cruises use specific queries: 'Star Island tour Miami,' 'celebrity homes boat tour,' 'Miami skyline cruise.' The current highlights say 'scenic views' and 'luxury estates' — generic terms that don't match these searches. Naming the specific sights both improves SEO match and converts buyers who want confirmation that their desired sights are covered."
+    },
+    {
+      "rank": 2,
+      "change": "Surface promo code MOM in highlights — two-person drops to $28.35 (53% off $60 direct)",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The MOM promo drops the effective per-person cost to $14.18 for a 90-minute Miami waterfront cruise — a compelling price point that is invisible to buyers who don't expand the pricing tier details. A visible promo code in highlights converts price-sensitive browsers and may push single buyers to purchase the two-person option to access the discount."
+    },
+    {
+      "rank": 3,
+      "change": "Add dock navigation tip to highlights or FAQ — GPS routes through restaurant to waterfront dock",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "A reviewer specifically noted that GPS navigation took them through a restaurant to reach the boat dock. First-time visitors who get lost or arrive late miss their departure and generate frustrated negative reviews. A single FAQ line with the correct navigation approach (enter via Bayside Marketplace, follow signs to waterfront dock) eliminates this preventable friction."
+    }
+  ]
+}

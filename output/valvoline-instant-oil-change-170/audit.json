@@ -1,0 +1,386 @@
+{
+  "url": "https://www.groupon.com/deals/valvoline-instant-oil-change-170?redemptionLocationId=b71c7efb-0008-b2dd-34da-018656dfb209",
+  "final_url": "https://www.groupon.com/deals/valvoline-instant-oil-change-170?redemptionLocationId=b71c7efb-0008-b2dd-34da-018656dfb209",
+  "slug": "valvoline-instant-oil-change-170",
+  "scraped_at": "2026-05-08T19:56:02Z",
+  "title": "Oil Change with Filter at Valvoline Instant Oil Change (Up to 19% Off). 33 Chicagoland Locations",
+  "subtitle": "",
+  "seo_title": "Valvoline Instant Oil Change - From $67.99 | Groupon",
+  "deal_url": "https://www.groupon.com/deals/valvoline-instant-oil-change-170",
+  "merchant_name": "Valvoline Instant Oil Change",
+  "merchant_website": "https://www.vioc.com/",
+  "merchant_rating": 4.59,
+  "merchant_review_total": 4422,
+  "category_path": [
+    "Local",
+    "Automotive",
+    "Auto Repair",
+    "Oil Change"
+  ],
+  "breadcrumbs": [
+    "local",
+    "automotive",
+    "auto-repair",
+    "oil-change"
+  ],
+  "badges": [
+    "Best Rated",
+    "Trending",
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": true,
+    "isTopRatedDeal": true
+  },
+  "groupon_rating": "4.6",
+  "sold_quantity_message": "25,000+",
+  "pricing_options": [
+    {
+      "id": "c10b1142-8635-4a47-8e0f-bc3c857fa19c",
+      "title": "One Synthetic Blend Oil Change (Valid Only at Select Locations)",
+      "deal_price": 67.99,
+      "original_price": 83.99,
+      "discount_pct": 19.0,
+      "discount_label": "-19%",
+      "savings": 16.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "25,000+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "",
+      "promo_price": null,
+      "promo_message": "",
+      "address": "2216 North Mannheim Road, Melrose Park, IL US",
+      "buy_url": "https://www.groupon.com/deals/valvoline-instant-oil-change-170/confirmation?pledge_id=c10b1142-8635-4a47-8e0f-bc3c857fa19c"
+    },
+    {
+      "id": "c1ad619c-6959-4bfd-abc9-714e36ec3a69",
+      "title": "One Full Synthetic Oil Change (Valid Only at Select Locations)",
+      "deal_price": 89.49,
+      "original_price": 105.99,
+      "discount_pct": 16.0,
+      "discount_label": "-16%",
+      "savings": 16.5,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "25,000+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "",
+      "promo_price": null,
+      "promo_message": "",
+      "address": "2216 North Mannheim Road, Melrose Park, IL US",
+      "buy_url": "https://www.groupon.com/deals/valvoline-instant-oil-change-170/confirmation?pledge_id=c1ad619c-6959-4bfd-abc9-714e36ec3a69"
+    }
+  ],
+  "highlights": [
+    "Up to five (5) quarts of quality Valvoline oil (additional quarts extra and diesel quarts may vary).",
+    "Standard Valvoline oil filter (premium or canister filters are an extra charge at time of service)",
+    "Lubrication of chassis components according to your vehicle manufacturer’s specs",
+    "18-Point Maintenance Check",
+    "Sales Tax is not included and may be collected at time of service if applicable",
+    "Extra quarts beyond the five (5) included quarts with this Groupon Voucher are available for purchase at time of service for an additional fee. Consult your owner’s manual to determine the total number of quarts needed for your vehicle.",
+    "Premium or canister filters are available for purchase at time of service for an additional fee.",
+    "European Oil Types are available for an additional fee and are not included in this deal.",
+    "Wiper Blades",
+    "Tire Rotation",
+    "Air Filters",
+    "Cabin Air Filters",
+    "Diesel Fuel Filter",
+    "View their full range of services",
+    "How often should I change my oil? It depends on your individual car. A safe bet is to refer to the mileage on the windshield sticker from your last oil change and/or consult your owner’s manual.",
+    "What kind of oil should I use? It all depends on your individual vehicle. Check your owner's manual or call the store before purchasing your voucher to make sure you get the right type.",
+    "What if I purchased the wrong oil type deal for my vehicle? If you need a different oil type than what you purchased, you can pay the difference between oil types at the time of service OR you can return your Groupon and repurchase the correct oil type.",
+    "How many quarts of oil does the average vehicle need? Most vehicles need between 5 - 8 quarts of oil depending on year, make and model. Check your owner’s manual for exact quarts needed; Valvoline will always provide a recommendation at time of service based on your vehicle needs. This deal is only for five (5) quarts, extra quarts are available for purchase at time of service .",
+    "Does this promotional value expire? Yes, the value expires 90 days after purchase; the amount paid never expires.",
+    "Can I use this discount with other offers? No, this offer is not valid with same service offers/discounts (including fleet); Offer is not eligible for our promo codes or other discounts."
+  ],
+  "fine_print": [],
+  "fine_print_raw": "Promotional value expires 90 days after purchase. Amount paid never expires. Valid only at listed locations. Includes up to five (5) quarts of Valvoline oil (diesel quarts may vary), standard filter (premium or canister filters are extra), lube & maintenance check; additional quarts and European Oils available for a fee. Taxes not included and may be collected at the time of service if applicable; not valid with same service offers/discounts (including fleet); see store for additional details or restrictions; good only at participating locations. No cash or credit back; cash value $0.001. Customers will receive 20% off select preventive maintenance services . MSRP based on national rates; local prices may vary . Valid only for option purchased. Not valid with other offers or promotions. May be repurchased every 365 days. Must use promotional value in 1 visit. Limit 1 per visit. Limit 1 per person. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Offer is not eligible for our promo codes or other discounts. Learn about Strike-Through Pricing and Savings",
+  "faqs": [],
+  "reviews": {
+    "total": 4422,
+    "rating": "4.6",
+    "distribution": {
+      "_5": {
+        "count": 3616,
+        "percentage": 81
+      },
+      "_4": {
+        "count": 350,
+        "percentage": 8
+      },
+      "_3": {
+        "count": 127,
+        "percentage": 3
+      },
+      "_2": {
+        "count": 85,
+        "percentage": 2
+      },
+      "_1": {
+        "count": 244,
+        "percentage": 6
+      }
+    },
+    "samples": [
+      {
+        "id": "2204c91e-4a14-11f1-8caa-42010ab7ca22",
+        "rating": 5,
+        "text": "Wonderful technicians",
+        "created_at": "2026-05-07T14:25:51.332Z",
+        "author": "Racheal",
+        "has_media": false
+      },
+      {
+        "id": "10d36208-49a7-11f1-bba3-42010ab7ca22",
+        "rating": 5,
+        "text": "Great customer service! The guys were so friendly and professional",
+        "created_at": "2026-05-07T03:35:47.510Z",
+        "author": "Linda",
+        "has_media": false
+      },
+      {
+        "id": "b321c45a-496b-11f1-8e8c-42010ab7ca22",
+        "rating": 5,
+        "text": "Nicolas wqs awesome. Total professional.",
+        "created_at": "2026-05-06T18:36:03.073Z",
+        "author": "John",
+        "has_media": false
+      },
+      {
+        "id": "2ab5e9d4-4939-11f1-9607-42010ab7ca22",
+        "rating": 5,
+        "text": "Groupon worked great. I was in and out of there fast. The workers at the Stoughton Rd location in Madison were thorough and professional. I got there around 6pm and there was no line which was a first. Go early or late if you don’t want to wait.",
+        "created_at": "2026-05-06T10:48:50.655Z",
+        "author": "Kathlyn",
+        "has_media": false
+      },
+      {
+        "id": "bf313026-4747-11f1-bb87-42010ab7ca22",
+        "rating": 5,
+        "text": "Took so good care of me! Super quick!",
+        "created_at": "2026-05-03T23:51:05.303Z",
+        "author": "dale",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/deal/sRBhS1YUqxKGFNoU6o6YGT/IMAGE_Valvoline-Instant-Oil-Change-Kansas-City_MO-700x420/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/sRBhS1YUqxKGFNoU6o6YGT/IMAGE_Valvoline-Instant-Oil-Change-Kansas-City_MO-700x420/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/sRBhS1YUqxKGFNoU6o6YGT/IMAGE_Valvoline-Instant-Oil-Change-Kansas-City_MO-700x420/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2EByWi6xFUTXTsFMCVhoGLdpsqJ5/2E-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2EByWi6xFUTXTsFMCVhoGLdpsqJ5/2E-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2EByWi6xFUTXTsFMCVhoGLdpsqJ5/2E-2048x1229/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2yBDYYxwouRxvFD4ioyc98nK1aAn/2y-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2yBDYYxwouRxvFD4ioyc98nK1aAn/2y-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2yBDYYxwouRxvFD4ioyc98nK1aAn/2y-2048x1229/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/dCoyr1wPk1y3oA2vgE6KDL4NN5W/dC-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/dCoyr1wPk1y3oA2vgE6KDL4NN5W/dC-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/dCoyr1wPk1y3oA2vgE6KDL4NN5W/dC-2048x1229/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2ukNafJJhKX91chhTNywfj9mSj14/2u-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2ukNafJJhKX91chhTNywfj9mSj14/2u-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2ukNafJJhKX91chhTNywfj9mSj14/2u-2048x1229/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [
+    {
+      "__typename": "DealVideo",
+      "youtubeId": "sVWUXPSLJ0U",
+      "thumbnailUrl": "https://img.youtube.com/vi/sVWUXPSLJ0U/hqdefault.jpg",
+      "url": "https://www.youtube.com/embed/sVWUXPSLJ0U"
+    }
+  ],
+  "location": {
+    "name": "Melrose Park",
+    "address": "2216 North Mannheim Road, Melrose Park",
+    "street": "2216 North Mannheim Road",
+    "city": "Melrose Park",
+    "state": "IL",
+    "country": "US",
+    "lat": 41.91793180000001,
+    "lng": -87.8845298,
+    "phone": "+18474511771",
+    "website": "https://www.vioc.com/",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=41.91793180000001,-87.8845298",
+    "distance": "14 mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "08:00 - 19:00",
+        "openNow": true,
+        "startTime": "2026-05-08T08:00:00-05:00",
+        "endTime": "2026-05-08T19:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 6,
+        "displayTime": "08:00 - 17:00",
+        "openNow": false,
+        "startTime": "2026-05-09T08:00:00-05:00",
+        "endTime": "2026-05-09T17:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 7,
+        "displayTime": "10:00 - 16:00",
+        "openNow": false,
+        "startTime": "2026-05-10T10:00:00-05:00",
+        "endTime": "2026-05-10T16:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 1,
+        "displayTime": "08:00 - 19:00",
+        "openNow": false,
+        "startTime": "2026-05-11T08:00:00-05:00",
+        "endTime": "2026-05-11T19:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 2,
+        "displayTime": "08:00 - 19:00",
+        "openNow": false,
+        "startTime": "2026-05-12T08:00:00-05:00",
+        "endTime": "2026-05-12T19:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 3,
+        "displayTime": "08:00 - 19:00",
+        "openNow": false,
+        "startTime": "2026-05-13T08:00:00-05:00",
+        "endTime": "2026-05-13T19:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 4,
+        "displayTime": "08:00 - 19:00",
+        "openNow": false,
+        "startTime": "2026-05-14T08:00:00-05:00",
+        "endTime": "2026-05-14T19:00:00-05:00"
+      }
+    ],
+    "amenities": []
+  },
+  "urgency": {
+    "text": "350+ viewed today",
+    "count": 350,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [],
+  "ends_at": "2046-05-18T04:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": true,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Valvoline Instant Oil Change - From $67.99 | Groupon",
+    "meta_description": "Oil Change with Filter at Valvoline Instant Oil Change (Up to 19% Off). 33 Chicagoland Locations",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/deal/sRBhS1YUqxKGFNoU6o6YGT/IMAGE_Valvoline-Instant-Oil-Change-Kansas-City_MO-700x420/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/valvoline-instant-oil-change-170",
+    "h1": [
+      "Oil Change with Filter at Valvoline Instant Oil Change (Up to 19% Off). 33 Chicagoland Locations"
+    ],
+    "h2": [
+      "One Synthetic Blend Oil Change (Valid Only at Select Locations)",
+      "One Full Synthetic Oil Change (Valid Only at Select Locations)",
+      "Need To Know Info",
+      "About Valvoline Instant Oil Change",
+      "Where To Redeem (33)",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Similar deals",
+      "Recommended deals",
+      "More from this merchant"
+    ],
+    "h3": [
+      "Belmont Gardens",
+      "Bucktown",
+      "Des Plaines",
+      "Melrose Park",
+      "Oak Park",
+      "Professional Oil Change, Oil Filter Change and Tire Rotation Services",
+      "Valvoline Instant Oil Change (Up to 19% Off)",
+      "Valvoline Instant Oil Change (Up to 28% Off)",
+      "Up to 29% Off on Oil Change at Midwest Auto Care Inc",
+      "Up to 63% Off on Oil Change at Pulse Auto Care",
+      "Oil Change at Auto Plus Inc",
+      "Explore Wilke Automotive And Marathon Gas for oil change options up to 45% off, featuring comprehensive inspections.",
+      "Synthetic Blend or Full Synthetic Oil Change &Complimenatry Inspection",
+      "Full Synthetic Oil Change, Alignment, or Multi-Point Inspection",
+      "Upgrade to Regular or Full Synthetic Oil Change with Inspection",
+      "Complete air-conditioning recharge service for your car",
+      "Full Synthetic, Synthetic, Conventional Oil change & Oil Filter",
+      "Expert Wheel Alignment Services for Two or Four Wheels",
+      "Up to 20% Off on Nano-Ceramic Technology at Tint City",
+      "For Balanced Drives: 2-Wheel Alignment at Meineke",
+      "Front and/or Back Brake Pad Replacement",
+      "$39.50 For A Full Synthetic Oil Change (Reg. $79)",
+      "Up to 37% Off on Automotive Window Tinting at Car Guys Chicago",
+      "Get Your Two Front Windows Tinted with Digital Precision Today",
+      "Brake pad and rotor replacement for one or two axles",
+      "Save on Transmission Fluid Change or Filter Replacement Labor Only",
+      "Semi-metallic brake and rotor service per axel available",
+      "Window Tinting for Truck, Sedan, or SUV – Up to 5 Windows",
+      "Professional 4-Wheel Alignment at Meineke - Bolingbrook!",
+      "Valvoline Instant Oil Change (Up to 19% Off)"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Oil Change & Maintenance",
+      "Auto Repair & Maintenance",
+      "Oil Change"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1588162,
+    "script_count": 159,
+    "stylesheet_count": 3,
+    "image_tag_count": 44,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "AutoRepair",
+      "ProductGroup",
+      "BreadcrumbList"
+    ]
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "url": "https://www.groupon.com/deals/bayride-tours-1?redemptionLocationId=c4314c72-0ce8-b06a-768b-014f478c69f9",
+  "final_url": "https://www.groupon.com/deals/bayride-tours-1?redemptionLocationId=c4314c72-0ce8-b06a-768b-014f478c69f9",
+  "slug": "bayride-tours-1",
+  "scraped_at": "2026-05-08T19:55:07Z",
+  "title": "Miami Beach Cruise Deals & Discounts - 90-Minute Scenic Tours (Up to 48% Off)",
+  "subtitle": "",
+  "seo_title": "Bayride Tours - From $31.50 - Miami | Groupon",
+  "deal_url": "https://www.groupon.com/deals/bayride-tours-1",
+  "merchant_name": "Bayride Tours",
+  "merchant_website": "https://www.bayridetours.com/",
+  "merchant_rating": 4.65,
+  "merchant_review_total": 19044,
+  "category_path": [
+    "Local",
+    "Things To Do",
+    "Sightseeing And Tours",
+    "Boat Tours"
+  ],
+  "breadcrumbs": [
+    "local",
+    "things-to-do",
+    "sightseeing-and-tours",
+    "boat-tours"
+  ],
+  "badges": [
+    "Best Rated",
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": true
+  },
+  "groupon_rating": "4.7",
+  "sold_quantity_message": "25,000+",
+  "pricing_options": [
+    {
+      "id": "710cad53-b9d7-43d3-b41a-0311011ee9a3",
+      "title": "90-Minute Sightseeing Cruise for Two",
+      "deal_price": 35.0,
+      "original_price": 60.0,
+      "discount_pct": 48.0,
+      "discount_label": "-48%",
+      "savings": 25.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "10,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $3.50 Off Ends 5/8",
+        "price": 31.5,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 28.35,
+      "promo_message": "Extra $3.15 off",
+      "address": "401 Biscayne Boulevard, Miami, FL US",
+      "buy_url": "https://www.groupon.com/deals/bayride-tours-1/confirmation?pledge_id=710cad53-b9d7-43d3-b41a-0311011ee9a3"
+    },
+    {
+      "id": "8337f68f-413a-4be1-bcf7-180d65e1a381",
+      "title": "90-Minute Sightseeing Cruise for Four",
+      "deal_price": 69.0,
+      "original_price": 120.0,
+      "discount_pct": 48.0,
+      "discount_label": "-48%",
+      "savings": 51.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "5,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $6.90 Off Ends 5/8",
+        "price": 62.1,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 55.89,
+      "promo_message": "Extra $6.21 off",
+      "address": "401 Biscayne Boulevard, Miami, FL US",
+      "buy_url": "https://www.groupon.com/deals/bayride-tours-1/confirmation?pledge_id=8337f68f-413a-4be1-bcf7-180d65e1a381"
+    },
+    {
+      "id": "55bff5cd-d842-4ebf-83a3-c7947b9abb74",
+      "title": "90-Minute Sightseeing Cruise for One",
+      "deal_price": 18.0,
+      "original_price": 30.0,
+      "discount_pct": 46.0,
+      "discount_label": "-46%",
+      "savings": 12.0,
+      "currency": "USD",
+      "is_sold_out": true,
+      "sold_quantity_message": "10,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $1.80 Off Ends 5/8",
+        "price": 16.2,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "",
+      "promo_price": null,
+      "promo_message": "",
+      "address": "401 Biscayne Boulevard, Miami, FL US",
+      "buy_url": "https://www.groupon.com/deals/bayride-tours-1/confirmation?pledge_id=55bff5cd-d842-4ebf-83a3-c7947b9abb74"
+    }
+  ],
+  "highlights": [
+    "90-Minute Sightseeing Boat Cruise Deals for One, Two, or Four: Explore the turquoise waters of Miami Beach at discounted prices, blending scenic views, historic landmarks, luxury estates, and an artsy atmosphere.",
+    "Departure Times: Weekends (Fri–Sun): Multiple time slots from 10:30 AM to 7:30 PM Weekdays (Mon–Thu): Multiple time slots from 10:30 AM to 7:00 PM",
+    "Weekends (Fri–Sun): Multiple time slots from 10:30 AM to 7:30 PM",
+    "Weekdays (Mon–Thu): Multiple time slots from 10:30 AM to 7:00 PM",
+    "Arrival Time: Please arrive 30 minutes before your scheduled departure and check in at the ticket kiosk.",
+    "Book Your Discount Cruise: Visit our website, select your desired date and time, and enter your 10-digit Groupon promotional code during checkout to unlock your savings. Book Cruise Deals Now"
+  ],
+  "fine_print": [
+    "Please arrive 30 minutes prior to departure to guarantee spot.",
+    "Limit 2 per person(s), may buy 2 additional as gift(s). Valid only for option purchased.",
+    "Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings"
+  ],
+  "fine_print_raw": "Promotional value expires 120 days after purchase. Amount paid never expires. Please arrive 30 minutes prior to departure to guarantee spot. Limit 2 per person(s), may buy 2 additional as gift(s). Valid only for option purchased. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "__ref": "FaqItem:11e62953-5f83-4f4a-b649-b7eef89e293f"
+    },
+    {
+      "__ref": "FaqItem:1342f989-93e5-4c36-b8b1-6b77c64c287b"
+    },
+    {
+      "__ref": "FaqItem:d7520c6d-6070-4bb0-9577-24d64e384b2f"
+    }
+  ],
+  "reviews": {
+    "total": 19043,
+    "rating": "4.7",
+    "distribution": {
+      "_5": {
+        "count": 15226,
+        "percentage": 80
+      },
+      "_4": {
+        "count": 2236,
+        "percentage": 12
+      },
+      "_3": {
+        "count": 815,
+        "percentage": 4
+      },
+      "_2": {
+        "count": 262,
+        "percentage": 1
+      },
+      "_1": {
+        "count": 504,
+        "percentage": 3
+      }
+    },
+    "samples": [
+      {
+        "id": "c3a3f17c-489e-11f1-826d-42010ab7ca22",
+        "rating": 5,
+        "text": "Great experience and great price. Guide was engaging and funny. Wished it was longer",
+        "created_at": "2026-05-05T17:35:10.973Z",
+        "author": "Jenny",
+        "has_media": false
+      },
+      {
+        "id": "afb3d50c-418b-11f1-abdb-42010ab7caaf",
+        "rating": 5,
+        "text": "Great experience and worth taking. Our GPS took us through a restaurant and down to the boat dock. The boat was really nice and the tour guide was great. We would take this again to tour the water and city.",
+        "created_at": "2026-04-26T16:19:23.851Z",
+        "author": "Dacia",
+        "has_media": false
+      },
+      {
+        "id": "fe86e354-3f10-11f1-aa4d-42010ab7caaf",
+        "rating": 5,
+        "text": "❤️ it",
+        "created_at": "2026-04-23T12:36:04.792Z",
+        "author": "Patricia",
+        "has_media": false
+      },
+      {
+        "id": "8a7aa0d8-3cc5-11f1-9dd0-42010ab7caaf",
+        "rating": 5,
+        "text": "Great experience for tourists",
+        "created_at": "2026-04-20T14:31:14.342Z",
+        "author": "Guest",
+        "has_media": false
+      },
+      {
+        "id": "92ea6044-3c86-11f1-8a9c-42010ab7caaf",
+        "rating": 5,
+        "text": "Fun tour! Great experience",
+        "created_at": "2026-04-20T07:00:11.428Z",
+        "author": "Natasha",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/deal/oadfF8c4zpdsBsKP6NpiCCXqeAB/oa-911x547/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/oadfF8c4zpdsBsKP6NpiCCXqeAB/oa-911x547/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/oadfF8c4zpdsBsKP6NpiCCXqeAB/oa-911x547/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2pKJbxyrKp8TjG8MBUSESwBzWDj6/2p-1005x603/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2pKJbxyrKp8TjG8MBUSESwBzWDj6/2p-1005x603/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2pKJbxyrKp8TjG8MBUSESwBzWDj6/2p-1005x603/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/3awovVa1AVy6rPqv7FDMkHcCDnxL/3a-1149x689/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/3awovVa1AVy6rPqv7FDMkHcCDnxL/3a-1149x689/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/3awovVa1AVy6rPqv7FDMkHcCDnxL/3a-1149x689/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2QWxk1nzhbP9wFrkgWKjZvci9TAe/2Q-700x420/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2QWxk1nzhbP9wFrkgWKjZvci9TAe/2Q-700x420/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2QWxk1nzhbP9wFrkgWKjZvci9TAe/2Q-700x420/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [],
+  "location": {
+    "name": "Downtown Miami",
+    "address": "401 Biscayne Boulevard, Miami",
+    "street": "401 Biscayne Boulevard",
+    "city": "Downtown Miami",
+    "state": "FL",
+    "country": "US",
+    "lat": 25.778931,
+    "lng": -80.1881751,
+    "phone": null,
+    "website": "https://www.bayridetours.com/",
+    "google_place_id": "GOChIJYz51ew6y2YgRTT4DwwiJ_Fo",
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=25.778931,-80.1881751",
+    "distance": "1.2K mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "10:30 - 19:30",
+        "openNow": true,
+        "startTime": "2026-05-08T10:30:00-04:00",
+        "endTime": "2026-05-08T19:30:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 6,
+        "displayTime": "10:30 - 19:30",
+        "openNow": false,
+        "startTime": "2026-05-09T10:30:00-04:00",
+        "endTime": "2026-05-09T19:30:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 7,
+        "displayTime": "10:30 - 19:30",
+        "openNow": false,
+        "startTime": "2026-05-10T10:30:00-04:00",
+        "endTime": "2026-05-10T19:30:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 1,
+        "displayTime": "10:30 - 19:00",
+        "openNow": false,
+        "startTime": "2026-05-11T10:30:00-04:00",
+        "endTime": "2026-05-11T19:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 2,
+        "displayTime": "10:30 - 19:00",
+        "openNow": false,
+        "startTime": "2026-05-12T10:30:00-04:00",
+        "endTime": "2026-05-12T19:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 3,
+        "displayTime": "10:30 - 19:00",
+        "openNow": false,
+        "startTime": "2026-05-13T10:30:00-04:00",
+        "endTime": "2026-05-13T19:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 4,
+        "displayTime": "10:30 - 19:00",
+        "openNow": false,
+        "startTime": "2026-05-14T10:30:00-04:00",
+        "endTime": "2026-05-14T19:00:00-04:00"
+      }
+    ],
+    "amenities": [
+      {
+        "name": "Good for Groups",
+        "available": true
+      },
+      {
+        "name": "Parking",
+        "available": false
+      }
+    ]
+  },
+  "urgency": {
+    "text": "Selling fast!",
+    "count": null,
+    "type": "SELLING_FAST"
+  },
+  "amenities": [
+    {
+      "name": "Good for Groups",
+      "available": true
+    },
+    {
+      "name": "Parking",
+      "available": false
+    }
+  ],
+  "ends_at": "2045-01-05T04:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": true,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Bayride Tours - From $31.50 - Miami | Groupon",
+    "meta_description": "Miami Beach Cruise Deals & Discounts - 90-Minute Scenic Tours (Up to 48% Off)",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/deal/oadfF8c4zpdsBsKP6NpiCCXqeAB/oa-911x547/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/bayride-tours-1",
+    "h1": [
+      "Miami Beach Cruise Deals & Discounts - 90-Minute Scenic Tours (Up to 48% Off)"
+    ],
+    "h2": [
+      "90-Minute Sightseeing Cruise for Two",
+      "90-Minute Sightseeing Cruise for Four",
+      "90-Minute Sightseeing Cruise for One",
+      "Amenities",
+      "Miami Beach Cruise Deals Included",
+      "Why Choose This Cruise Deal",
+      "Miami Beach Cruise Deals Included",
+      "Why Choose This Cruise Deal",
+      "Need To Know Info",
+      "Frequently Asked Questions",
+      "About Bayride Tours",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "What sights does Bayride Tours cover on this Miami sightseeing cruise?",
+      "What group size options are available for the Bayride Tours cruise featuring Miami Beach's art district, skyline, and celebrity mansions?",
+      "Where does the Bayride Tours sightseeing cruise depart from in Miami, FL?",
+      "Downtown Miami",
+      "Bus Tour from Miami to Key West, Exploring Iconic Sites & Views",
+      "90-Min Millionaire Homes Sightseeing Cruise with Mojito Bar on Board",
+      "Enjoy Miami Skyline & South Beach Cruise, or Double Decker Bus Tours",
+      "COMBO Miami City & Boat Tours ,Stops at Wynwood and Little Havana",
+      "Everglades Airboat Ride & Alligator Show with Miami Transportation",
+      "Up to 56% Off on Dragon Boat at Attracions4us",
+      "Semi-Private Miami City Tour – Explore Culture & Skyline Views",
+      "Explore with the 3Quest Challenge Scavenger Hunt",
+      "Everglades Airboat Ride & Alligator Show with Miami Transportation",
+      "90-Min Millionaire Homes Sightseeing Cruise with Mojito Bar on Board",
+      "Enjoy Miami Skyline & South Beach Cruise, or Double Decker Bus Tours",
+      "Historic Architectural Tour: Miami River & Brickell by Night",
+      "Discover Miami's Coastline with 75 Minute Miami Skyline & Coast Cruise",
+      "3-Hour Miami Hip-Hop Yacht Party with Live DJs & Free Drinks",
+      "90-Minute Celebrity Homes and Millionaire Mansions Boat Tour",
+      "Miami Sip & Sea Cocktail or Daylight & Sunset Tours Discounted Deals",
+      "90-Minute Chicago Architecture Boat Tour in Chicago River",
+      "Chicago Boat Tour Deals & Special Offers",
+      "Shoreline Sightseeing - Architecture Boat Tour and Skyline Lake Cruise",
+      "Sightseeing River & Lake Cruise in Chicago",
+      "Chicago Seadog River and Lake Architectural Tour at City Experiences",
+      "Open Air Party Boat Cruise with Live DJ – Chicago",
+      "Up to 55% Off Boat Tours out of Navy Pier with Tall Ship Windy",
+      "Lake Michigan Signature Dining Cruises with City Cruises",
+      "Private Boat Charters 2, 3, or 4 Hours for Up to 13 People",
+      "Big Bus Tours (Save up to 10%)",
+      "Summer Kickoff & Mother's Day Luxury Cruises - 15% Off)",
+      "Chicago by Night River and Lake Cruise with Dazzling Skyline Views",
+      "General Admission to 360 Chicago Observation Deck",
+      "Admission to the Iconic Skydeck and The Ledge at Willis Tower",
+      "City Cruises Chicago Premier Dining Cruises",
+      "Sunset or Firework Cruises at Chicago Cruise Events",
+      "Experience Chicago's Essence with Wateriders’ Kayak Tours & Rentals!",
+      "Memorial Day Weekend Sunset, Evening, and Fireworks Cruises - Up to 53% Off!",
+      "Choose Your Adventure: Ghost Tour, Food Tour, or Minibus Tour",
+      "Explore vineyard tours and wine tasting appreciation seminars",
+      "Secret Interiors Architecture Walking Tour for All Ages – Chicago",
+      "Gangster Tour Chicago: Iconic Crime Scenes",
+      "Dolphin Experience Deals: Up to 42% Off at Dolphin Discovery",
+      "Enjoy Wine & Chocolate or Popcorn Tastings for 2 or 4"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Things To Do",
+      "Sightseeing & Tours",
+      "Boat Tours"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1817765,
+    "script_count": 160,
+    "stylesheet_count": 3,
+    "image_tag_count": 60,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "TouristAttraction",
+      "ProductGroup",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
+  }
+}

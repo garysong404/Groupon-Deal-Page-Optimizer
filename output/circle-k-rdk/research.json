@@ -1,0 +1,103 @@
+{
+  "deal_slug": "circle-k-rdk",
+  "researched_at": "2026-05-08T21:30:00Z",
+  "_groupon_price_used": 35.0,
+  "_limited_sale_price": 31.5,
+  "_groupon_original_price": 60.0,
+  "direct_booking": {
+    "price_per_person": 15.0,
+    "source_url": "http://www.circlekmidwest.com/",
+    "notes": "Circle K car wash (Illinois and Missouri locations). 4 Ultimate Washes for $35 (limited sale $31.50) = $8.75/wash vs. $15 direct each. No appointment required — automated tunnel car wash. 71 participating locations across Illinois and Missouri. 90-day promotional value expiry. Available 24/7 (automated wash lanes).",
+    "booking_friction": "No appointment needed. Drive-in, automated wash. Valid only at Circle K locations in Illinois and Missouri — not all states. 90-day expiry on promotional value. Limit 6 per person (up to 6 additional as gifts)."
+  },
+  "competitors": [
+    {
+      "name": "Three Oaks Car Wash",
+      "city": "Schaumburg, IL",
+      "price_per_person": null,
+      "price_notes": "Groupon: Silver/Gold 5-pack or 10-pack, higher-end full-service wash",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": 4.73,
+      "google_review_count": 132,
+      "source_url": "https://www.groupon.com/deals/three-oaks-car-wash-1",
+      "distance_from_subject": "Schaumburg, IL area",
+      "key_differentiator": "Three Oaks is full-service with towel dry; Circle K is automated tunnel wash. Different segments: convenience vs. premium."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": null,
+    "google_rating": 4.35,
+    "google_review_count": 3459,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Good value when using Groupon discount",
+      "Well-maintained automated equipment",
+      "Convenient 24/7 availability at gas station locations",
+      "Friendly staff at attended locations"
+    ],
+    "negative_themes": [
+      "10% 1-star reviews — equipment malfunctions at some locations",
+      "Automated wash quality varies by location",
+      "Not a full-service wash — exterior only"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "With the groupon this car wash is a good value. It's well maintained."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Half price car wash."
+      }
+    ],
+    "review_quotes_negative": []
+  },
+  "deal_value_assessment": {
+    "groupon_price": 35.0,
+    "direct_price": 60.0,
+    "actual_savings_dollars": 25.0,
+    "actual_savings_pct": 41.7,
+    "groupon_displayed_discount": "-48%",
+    "verdict": "good",
+    "verdict_reasoning": "Circle K car wash at 5,000+ sold and 4.4★ is a straightforward value deal — 4 ultimate washes for $35 ($8.75 each vs. $15 direct). The automated tunnel format is convenient for regular maintenance washing. The 71 Illinois/Missouri locations provide wide coverage. The 10% 1-star rate suggests occasional equipment or experience issues but nothing systematic. The 90-day expiry means buyers need to use 4 washes within 3 months.",
+    "best_competitor_price": 15.0,
+    "groupon_vs_competitor": "At $8.75/wash with Groupon vs. $15 direct, Circle K is 42% off — competitive for automated tunnel washes in the Chicago suburbs."
+  },
+  "category_context": {
+    "category": "Car Wash — Automated Tunnel, Illinois & Missouri",
+    "typical_price_range": "$10–$20 for ultimate-tier automated car wash in Chicago suburbs",
+    "typical_groupon_discount": "40–55% off for car wash deals",
+    "market_position": "Circle K car wash occupies the convenient, no-appointment automated wash segment. At $8.75/wash with Groupon, it competes on price and convenience. The 71-location coverage makes it practical for commuters with multiple possible stops. Key purchase motivator: buying 4 washes upfront at half price for regular maintenance.",
+    "notes": "The deal covers exterior wash only. No interior cleaning or towel dry. The 90-day expiry (4 washes in 90 days = roughly one per 3 weeks) is a manageable pace for regular wash customers."
+  },
+  "content_gaps": [
+    {
+      "gap": "Only 1 highlight bullet — no description of what the Ultimate Wash actually includes",
+      "evidence": "Current highlights: 'Cars sport a new shine after a spin through the Circle K ultimate car wash; valid at any participating Illinois and Missouri location.' No description of what the Ultimate tier includes (foam wash? tire cleaning? spot-free rinse?).",
+      "impact": "high"
+    },
+    {
+      "gap": "90-day expiry not in highlights — buyers may not realize they need to use 4 washes within 3 months",
+      "evidence": "Fine print: 'Promotional value expires 90 days after purchase.' For a 4-wash pack, 90 days means roughly one wash per 3 weeks — important for buyers to understand before purchase.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Not all Circle K locations participate — 'any participating' language may create confusion",
+      "evidence": "Fine print says 'Valid at any Circle K in Illinois and Missouri' but the Groupon deal page shows 71 participating locations. If not all Circle K gas stations have a car wash, this needs clarification.",
+      "impact": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Circle K — Groupon Deal",
+      "url": "https://www.groupon.com/deals/circle-k-rdk"
+    },
+    {
+      "title": "Circle K Midwest — Official Website",
+      "url": "http://www.circlekmidwest.com/"
+    }
+  ]
+}

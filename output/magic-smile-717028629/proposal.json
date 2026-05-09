@@ -1,0 +1,116 @@
+{
+  "title_rewrite": {
+    "current": "Dazzling Smile Awaits with Teeth Whitening at Magic Smile: Express Touch Up or Full-Service Session. Save Up to 61%",
+    "proposed": "30-Min Express Touch-Up or 45-Min Full Teeth Whitening at Magic Smile NYC — From $63.18 (Up to 68% Off)",
+    "reasoning": "Current title's 'Dazzling Smile Awaits' is generic marketing copy with no information value. Replacing with the actual session lengths (30-min vs. 45-min) immediately tells buyers what they're getting and helps them self-select. Adding 'NYC' improves local search. The RELAX promo price ($63.18) is a more compelling anchor than $78 base. '68% off' reflects the Express with RELAX vs. $199 direct — more accurate and stronger than the '61%' stated.",
+    "seo_keywords_added": [
+      "teeth whitening NYC",
+      "30 minute teeth whitening New York",
+      "professional whitening Broadway NYC",
+      "affordable teeth whitening Manhattan"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "Title claims 'Up to 61%' but with promo code RELAX, Express drops to $63.18 (68% off $199) and Full session to $119.07 (60% off $299). The 68% claim with RELAX is both stronger and accurate. Family plan uses separate code VIPMOM ($201.75 for two, was $598 = 66% off) — not mentioned anywhere in highlights."
+    ],
+    "recommendations": [
+      "Feature promo code RELAX: Express $63.18 (68% off), Full session $119.07 (60% off). Mention family plan promo VIPMOM for two-person bookings."
+    ],
+    "proposed_price_framing": "Express from $63.18 (code RELAX, was $199) | Full 45-min session $119.07 (code RELAX, was $299) | Family plan for two $201.75 (code VIPMOM, was $598) — save up to 68%"
+  },
+  "highlights_rewrite": {
+    "analysis": "Current highlights describe what each option does but miss: session duration as a key differentiator, the new-customers-only restriction, operating hours, and the family plan value. The Express description correctly positions it as a maintenance treatment but doesn't explicitly say 'not for first-time whitening.' The full session description is strong but buried under Express copy.",
+    "proposed_highlights": [
+      "Express Touch-Up (30 min): removes fresh stains and refreshes prior whitening results — best for maintenance, not first-time whitening",
+      "Full-Service Session (45 min): multi-strength formula lightens teeth 2–6 shades; results last up to 2 years with care — the right choice for first-time or periodic whitening",
+      "Family Plan: 45-min full session for two people at one visit — separate promo code VIPMOM for the best two-person rate",
+      "Formula adjusts to your tooth sensitivity — lighter formulas for sensitive teeth, full strength for standard",
+      "Hours: Mon, Wed, Fri 10am–7pm | Tue, Thu 10am–4pm — book by phone at (646) 340-5252 or online",
+      "New customers only — first-time Magic Smile visit required to redeem this deal",
+      "Use code RELAX for Express at $63.18 or Full session at $119.07 — saves an additional 19% off deal price"
+    ],
+    "reasoning": "Each bullet closes a documented gap: (1)+(2) clearly differentiate the two tiers with guidance on which to choose; (3) surfaces the family plan with its promo code; (4) explains the sensitivity-adjusted formula — a key positive differentiator; (5) publishes hours for the first time; (6) discloses new-customers-only restriction upfront; (7) surfaces RELAX promo code."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Is this deal for new customers only? A: Yes — this Groupon deal is valid for first-time Magic Smile clients only. If you've visited Magic Smile previously, you are not eligible to redeem this offer.",
+      "data_source": "Fine print: 'New customers only.' This restriction appears only in fine print and is a common source of frustration when customers arrive and are turned away. Disclosing it prominently prevents wasted trips and negative reviews.",
+      "expected_impact": "Prevents repeat-client bookings that result in refused redemptions and 1-star reviews. Sets clear expectations before purchase."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: What's the difference between the Express and Full-Service session? A: The 30-minute Express Touch-Up is designed to remove fresh stains and maintain prior whitening results — it's best for clients who already had professional whitening and want to refresh. The 45-minute Full-Service Session uses Magic Smile's multi-strength formula to lighten teeth 2–6 shades and is the right choice if you haven't had professional whitening recently. Results from the full session last up to 2 years with proper care.",
+      "data_source": "Highlights state Express is for 'removing fresh stains that occurred since the last full whitening treatment' — meaning it's a maintenance product. First-time buyers who select Express expecting dramatic results will be disappointed. This FAQ prevents the most common buyer mistake.",
+      "expected_impact": "Guides buyers to select the correct tier, improving satisfaction and reducing negative reviews from buyers who expected more from the Express option."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "Deal has only 2 images — significantly fewer than competitor deals (Smiles NYC has 6). More visuals are needed.",
+    "recommendations": [
+      {
+        "image_type": "Before/after smile comparison showing whitening results",
+        "rationale": "Teeth whitening is a visual result category. A before/after photo is the single strongest conversion driver for this deal type."
+      },
+      {
+        "image_type": "Photo of treatment in progress at 291 Broadway location",
+        "rationale": "Shows the environment and professionalism of the service. Counters wait-time and privacy concerns by showing a clean, organized setup."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Magic Smile - From $70.20 - New York | Groupon",
+    "proposed_meta_title": "30 or 45-Minute Teeth Whitening at Magic Smile NYC | From $63.18 | Groupon",
+    "current_meta_description": "Dazzling Smile Awaits with Teeth Whitening at Magic Smile: Express Touch Up or Full-Service Session. Save Up to 61%",
+    "proposed_meta_description": "Express (30-min) or full (45-min) teeth whitening at Magic Smile, 291 Broadway NYC. Lightens 2–6 shades. From $63.18 with code RELAX. New customers only.",
+    "schema_recommendations": "Dentist schema present per page_tech. Add 'openingHoursSpecification' (Mon/Wed/Fri 10–7, Tue/Thu 10–4) and 'hasOfferCatalog' listing Express and Full session with prices.",
+    "heading_recommendations": []
+  },
+  "competitive_positioning": {
+    "analysis": "Magic Smile's primary differentiators vs. Smiles NYC are: lower Express entry price ($63 vs. $69), sensitivity-adjusted multi-strength formula, and the unique family plan for two. The 291 Broadway location in Lower Manhattan serves a different neighborhood than Smiles NYC's Midtown location.",
+    "key_claims_to_add": [
+      "Multi-strength whitening formula adjusts to your sensitivity — comfortable for even sensitive teeth",
+      "30-min Express or 45-min Full Session — choose based on your whitening history",
+      "Family plan for two: both people treated in one visit for $201.75 (code VIPMOM)",
+      "Located at 291 Broadway, Lower Manhattan — convenient for Financial District and Tribeca visitors"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Add FAQ: What's the difference between Express and Full-Service? Guide buyers to the correct tier",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The Express option is explicitly described as a maintenance touch-up for clients who already had professional whitening. First-time whitening buyers who select the cheaper Express option will get a disappointing result and are likely to leave 1-star reviews. A FAQ with explicit guidance prevents this misallocation, improves satisfaction, and may push buyers to the higher-value Full Session (at $119 vs. $63, a significant revenue and satisfaction improvement)."
+    },
+    {
+      "rank": 2,
+      "change": "Disclose new-customers-only restriction in highlights — not just in fine print",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The new-customers-only restriction exists only in fine print. Returning clients who purchase and are turned away at the door generate the most negative reviews in this category. Making this restriction visible in highlights eliminates a predictable, preventable source of 1-star reviews at zero content cost."
+    },
+    {
+      "rank": 3,
+      "change": "Add operating hours to highlights — Tue/Thu close at 4pm, not standard business hours",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Tuesday and Thursday hours end at 4pm — unusually early for a working-professional customer base in Manhattan. Buyers who call after 4pm or arrive on a short-hours day will find the location closed. Listing hours explicitly prevents wasted trips and the resulting negative experience. This data is in the audit but nowhere on the deal page."
+    },
+    {
+      "rank": 4,
+      "change": "Surface promo code RELAX in highlights — drops Express to $63.18, Full session to $119.07",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The RELAX promo adds 19% savings on top of the already-discounted deal price. At $63.18 for a 30-minute whitening session or $119.07 for a full 45-minute treatment (vs. $299 direct), the promo price is the deal's most compelling value claim. Buyers who miss the promo code at checkout leave money on the table and perceive the deal as less valuable."
+    },
+    {
+      "rank": 5,
+      "change": "Surface the family plan (VIPMOM promo) in highlights — unique differentiator not mentioned on page",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The family plan for two ($201.75 with VIPMOM vs. $598 direct = 66% off) is completely invisible on the current deal page. Couples and friends looking for a shared whitening experience are an addressable segment that this deal uniquely serves — but only if they know the option exists."
+    }
+  ]
+}

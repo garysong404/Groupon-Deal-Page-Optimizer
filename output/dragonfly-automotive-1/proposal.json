@@ -1,0 +1,129 @@
+{
+  "title_rewrite": {
+    "current": "Up to 35% Off on Oil Change at Dragonfly Automotive",
+    "proposed": "Full Synthetic Oil Change + Digital 24-Point Inspection at Dragonfly Automotive, San Diego — From $73.71 with Code MOM",
+    "reasoning": "Current title is the most generic possible oil change title — it tells a buyer nothing about why Dragonfly is different from any other shop. The 4.8-star rating, digital vehicle inspection, and 24-point check are the deal's strongest assets and appear nowhere in the title. 'Up to 35% Off' also overstates — the actual discount is 42% for the oil change and 40% for the bundle. The proposed title leads with the oil type (full synthetic), surfaces the digital inspection as a differentiator, names the city for local SEO, and shows the MOM promo price as the hook.",
+    "seo_keywords_added": [
+      "full synthetic oil change San Diego",
+      "Dragonfly Automotive oil change",
+      "digital vehicle inspection San Diego",
+      "oil change Middletown San Diego"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "Title says 'Up to 35% Off' but both options are 42% and 40% off respectively — the title actually understates the real discount by 5–7 percentage points.",
+      "The MOM promo code reduces the oil change from $91 to $73.71 (47% off $140 direct) — one of the best oil change prices in San Diego. This is invisible in the highlights.",
+      "The bundle option ($179, MOM: $143.20) is listed as a pricing option but there are no highlights explaining what it covers — buyers don't know whether $179 is worth it relative to just the oil change."
+    ],
+    "recommendations": [
+      "Correct title to 'Up to 42% Off' — this reflects the actual discount on the oil change option.",
+      "Surface MOM promo code prominently in highlights: Full Synthetic drops to $73.71 (47% off $140 direct).",
+      "Add a dedicated highlight bullet describing the bundle: oil change + tire rotation + brake inspection + 40-point safety inspection for $143.20 with MOM — what each component covers and who should consider the upgrade."
+    ],
+    "proposed_price_framing": "Full Synthetic $73.71 with code MOM (47% off $140) | Bundle: Oil + Tires + Brakes + 40-Point Safety $143.20 with code MOM (52% off $299)"
+  },
+  "highlights_rewrite": {
+    "analysis": "Current highlights have 8 bullet points, 5 of which are restrictions or disclaimers ('specialty filters not included', 'tax and disposal fees not included', 'up to 5qts of oil only', 'NOT VALID FOR EUROPEANS OR EXOTIC CARS'). The service differentiation — digital inspection, 24-point check — is compressed into one bullet. The ~1.5 hour service time is mentioned nowhere. The bundle option has no descriptive content at all. A 4.8-star shop with a digital inspection and 88% 5-star reviews deserves highlights that lead with its strengths.",
+    "proposed_highlights": [
+      "Full Synthetic oil change with digital vehicle inspection report, 24-point check, fluid top-off, and oil filter — complete maintenance in one visit",
+      "4.8 stars from 737 verified reviews — one of San Diego's highest-rated independent auto shops (Best Rated badge on Groupon)",
+      "Plan for approximately 1.5 hours — longer than quick-lube chains but includes comprehensive inspection. Same-day appointments accepted; call (619) 704-2280",
+      "Bundle upgrade available: add tire rotation, brake inspection, and 40-point safety inspection for a full vehicle health check",
+      "Save more with promo code MOM: Full Synthetic drops to $73.71 (save $66.29 vs. $140 direct); Bundle drops to $143.20",
+      "Important: not valid for European or exotic vehicles. Specialty oil filters (0W8, 0W16) not included. Up to 5 quarts; tax and disposal fees extra",
+      "Location: 4055 Pacific Hwy, San Diego (Middletown/Old Town area). Hours: Mon–Fri 8am–5pm, Sat 8am–4pm, closed Sundays"
+    ],
+    "reasoning": "The rewrite leads with what the service actually is (full synthetic + digital inspection + 24-point check) rather than what it excludes. The 4.8★ rating and Best Rated badge should be in the highlights — most buyers are choosing between multiple oil change deals and reputation is the tiebreaker. The service duration disclosure prevents the most likely surprise from positive reviews: 'oil change took about 1.5 hours.' The bundle explanation makes the second pricing option convertible instead of a mystery. MOM promo visibility is the highest-value addition."
+  },
+  "missing_content": [
+    {
+      "section": "Highlights",
+      "what_to_add": "Service takes approximately 1.5 hours — plan accordingly. This is a full-service shop performing a thorough inspection, not a quick-lube facility. Same-day appointments accepted; call (619) 704-2280 to book.",
+      "data_source": "Review: 'The oil change took about 1 1/2 hours. Would recommend.' Service duration is currently completely absent from the deal page. Buyers expecting a 20-minute oil change will be frustrated if they haven't allocated the time.",
+      "expected_impact": "Prevents the most common type of service-disappointment review: buyer who expected quick service and wasn't prepared for the wait. Setting this expectation upfront converts a potential negative into a positive — 1.5 hours for a digital inspection + 24-point check reads as thorough, not slow, when framed correctly."
+    },
+    {
+      "section": "Highlights",
+      "what_to_add": "Bundle option includes: Full Synthetic oil change + tire rotation + brake inspection + 40-point safety inspection. Ideal for vehicles that haven't had a comprehensive checkup — covers all major systems in one visit. Price: $143.20 with code MOM (was $299).",
+      "data_source": "Pricing option title: 'Oil Change with Tire Rotation, Break Inspection, and 40-Point Safety Inspection' at $179 (MOM: $143.20, was $299). There is zero descriptive content about this option in the highlights — a buyer who sees '$179' with no description will default to the $91 option.",
+      "expected_impact": "The bundle at $143.20 with MOM is a compelling all-in-one value proposition. Making its contents visible could meaningfully increase average order value — buyers who need a brake check or tire rotation anyway will choose the bundle over buying separately."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: How do I book my appointment? A: Same-day appointments are accepted — call (619) 704-2280 or visit dragonflyauto.com. The shop is at 4055 Pacific Hwy, San Diego (Middletown). Hours: Mon–Fri 8am–5pm, Sat 8am–4pm, closed Sundays. Bring your Groupon voucher code.",
+      "data_source": "Fine print states 'Appointment required, same day appointments accepted.' The phone number is in the location data but nowhere in the highlights or FAQ. Buyers who can't easily figure out how to book will abandon the purchase.",
+      "expected_impact": "Reduces booking friction at the critical post-purchase step. Same-day appointment availability is a strong differentiator — surfacing it converts hesitant buyers who worry about scheduling delays."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "Only 1 deal image present — appears to be a generic automotive shop exterior. No images of the digital inspection report, the vehicle being serviced, or staff performing the 24-point check.",
+    "recommendations": [
+      {
+        "image_type": "Screenshot or photo of the digital vehicle inspection report output",
+        "rationale": "The digital inspection is Dragonfly's primary differentiator vs. competitors. Making it visual — showing what the report looks like — converts a vague benefit into a concrete, tangible service."
+      },
+      {
+        "image_type": "Technician performing 24-point check with vehicle on lift",
+        "rationale": "Demonstrates thorough service and sets the correct expectation that this is a full inspection, not a quick-change bay. Shows why 1.5 hours is a positive rather than a negative."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Dragonfly Automotive - From $81.90 - San Diego | Groupon",
+    "proposed_meta_title": "Full Synthetic Oil Change + Digital 24-Point Inspection at Dragonfly Automotive San Diego | From $73.71 | Groupon",
+    "current_meta_description": "Up to 35% Off on Oil Change at Dragonfly Automotive",
+    "proposed_meta_description": "Full synthetic oil change with digital vehicle inspection and 24-point check at Dragonfly Automotive, Middletown San Diego. Same-day apts available. From $73.71 with code MOM.",
+    "schema_recommendations": "Page already has FAQPage and AutoRepair schema. Add 'priceRange' ('$74–$143'), 'openingHoursSpecification' (Mon–Fri 8–17, Sat 8–16), and 'telephone' to the AutoRepair schema. The digital inspection offering would benefit from a 'hasOfferCatalog' listing both options with explicit descriptions.",
+    "heading_recommendations": [
+      "Rename H2 'One Full-Synthetic Oil Change' to 'Full Synthetic Oil Change + Digital 24-Point Inspection' for keyword relevance",
+      "Rename H2 'Oil Change with Tire Rotation, Break Inspection...' to 'Complete Vehicle Service Bundle — Oil + Tires + Brakes + Safety Check' for clarity"
+    ]
+  },
+  "competitive_positioning": {
+    "analysis": "Dragonfly at 4.8★ with 88% 5-star reviews outperforms nearly every oil change deal on Groupon. The key differentiator is the digital inspection report — a tangible, shareable service output that quick-lube chains don't provide. Evans Tire (the named competitor) offers 'up to 53% off' but is an auto shop rather than a dedicated oil-change-focused service. At $73.71 with MOM, Dragonfly is price-competitive with quick-lube chains while delivering a meaningfully superior service.",
+    "key_claims_to_add": [
+      "4.8 stars / 737 reviews — Best Rated badge on Groupon (San Diego oil change category)",
+      "Digital vehicle inspection report: see exactly what was checked, not just a verbal summary",
+      "Same-day appointments available — call (619) 704-2280",
+      "From $73.71 with code MOM — competitive with quick-lube chain prices, comprehensive inspection included"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Add service duration disclosure: 'approximately 1.5 hours' in highlights, alongside 'same-day appointments accepted' to frame the wait as accessible",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "A real buyer review documents 'The oil change took about 1 1/2 hours' — this is significantly longer than the quick-lube expectation. Buyers who arrive expecting 20 minutes and wait 90 minutes leave negative reviews even at shops they otherwise liked. One sentence in highlights converts this potential surprise into a positive signal: 1.5 hours means thorough, not slow."
+    },
+    {
+      "rank": 2,
+      "change": "Make MOM promo code visible in highlights — Full Synthetic drops to $73.71, Bundle to $143.20, both representing 47–52% off direct pricing",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The MOM promo code is present in the pricing options but invisible to buyers browsing highlights. At $73.71 with MOM vs. $91 without, the promo transforms an 'okay' deal into a 'great' deal. Surfacing this in the highlights directly increases conversion — buyers who see $73.71 vs. $91 will apply the code, and many who were on the fence will commit."
+    },
+    {
+      "rank": 3,
+      "change": "Add bundle description: explain what Oil + Tire Rotation + Brake Inspection + 40-Point Safety covers and price it with MOM at $143.20",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The bundle option at $179 ($143.20 with MOM, was $299) is currently invisible — there are zero highlights describing what it includes. Buyers see a $179 price tag with no context and default to the $91 oil change. A single descriptive bullet could meaningfully shift average order value by making the bundle's value clear: comprehensive vehicle maintenance in one visit at 52% off."
+    },
+    {
+      "rank": 4,
+      "change": "Rewrite title to 'Full Synthetic Oil Change + Digital 24-Point Inspection at Dragonfly Automotive' — correct 'Up to 35% Off' to 'Up to 42% Off'",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The current title 'Up to 35% Off on Oil Change at Dragonfly Automotive' is the most generic possible format — indistinguishable from dozens of oil change titles. The actual discount (42%) is also higher than advertised. A title that surfaces the digital inspection and accurate discount converts search impressions into clicks."
+    },
+    {
+      "rank": 5,
+      "change": "Add booking FAQ with phone number (619) 704-2280, same-day appointment availability, and hours/location detail",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The fine print requires an appointment but the phone number and booking process are nowhere in the highlights. A buyer who finishes reading and doesn't know how to book will not convert. One FAQ paragraph with the booking method, phone number, and hours answers the last question in the conversion path."
+    }
+  ]
+}

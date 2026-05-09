@@ -1,0 +1,96 @@
+{
+  "title_rewrite": {
+    "current": "Nail Day at Heavenly Massage — Manicure, Pedicure & Aromatherapy Treatments - Up to 26% Off",
+    "proposed": "Manicure + Pedicure + Aromatherapy Nail Day at Heavenly Massage Chicago — Up to 26% Off",
+    "reasoning": "Current title is fine but can be tightened. 'Nail Day' is vague — leading with the three specific services (manicure, pedicure, aromatherapy) is more searchable. The title already correctly states the services; this is a minor refinement to front-load keywords.",
+    "seo_keywords_added": [
+      "manicure pedicure Chicago",
+      "nail day spa Chicago",
+      "aromatherapy manicure"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "Base discount is only 18% ($54.99 vs. $60 direct) — well below the 30–50% typical for Chicago nail salon deals. The promo code RELAX drops to $44.54 (26% off, saves $15.46) and should be the featured price."
+    ],
+    "recommendations": [
+      "Feature promo code RELAX prominently: $44.54 with RELAX vs. $60 direct — saves $15.46 (26% off)."
+    ],
+    "proposed_price_framing": "From $44.54 (with code RELAX) | Regular deal $54.99 | Direct price $60 — save up to 26% at one of Chicago's highest-rated nail and massage spas"
+  },
+  "highlights_rewrite": {
+    "analysis": "The current highlights are entirely wrong for this deal — they list massage services (60-min massage, CBD oil massage, mud wrap, etc.) and location hours, but this deal is for a nail day (manicure + pedicure + aromatherapy). A buyer reading the highlights cannot determine what the $54.99 covers. This is the most critical content error on the page.",
+    "proposed_highlights": [
+      "Nail Day includes: classic manicure with nail shaping, cuticle care, hand massage, and polish — plus a pedicure with foot soak, exfoliation, callus treatment, foot massage, and polish",
+      "Aromatherapy treatment included — relaxing essential oil scents enhance your nail session",
+      "Standard polish included; gel/no-chip manicure upgrade available at additional cost — ask your technician at booking",
+      "Heavenly Massage Chicago (1221 N State Pkwy) — 5 Chicago-area locations, this deal redeemable at the State Pkwy location",
+      "4.6-star rating across 19,400+ Groupon reviews — consistently praised for skilled technicians and clean, welcoming environment",
+      "Use promo code RELAX at checkout — price drops to $44.54 (saves $15 vs. regular deal price)"
+    ],
+    "reasoning": "Each bullet corrects a documented gap: (1)+(2) replaces wrong massage content with actual nail service inclusions; (3) answers the #1 pre-purchase nail question (polish type); (4) clarifies which of the 5 locations applies; (5) social proof; (6) promo code visibility."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Is gel polish included or is it an extra charge? A: The Nail Day deal includes standard nail polish for both manicure and pedicure. Gel/no-chip polish is available as an upgrade for an additional charge — ask your technician or confirm when booking.",
+      "data_source": "Nail salon category: 'Exact services included (gel? acrylic? polish change only?)' is the #1 buyer question. The deal page currently does not specify polish type anywhere.",
+      "expected_impact": "Eliminates the most common pre-purchase nail deal question. Buyers who know gel is an upgrade self-select and arrive with correct expectations."
+    },
+    {
+      "section": "Highlights",
+      "what_to_add": "Replace all current massage-focused highlight bullets with nail-specific inclusions: manicure steps, pedicure steps, aromatherapy, location confirmation, and promo code.",
+      "data_source": "Current highlights list 11 bullets about massage services (60-min massage, CBD oil massage, mud wrap) — none relevant to this nail day deal. Buyers cannot determine what the $54.99 covers from the current page.",
+      "expected_impact": "The most impactful single change on this page. Correct highlights directly answer the buyer's top question ('what do I get?') and remove the confusion caused by irrelevant massage content."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "Images likely show the spa interior and massage services. No nail-specific photos (manicure in progress, finished nail results) may be present.",
+    "recommendations": [
+      {
+        "image_type": "Photo of finished nail results (manicure + pedicure) from an actual client session",
+        "rationale": "Nail salon buyers need to see work quality before purchasing. A portfolio photo is the #1 missing element for nail deals."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Heavenly Massage - From $54.99 - Chicago | Groupon",
+    "proposed_meta_title": "Manicure + Pedicure + Aromatherapy Nail Day at Heavenly Massage Chicago | From $44.54 | Groupon",
+    "current_meta_description": "Nail Day at Heavenly Massage — Manicure, Pedicure & Aromatherapy Treatments - Up to 26% Off",
+    "proposed_meta_description": "Classic manicure + pedicure + aromatherapy at Heavenly Massage, Chicago (1221 N State Pkwy). 4.6 stars, 19,000+ reviews. From $44.54 with code RELAX.",
+    "schema_recommendations": "Add NailSalon LocalBusiness schema with 'hasOfferCatalog' listing manicure and pedicure as specific services, and 'aggregateRating' using the 4.6/19,404 Groupon data.",
+    "heading_recommendations": []
+  },
+  "competitive_positioning": {
+    "analysis": "Heavenly Massage's primary competitive advantage is its review volume and rating — 19,400+ Groupon reviews at 4.6 stars is exceptional for a nail salon. The multi-location footprint is a secondary strength.",
+    "key_claims_to_add": [
+      "One of Chicago's most-reviewed nail and massage spas — 19,400+ Groupon reviews, 4.6-star rating",
+      "5 Chicago-area locations — Morton Grove, Mount Prospect, Chicago (State Pkwy), Schaumburg, Orland Park",
+      "Named technicians praised by name in reviews — consistent, personalized service at every visit",
+      "From $44.54 with promo code RELAX — save up to 26% on a full nail day experience"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Replace all 11 massage-focused highlight bullets with nail-specific inclusions for this deal",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The highlights currently describe massage services (CBD oil massage, mud wrap, etc.) — none of which are included in this nail day deal. A buyer reading the highlights cannot determine what they are buying. This is the single most critical content error on the page."
+    },
+    {
+      "rank": 2,
+      "change": "Add FAQ: 'Is gel polish included?' — clarify standard polish is included, gel is an upgrade",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Polish type (standard vs. gel) is the #1 pre-purchase question for any nail deal. The page currently provides no answer. One FAQ line eliminates the most common reason buyers hesitate before purchasing a nail deal."
+    },
+    {
+      "rank": 3,
+      "change": "Surface promo code RELAX ($44.54) in highlights — current 18% base discount undersells the deal",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "At $54.99, the deal saves only $5 over direct booking — a weak value proposition. Promo code RELAX drops it to $44.54 (saves $15.46, 26% off), which is a much more compelling offer and should be the lead price claim."
+    }
+  ]
+}

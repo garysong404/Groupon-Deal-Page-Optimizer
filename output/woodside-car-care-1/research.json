@@ -1,0 +1,178 @@
+{
+  "deal_slug": "woodside-car-care-1",
+  "researched_at": "2026-05-09T02:10:00Z",
+  "_groupon_price_used": 89.99,
+  "_limited_sale_price": null,
+  "_groupon_original_price": 129.99,
+  "direct_booking": {
+    "price_per_person": 129.99,
+    "source_url": "https://bronxoilchange.com/",
+    "notes": "Merchant website returned 404 at time of research. Direct prices taken from Groupon listed original prices: $129.99 (Full Synthetic) and $99.99 (Synthetic Blend). Promo code MOM reduces to $71.99 and $55.99 respectively. Standard Castrol Premium Lube Express service includes oil change, oil filter, and 14-point inspection per chain-wide service documentation.",
+    "booking_friction": "Walk-in only — no appointment required per fine print, but walk-ins accepted Monday through Thursday only. Groupon buyers arriving Friday or Saturday will not be served despite the business being open 8am-6pm those days."
+  },
+  "competitors": [
+    {
+      "name": "Valvoline Instant Oil Change — Bronx",
+      "city": "Bronx, NY",
+      "price_per_person": 97.0,
+      "price_notes": "Full synthetic $85–$110 at Bronx location in 2026 before promotions. A $15 off coupon was available through May 2026, bringing full synthetic to ~$85. No Groupon deal found for this location.",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://store.vioc.com/ny/bronx/oil-change-ae6411.html",
+      "distance_from_subject": "~2 miles",
+      "key_differentiator": "National brand with instant oil change guarantee, no appointment needed any day, wider oil type inventory."
+    },
+    {
+      "name": "Midas — Bronx",
+      "city": "Bronx, NY",
+      "price_per_person": 99.0,
+      "price_notes": "Midas offers full synthetic oil change at $99 plus disposal fee at Bronx East Fordham Road location.",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.midas.com/store/ny/bronx/589-91-east-fordham-road-10458/offers",
+      "distance_from_subject": "~3 miles",
+      "key_differentiator": "National chain with warranty on services, appointments available online."
+    },
+    {
+      "name": "Pep Boys — Bronx",
+      "city": "Bronx, NY",
+      "price_per_person": null,
+      "price_notes": "Multiple oil change tiers including synthetic blend and full synthetic. Exact pricing not confirmed.",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.pepboys.com/stores/ny/bronx/oil-change",
+      "distance_from_subject": "~2–4 miles",
+      "key_differentiator": "Large national chain, appointment and walk-in both available, full auto service center."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": null,
+    "google_rating": 3.34,
+    "google_review_count": 38,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Quick and efficient service",
+      "Knowledgeable and professional technicians",
+      "Did not push unnecessary upsells",
+      "Friendly staff"
+    ],
+    "negative_themes": [
+      "Charged extra for oil filter when using Groupon (filter should be standard inclusion)",
+      "Specific oil grades (e.g. 0w-20) not always in stock",
+      "Upsell pressure reported by some customers ($380 in recommended services)",
+      "Walk-in restriction (Mon–Thu only) not clearly disclosed upfront"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "Very good experience, will definitely go back. They answered all my questions patiently and didn't push additional unnecessary services on me."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Excellent service. Worker was fast and very knowledgeable."
+      }
+    ],
+    "review_quotes_negative": [
+      {
+        "source": "Yahoo Local (1-star)",
+        "quote": "I used a Groupon and they said I need to pay extra for a oil filter."
+      },
+      {
+        "source": "Yahoo Local (1-star)",
+        "quote": "I went in for an oil change today and was told they didn't have the synthetic oil (0w-20) for my car."
+      },
+      {
+        "source": "Web review",
+        "quote": "The staff member got upset when I declined $380 worth of recommended services."
+      }
+    ]
+  },
+  "deal_value_assessment": {
+    "groupon_price": 89.99,
+    "direct_price": 129.99,
+    "actual_savings_dollars": 40.0,
+    "actual_savings_pct": 30.8,
+    "groupon_displayed_discount": "-31% (title claims 'Up to 35% Off' — overstated by ~4–5 percentage points)",
+    "verdict": "fair",
+    "verdict_reasoning": "At $89.99 ($71.99 with promo MOM) vs. $129.99 list for full synthetic, the savings are real but modest vs. competitors. Valvoline Bronx full synthetic runs $85–$110 retail (with promos ~$85), and Midas charges $99. The Castrol Groupon with MOM code at $71.99 is legitimately the lowest available price for a branded full-synthetic oil change in the area — but only if buyers know the promo code exists. The synthetic blend tier at $55.99 with MOM is a strong value versus the market.",
+    "best_competitor_price": 85.0,
+    "groupon_vs_competitor": "With promo MOM, full synthetic at $71.99 beats Valvoline ($85 after their own promo) and Midas ($99). Without the code, $89.99 is only marginally cheaper than Valvoline."
+  },
+  "category_context": {
+    "category": "Quick-lube oil change with branded Castrol synthetic oils",
+    "typical_price_range": "$70–$110 for full synthetic oil change in the Bronx, NY market",
+    "typical_groupon_discount": "25–40% off for oil change deals in this market",
+    "market_position": "Bronx Castrol Premium Lube Express is a value-tier quick-lube with a national brand (Castrol) association. The Groupon price with promo code is competitive. However, low review volume (38), a 3.3 Groupon rating, and documented service complaints (filter charges, oil stock) weaken its position vs. national chains.",
+    "notes": "Service is walk-in Mon–Thu only per fine print, creating a significant hidden restriction. The 14-point inspection included per Castrol chain standards is not mentioned anywhere on the deal page."
+  },
+  "content_gaps": [
+    {
+      "gap": "Oil filter inclusion not stated — customers charged extra for a service that should be standard",
+      "evidence": "Yahoo Local 1-star review: 'I used a Groupon and they said I need to pay extra for a oil filter.' Standard Castrol Premium Lube Express service includes oil filter replacement per chain documentation.",
+      "impact": "high"
+    },
+    {
+      "gap": "Walk-in restriction (Mon–Thu only) buried in fine print — Groupon buyers arriving Fri–Sat will be turned away",
+      "evidence": "Fine print states: 'Customers can walk in directly Monday Through Thursday only.' The business is open Mon–Sat 8am–6pm, creating a mismatch buyers will not anticipate.",
+      "impact": "high"
+    },
+    {
+      "gap": "Oil type and grade availability not disclosed — specific grades may not be in stock",
+      "evidence": "Yahoo Local 1-star review: 'I went in for an oil change today and was told they didn't have the synthetic oil (0w-20) for my car.' Buyers with vehicles requiring specific grades should be advised to call ahead.",
+      "impact": "high"
+    },
+    {
+      "gap": "Service inclusions not listed — no mention of oil filter, 14-point inspection, or oil type options on the highlights",
+      "evidence": "Current highlights contain one generic bullet about 'keeping your engine road-ready.' No mention of filter replacement, inspection checklist, or service scope. The oil change category's #1 buyer question is 'does this include the filter?'",
+      "impact": "high"
+    },
+    {
+      "gap": "Promo code MOM not prominently disclosed — buyers paying $89.99 are overpaying by $18",
+      "evidence": "Promo code MOM reduces full synthetic from $89.99 to $71.99 (saves $18) and synthetic blend from $69.99 to $55.99 (saves $14). This is the lowest available market price for branded full-synthetic in the area, but the code is not visible on the deal page highlights.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Title overstates discount ('Up to 35% Off') — actual discounts are 31% and 30%",
+      "evidence": "Full synthetic: $129.99 → $89.99 = 30.8% off. Synthetic blend: $99.99 → $69.99 = 30.0% off. Neither option achieves 35% off. FTC requires accurate discount representation.",
+      "impact": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bronx Castrol Premium Lube Express — Groupon Deal",
+      "url": "https://www.groupon.com/deals/woodside-car-care-1"
+    },
+    {
+      "title": "Bronx Castrol Premium Lube Express — Yahoo Local Reviews",
+      "url": "https://local.yahoo.com/info-207660247-Bronx-Castrol-Premium-Lube-Express/"
+    },
+    {
+      "title": "Bronx Castrol Premium Lube Express — Yelp",
+      "url": "https://www.yelp.com/biz/bronx-castrol-premium-lube-express-bronx"
+    },
+    {
+      "title": "Castrol Premium Lube Express — Chain Service Standards",
+      "url": "https://www.getcastrol.com/pages/page/premium-plus-multi-point-inspection"
+    },
+    {
+      "title": "Valvoline Instant Oil Change — Bronx",
+      "url": "https://store.vioc.com/ny/bronx/oil-change-ae6411.html"
+    },
+    {
+      "title": "Midas — Bronx Fordham Road Offers",
+      "url": "https://www.midas.com/store/ny/bronx/589-91-east-fordham-road-10458/offers"
+    },
+    {
+      "title": "Oil Change Cost in New York NY 2026",
+      "url": "https://costcheckusa.com/oil-change/oil-change-cost-in-new-york-ny/"
+    }
+  ]
+}

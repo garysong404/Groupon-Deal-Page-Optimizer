@@ -1,0 +1,557 @@
+{
+  "url": "https://www.groupon.com/deals/the-spa-club-3?redemptionLocationId=a7c29df9-0008-ba48-8804-018721a36a35",
+  "final_url": "https://www.groupon.com/deals/the-spa-club-3?redemptionLocationId=a7c29df9-0008-ba48-8804-018721a36a35",
+  "slug": "the-spa-club-3",
+  "scraped_at": "2026-05-08T19:53:10Z",
+  "title": "Up to 41% Off Spa Pass Admission for One or Two at The SPA Club",
+  "subtitle": "",
+  "seo_title": "The SPA Club - From $56.70 - New York | Groupon",
+  "deal_url": "https://www.groupon.com/deals/the-spa-club-3",
+  "merchant_name": "The SPA Club",
+  "merchant_website": "http://thespaclub.com",
+  "merchant_rating": 4.53,
+  "merchant_review_total": 3965,
+  "category_path": [
+    "Local",
+    "Beauty And Spas",
+    "Spa",
+    "Bath House",
+    "Sauna",
+    "Salt Cave",
+    "Day Spa"
+  ],
+  "breadcrumbs": [
+    "local",
+    "beauty-and-spas",
+    "spa",
+    "bath-house"
+  ],
+  "badges": [
+    "Best Rated",
+    "Trending",
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": true
+  },
+  "groupon_rating": "4.5",
+  "sold_quantity_message": "25,000+",
+  "pricing_options": [
+    {
+      "id": "ada8b2bc-7f9b-4274-a710-feef0aa53475",
+      "title": "Spa Pass Admission for One - Valid Any Day (Excludes Federal Holidays)",
+      "deal_price": 63.0,
+      "original_price": 90.0,
+      "discount_pct": 37.0,
+      "discount_label": "-37%",
+      "savings": 27.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "10,000+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $6.30 Off Ends 5/8",
+        "price": 56.7,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 51.03,
+      "promo_message": "Extra $5.67 off",
+      "address": "22 West 32nd Street, New York, NY US",
+      "buy_url": "https://www.groupon.com/deals/the-spa-club-3/confirmation?pledge_id=ada8b2bc-7f9b-4274-a710-feef0aa53475"
+    },
+    {
+      "id": "9043b7d1-a8cd-4365-9ee7-f0cbcfaaf26a",
+      "title": "Spa Pass Admission for Two - Valid Any Day (Excludes Federal Holidays)",
+      "deal_price": 119.0,
+      "original_price": 180.0,
+      "discount_pct": 41.0,
+      "discount_label": "-41%",
+      "savings": 61.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $11.90 Off Ends 5/8",
+        "price": 107.1,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 96.39,
+      "promo_message": "Extra $10.71 off",
+      "address": "22 West 32nd Street, New York, NY US",
+      "buy_url": "https://www.groupon.com/deals/the-spa-club-3/confirmation?pledge_id=9043b7d1-a8cd-4365-9ee7-f0cbcfaaf26a"
+    }
+  ],
+  "highlights": [
+    "Red Clay Room : Made only with environmentally material Korean red clay, the clay room radiates superior bio-infrared rays that purity the body from pollution and maintains good health..",
+    "Salt Room : Made with salt rocks from the Himalayas, even the ceiling is covered with salt block. It warms the bones, which aids in preventing female diseases such as osteoporosis, menopause related disorders, and irregular periods.",
+    "Jjimjilnbang : Made only with environmentally friendly materials such as Korean red clay, clay blocks, sage bushes, and straw, the clay room radiates superior bio-infrared rays that purity the body from pollution and maintains good health..",
+    "Dry Sauna : reduced stress, improved cardiovascular health, enhanced immune function, and pain relief by increasing blood circulation and promoting body healing",
+    "Recovery Room : This space is perfect for those who wish to take a peaceful nap or simply relax in a quiet, comfortable environment..",
+    "Bath Area : Nudity is optional in the bath house. Swimsuits are permitted, but they must qualify as proper swim attire. All guests must shower and rinse before and in between using the hot tub..",
+    "Steam Room : There is ZERO TOLERANCE towards SEXUAL BEHAVIOR. Any guest found engaging in such behavior will be immediately escorted off the premises without a refund and may be permanently banned from our spa.",
+    "Spa Pass Admission for One or Two - Valid Any Day (Excludes Federal Holidays)",
+    "Complimentary spa loungewear, a personal locker for shoes and belongings, as well as access to all open amenities such as dry saunas, a salt cave, a red-clay cave, bathhouses, steam sauna rooms, toiletries, bathing areas, towels, sleeping rooms, lounging areas, and Wi-Fi.",
+    "No appointment is required for general admission to the spa.",
+    "Food, beverages, and spa treatments are available for an additional fee.",
+    "The bath area is a clothing-optional space, though you may bring a bathing suit if preferred."
+  ],
+  "fine_print": [],
+  "fine_print_raw": "Promotional value expires 90 days after purchase. Amount paid never expires. Not valid on Federal Holidays. Groupon voucher can only be redeemed if purchased at least 24 hours in advance of your visit - no exceptions will be made. Merchant's standard cancellation policy applies (any fees not to exceed Groupon price). Limit 10 per person. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "__ref": "FaqItem:dddaf717-433d-4b8b-87b3-714f41fed472"
+    },
+    {
+      "__ref": "FaqItem:06185984-9e65-4496-8486-aaeccb3772a6"
+    },
+    {
+      "__ref": "FaqItem:895be301-8c0f-42c2-8c7a-494a753c2c06"
+    },
+    {
+      "__ref": "FaqItem:de7c8358-5fc0-4f84-9b41-ecd56aa1050d"
+    },
+    {
+      "__ref": "FaqItem:233939cc-aac3-449d-8bad-38d7dabcf298"
+    },
+    {
+      "__ref": "FaqItem:ed1824d2-61c9-4779-bc31-4a44f3bf89b3"
+    }
+  ],
+  "reviews": {
+    "total": 3965,
+    "rating": "4.5",
+    "distribution": {
+      "_5": {
+        "count": 2998,
+        "percentage": 76
+      },
+      "_4": {
+        "count": 493,
+        "percentage": 12
+      },
+      "_3": {
+        "count": 226,
+        "percentage": 6
+      },
+      "_2": {
+        "count": 82,
+        "percentage": 2
+      },
+      "_1": {
+        "count": 166,
+        "percentage": 4
+      }
+    },
+    "samples": [
+      {
+        "id": "0c3345e4-4a45-11f1-b06c-42010ab7ca22",
+        "rating": 5,
+        "text": "Nice experience, very welcoming and nice atmosphere.",
+        "created_at": "2026-05-07T23:39:18.385Z",
+        "author": "Gabriel",
+        "has_media": false
+      },
+      {
+        "id": "fc9a6aea-4940-11f1-ae9e-42010ab7ca22",
+        "rating": 5,
+        "text": "Always have a great experience here. Courteous and helpful staff, clean surroundings and peaceful overall",
+        "created_at": "2026-05-06T11:44:51.774Z",
+        "author": "Rebecca",
+        "has_media": false
+      },
+      {
+        "id": "1cd0ffc8-4823-11f1-a9df-42010ab7ca22",
+        "rating": 5,
+        "text": "Relaxing and rejuvenating!",
+        "created_at": "2026-05-05T03:03:26.952Z",
+        "author": "Lisa",
+        "has_media": false
+      },
+      {
+        "id": "87371216-472a-11f1-8bfe-42010ab7ca22",
+        "rating": 5,
+        "text": "My experience was FANTASTIC!! The facility was extremely clean, staff was welcoming and friendly, and the saunas were the cherry on top!! I strongly recommend choosing The Spa Club for anyone who is totally new to spas, like myself!! I will be back!!",
+        "created_at": "2026-05-03T23:36:36.996Z",
+        "author": "Keyasha",
+        "has_media": false
+      },
+      {
+        "id": "3aa0745a-4663-11f1-b3e1-42010ab7ca22",
+        "rating": 5,
+        "text": "They provided you with the uniform you need to wear, washcloth and towels. There is a cafeteria, they offer games to play, love the 4 different saunas. They have a hot tub but it’s not unisex. It’s perfect for an all day experience.",
+        "created_at": "2026-05-02T22:21:32.947Z",
+        "author": "Dana",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/3s7YuwCGRTm6zKEA7sAf2deMVCXQ/3s-1382x922/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/3s7YuwCGRTm6zKEA7sAf2deMVCXQ/3s-1382x922/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/3s7YuwCGRTm6zKEA7sAf2deMVCXQ/3s-1382x922/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/AQ63uHb4xTa6cJ3Y8y9Y25/3o-1000x932/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/AQ63uHb4xTa6cJ3Y8y9Y25/3o-1000x932/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/AQ63uHb4xTa6cJ3Y8y9Y25/3o-1000x932/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/TiFYCBWZvpUbDMZhdE1Mzkjgbwh/Ti-1382x922/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/TiFYCBWZvpUbDMZhdE1Mzkjgbwh/Ti-1382x922/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/TiFYCBWZvpUbDMZhdE1Mzkjgbwh/Ti-1382x922/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/2uYGJ8GtcVLYvNzw5yYXvABvKtKo/2u-3000x1800/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/2uYGJ8GtcVLYvNzw5yYXvABvKtKo/2u-3000x1800/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/2uYGJ8GtcVLYvNzw5yYXvABvKtKo/2u-3000x1800/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/5tBmizbr1f8yzf2fE7JG5u/gX-1000x750/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/5tBmizbr1f8yzf2fE7JG5u/gX-1000x750/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/5tBmizbr1f8yzf2fE7JG5u/gX-1000x750/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/SKwLoVrHsYaRetLQdTm9mP/2V-1000x921/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/SKwLoVrHsYaRetLQdTm9mP/2V-1000x921/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/SKwLoVrHsYaRetLQdTm9mP/2V-1000x921/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/9LXKqSAFzQUcqzqencDePF/23-1146x1020/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/9LXKqSAFzQUcqzqencDePF/23-1146x1020/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/9LXKqSAFzQUcqzqencDePF/23-1146x1020/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/4VKwJfL5awgu29MaTzPYwhpGJBwx/4V-1382x922/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/4VKwJfL5awgu29MaTzPYwhpGJBwx/4V-1382x922/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/4VKwJfL5awgu29MaTzPYwhpGJBwx/4V-1382x922/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/2ZNFMYxGkHdrvQiNmFuVBXNVxLb3/2Z-1382x922/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/2ZNFMYxGkHdrvQiNmFuVBXNVxLb3/2Z-1382x922/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/2ZNFMYxGkHdrvQiNmFuVBXNVxLb3/2Z-1382x922/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/n3NhQoM9oVFmDEiYqpdWvX3hP1z/n3-3000x1900/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/n3NhQoM9oVFmDEiYqpdWvX3hP1z/n3-3000x1900/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/n3NhQoM9oVFmDEiYqpdWvX3hP1z/n3-3000x1900/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/z92QZWn2onmg3FFJi5cyHdKH684/z9-1382x922/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/z92QZWn2onmg3FFJi5cyHdKH684/z9-1382x922/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/z92QZWn2onmg3FFJi5cyHdKH684/z9-1382x922/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/PKumHYKMj9ntvbzNAKYCSt/45-1000x751/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/PKumHYKMj9ntvbzNAKYCSt/45-1000x751/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/PKumHYKMj9ntvbzNAKYCSt/45-1000x751/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/7ecxb7kTqVKQpUZauxXk2q/Bz-750x1000/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/7ecxb7kTqVKQpUZauxXk2q/Bz-750x1000/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/7ecxb7kTqVKQpUZauxXk2q/Bz-750x1000/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/EbWR5wBDHsKENEHRfYewgV/4M-750x1000/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/EbWR5wBDHsKENEHRfYewgV/4M-750x1000/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/EbWR5wBDHsKENEHRfYewgV/4M-750x1000/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/U6cMKa85vcUybxCJv15vyw/2M-750x1000/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/U6cMKa85vcUybxCJv15vyw/2M-750x1000/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/U6cMKa85vcUybxCJv15vyw/2M-750x1000/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/FaS4hVymVuCQLfQf7VNESF/46-1000x1000/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/FaS4hVymVuCQLfQf7VNESF/46-1000x1000/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/FaS4hVymVuCQLfQf7VNESF/46-1000x1000/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/XAhNdcV5pY72jhk1c7TD7w/24-1360x906/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/XAhNdcV5pY72jhk1c7TD7w/24-1360x906/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/XAhNdcV5pY72jhk1c7TD7w/24-1360x906/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/EG93jtKmscCm7wsiqX3Lgn/3z-1359x1020/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/EG93jtKmscCm7wsiqX3Lgn/3z-1359x1020/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/EG93jtKmscCm7wsiqX3Lgn/3z-1359x1020/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [
+    {
+      "__typename": "DealVideo",
+      "youtubeId": "Kv7WaH0JeJw",
+      "thumbnailUrl": "https://img.youtube.com/vi/Kv7WaH0JeJw/hqdefault.jpg",
+      "url": "https://www.youtube.com/embed/Kv7WaH0JeJw"
+    }
+  ],
+  "location": {
+    "name": "Manhattan",
+    "address": "22 West 32nd Street, New York",
+    "street": "22 West 32nd Street",
+    "city": "Manhattan",
+    "state": "NY",
+    "country": "US",
+    "lat": 40.7475184,
+    "lng": -73.98697589999999,
+    "phone": null,
+    "website": "http://thespaclub.com",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=40.7475184,-73.98697589999999",
+    "distance": "710 mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "08:00 - 23:45",
+        "openNow": true,
+        "startTime": "2026-05-08T08:00:00-04:00",
+        "endTime": "2026-05-08T23:45:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 6,
+        "displayTime": "08:00 - 23:45",
+        "openNow": false,
+        "startTime": "2026-05-09T08:00:00-04:00",
+        "endTime": "2026-05-09T23:45:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 7,
+        "displayTime": "08:00 - 23:45",
+        "openNow": false,
+        "startTime": "2026-05-10T08:00:00-04:00",
+        "endTime": "2026-05-10T23:45:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 1,
+        "displayTime": "08:00 - 23:45",
+        "openNow": false,
+        "startTime": "2026-05-11T08:00:00-04:00",
+        "endTime": "2026-05-11T23:45:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 2,
+        "displayTime": "08:00 - 23:45",
+        "openNow": false,
+        "startTime": "2026-05-12T08:00:00-04:00",
+        "endTime": "2026-05-12T23:45:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 3,
+        "displayTime": "08:00 - 23:45",
+        "openNow": false,
+        "startTime": "2026-05-13T08:00:00-04:00",
+        "endTime": "2026-05-13T23:45:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 4,
+        "displayTime": "08:00 - 23:45",
+        "openNow": false,
+        "startTime": "2026-05-14T08:00:00-04:00",
+        "endTime": "2026-05-14T23:45:00-04:00"
+      }
+    ],
+    "amenities": [
+      {
+        "name": "Good for Groups",
+        "available": true
+      },
+      {
+        "name": "Parking",
+        "available": false
+      },
+      {
+        "name": "Cash Only Payment",
+        "available": false
+      },
+      {
+        "name": "Wifi",
+        "available": true
+      },
+      {
+        "name": "Takes Reservations",
+        "available": false
+      },
+      {
+        "name": "Walk-ins Welcome",
+        "available": true
+      },
+      {
+        "name": "Virtual Class",
+        "available": false
+      }
+    ]
+  },
+  "urgency": {
+    "text": "Selling fast!",
+    "count": null,
+    "type": "SELLING_FAST"
+  },
+  "amenities": [
+    {
+      "name": "Good for Groups",
+      "available": true
+    },
+    {
+      "name": "Parking",
+      "available": false
+    },
+    {
+      "name": "Cash Only Payment",
+      "available": false
+    },
+    {
+      "name": "Wifi",
+      "available": true
+    },
+    {
+      "name": "Takes Reservations",
+      "available": false
+    },
+    {
+      "name": "Walk-ins Welcome",
+      "available": true
+    },
+    {
+      "name": "Virtual Class",
+      "available": false
+    }
+  ],
+  "ends_at": "2049-01-01T04:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": true,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "The SPA Club - From $56.70 - New York | Groupon",
+    "meta_description": "Up to 41% Off Spa Pass Admission for One or Two at The SPA Club",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/metro_draft_service/3s7YuwCGRTm6zKEA7sAf2deMVCXQ/3s-1382x922/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/the-spa-club-3",
+    "h1": [
+      "Up to 41% Off Spa Pass Admission for One or Two at The SPA Club"
+    ],
+    "h2": [
+      "Spa Pass Admission for One - Valid Any Day (Excludes Federal Holidays)",
+      "Spa Pass Admission for Two - Valid Any Day (Excludes Federal Holidays)",
+      "Amenities",
+      "What's Inside",
+      "What We Offer",
+      "What's Inside",
+      "What We Offer",
+      "Need To Know Info",
+      "Frequently Asked Questions",
+      "About The SPA Club",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "Please note: You must wait 24 hours after purchase to redeem your spa pass.",
+      "Please note: You must wait 24 hours after purchase to redeem your spa pass.",
+      "What types of spa facilities does The SPA Club offer with the Spa Pass Admission?",
+      "What are the available options for the Spa Pass Admission at The SPA Club?",
+      "Where is The SPA Club located in New York, NY?",
+      "Is there a food or dining option available inside The SPA Club?",
+      "Are there any footwear rules guests should know before visiting The SPA Club?",
+      "Manhattan",
+      "Up to 46% Off on Traditional Chinese Medicine",
+      "Wagyu Special Chinese Hot Pot Deal for 2",
+      "Wagyu Hot Pot Delights for Lunch or Dinner Set for Yourself",
+      "One or Three 30-Minute EMSCULPT Neo Body Contouring Treatments",
+      "Get Smooth: Laser Hair Removal Sessions + Free First Month Membership",
+      "Choose from Bikini, Brazilian or Underarm Waxing",
+      "Relaxing Facial Choices Including Deep Pore Detox and Guasha",
+      "Choose Your Perfect Eyelash Look with Premium Mink Extensions",
+      "Relaxing Facial Choices Including Deep Pore Detox and Guasha",
+      "90-Min Pampering Package w/ Choice of Massage, Facial or Scalp Therapy",
+      "Get Smooth: Laser Hair Removal Sessions + Free First Month Membership",
+      "Choose from Bikini, Brazilian or Underarm Waxing",
+      "Choose Your Perfect Eyelash Look with Premium Mink Extensions",
+      "Up to 55% Off on Eyelash Extensions at Lash Maker NYC",
+      "Up to 68% Off on Eyelash Extensions at Lash Paradise",
+      "Up to 37% Off on Brazilian / Bikini Waxing at W&M Beauty Center",
+      "King Spa Chicago: All-Day Relaxation with Authentic Korean Wellness",
+      "Full Spa Day at Heavenly Massage —Massage, Facial & Nail Care Packages",
+      "LondonHouse Chicago: Luxurious Facial, Massage & Manicure Combos",
+      "Massage + Facial Package at Heavenly Massage Solo or Couples",
+      "Pamper Yourself with Massage, Facial & Manicure at Tamor Wellness Spa",
+      "Couples Massage or Manicure & Pedicure, Facial, or More",
+      "Enjoy 60-Minute Choice of Facial Options with 30-60 Min Back Massage",
+      "Luxury Spa Day with 50 or 80 Min Massage For One and Two",
+      "One or Three Sauna, Cold Plunge Sessions in Community or Private Room",
+      "Indulge in Royal Treatment Packages or Swedish/Deep Tissue Massage",
+      "60 or 90-Minute Reflexology and Upper Back Deep-Tissue Massage",
+      "Experience Weightless Relaxation with 60-Minute Float Therapy Session",
+      "Experience Instant Stress Relief with Aromatherapy & Massage Sessions!",
+      "Solo or Couples Deep-Tissue or Swedish Massage with Hot Stones & More",
+      "Ultimate Spa Experience! 50-Minute Massage, Facial or Couples Massage at Leaf Spa | Fairmont Chicago!",
+      "Get a Personalized 75-Minute Massage for Ultimate Relaxation",
+      "The LondonHouse Chicago up to 33% Off on Massage and Facial Treatments",
+      "Nail Day at Heavenly Massage — Manicure, Pedicure & Aromatherapy",
+      "Experience Total Colon Rejuvenation and Wellness with Hydro Therapy!",
+      "Relaxing Reflexology Sessions for Individuals or Couples",
+      "(Up to 24% Off) 60-Min Luxurious Head Spa for One or Two",
+      "Ultimate Head Spa & Massage — Up to 45% Off at Luxury Spa",
+      "Up to 46% Off on Full Body Massage at Spa Paris",
+      "One or Two 60 OR 90-Minute Swedish Massage with Aromatherapy"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Beauty & Spas",
+      "Spas",
+      "Bath Houses"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1888117,
+    "script_count": 160,
+    "stylesheet_count": 3,
+    "image_tag_count": 72,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "DaySpa",
+      "ProductGroup",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
+  }
+}

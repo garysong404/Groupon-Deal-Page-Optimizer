@@ -1,0 +1,135 @@
+{
+  "title_rewrite": {
+    "current": "Champagne, Massage & Miami Beach Vibes – The Ultimate Escape at Beach Beauty Health Spa (Up to 52% Off)",
+    "proposed": "50-Min Full-Body Massage + Champagne at Beachfront Beach Beauty Health Spa, Miami Beach — Up to 45% Off",
+    "reasoning": "Current title leads with atmosphere ('Miami Beach Vibes', 'Ultimate Escape') over the specific service. '52% Off' refers only to the couples package — solo buyers see -45%. Proposed title leads with the exact service (50-min massage + champagne), anchors to the primary solo offer discount (45%), and adds 'beachfront' as a geographic trust signal that matches Miami Beach search intent.",
+    "seo_keywords_added": [
+      "Miami Beach massage",
+      "champagne spa Miami Beach",
+      "beachfront spa Miami",
+      "50 minute massage Miami"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "A mandatory 20% service charge on the pre-discount price ($155) — approximately $31 per person — is buried in the fine print and not disclosed in highlights. The effective solo price is ~$116.50, not $85.50. This is the #1 complaint driving negative reviews: TripAdvisor reviewer warned 'be aware you will be tipping on the whole cost of the package that includes tipping for the use of the pool, the glass of champagne.'"
+    ],
+    "recommendations": [
+      "Surface the $31 service charge prominently in highlights: 'Note: a $31 service charge (20% of the $155 retail rate) is paid directly to the spa at check-in — plan for a total of ~$116 per person before gratuity.'",
+      "With promo code RELAX, solo package drops to $71.25 + $31 service charge = ~$102.25 effective total. This undercuts the nearby Miami Beach Gym's $115 standalone massage and should be the featured price."
+    ],
+    "proposed_price_framing": "From $71.25 (with code RELAX) + $31 service charge at spa = ~$102 total | Regular Groupon $85.50 + $31 = ~$117 | Direct price $155 — save up to 34% all-in"
+  },
+  "highlights_rewrite": {
+    "analysis": "The current page has one highlight bullet: 'Escape to relaxation: a full-body massage, a glass of champagne, and a beachfront oasis are waiting for you!' This sets atmosphere but answers none of the top buyer questions: What exactly is included? What days can I go? Is there a service charge? The single-bullet highlight gives buyers no reason to choose this deal over the dozens of Miami Beach spa options. The mandatory $31 service charge, Thu–Sat restriction, and extensive blackout dates — all buried in fine print — are the three highest-risk undisclosed elements.",
+    "proposed_highlights": [
+      "50-minute full-body massage performed by a skilled therapist — choose your pressure and focus area at the start of your session",
+      "Complimentary glass of champagne included — enjoy before or after your treatment in the beachfront relaxation area",
+      "Beachfront location on Collins Avenue (6565 Collins Ave, Miami Beach) — steps from the sand and ocean breeze",
+      "Valid Thursday, Friday, and Saturday only — appointment required; blackout dates include holiday weekends, Memorial Day, July 4th, Labor Day, and Mother's Day",
+      "Note: a 20% service charge (~$31/person) is paid directly to the spa at check-in, based on the original $155 rate — plan for a total of ~$117 per person before gratuity",
+      "Use promo code RELAX at checkout to reduce the Groupon price to $71.25 — effective total ~$102 per person"
+    ],
+    "reasoning": "Each new bullet directly addresses a documented conversion gap: (1) service specificity converts browsers; (2) champagne framing maintains aspirational tone; (3) exact address helps buyers visualize the experience; (4) day/blackout restrictions prevent wasted bookings and post-purchase complaints; (5) service charge transparency is the #1 undisclosed fee driving negative reviews; (6) promo code maximizes value story."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Is there an additional charge beyond the Groupon price? A: Yes — Beach Beauty Health Spa adds a 20% service charge based on the original retail price ($155), which comes to approximately $31 per person. This is paid directly to the spa at check-in. Gratuity for your therapist is separate and customary (15–20% of the Groupon price is standard).",
+      "data_source": "Fine print: 'Additional Fees: A service charge based on the original price will be added and must be paid directly to the spa: $31.00 per person.' TripAdvisor: 'be aware you will be tipping on the whole cost of the package.'",
+      "expected_impact": "Eliminates the single most common surprise complaint. Buyers who know the $31 charge upfront adjust their budget and arrive without resentment — preventing the negative review that follows an unexpected checkout cost."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: What days can I use my Groupon? A: Vouchers are valid Thursday, Friday, and Saturday only. Blackout dates apply on all holiday weekends, Memorial Day, July 4th, Labor Day, Federal Holidays, and Mother's Day. Afternoon availability after 1 PM may be limited during peak season. Book as early as possible for weekend slots.",
+      "data_source": "Fine print: 'Groupon vouchers are ONLY valid on: Thursday, Friday, and Saturday. Blackout Dates — Vouchers are NOT valid on: Holiday weekends, Memorial Day, July 4th, Labor Day. Not valid on Federal Holidays. Not valid on Mother's Day.'",
+      "expected_impact": "Prevents buyers from attempting to book on ineligible days, reducing refund requests and negative reviews from buyers who discover the restriction after purchase."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: What exactly does the 50-minute package include? A: Your visit includes a 50-minute full-body massage, one complimentary glass of champagne, and access to the beachfront relaxation area. The package does not include facial treatments, sauna, or red-light therapy — those are available as add-ons at an additional charge.",
+      "data_source": "Research finding: multiple reviews reference sauna, red light therapy, facial, and pool use as part of other packages, creating confusion about what the $85.50 deal tier covers. Inclusions clarity is a high-impact conversion factor for spa deals.",
+      "expected_impact": "Removes inclusions ambiguity that causes post-visit disappointment ('I expected a sauna but it wasn't included'). Clear scope also helps buyers self-select the correct package tier."
+    },
+    {
+      "section": "Highlights",
+      "what_to_add": "Parking: Collins Hotel across the street offers a $3 special parking arrangement for spa guests — mention this when booking to confirm availability.",
+      "data_source": "Yelp Q&A: customer emailed multiple times about parking before appointment; business owner manually provided Collins Hotel parking directions. Multiple reviews cite difficulty finding the entrance and parking.",
+      "expected_impact": "Resolves a documented friction point. Buyers who know where to park arrive on time and stress-free rather than flustered — improving the overall experience and review sentiment."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "Images likely show the beachfront/exterior and massage room. The champagne element and pool/relaxation area — the key differentiators from a standard massage deal — may not be visually represented.",
+    "recommendations": [
+      {
+        "image_type": "Photo of champagne being served in the beachfront relaxation area",
+        "rationale": "The champagne + Miami Beach combination is the deal's primary differentiator. A photo makes it tangible and shareable."
+      },
+      {
+        "image_type": "Exterior shot showing Collins Avenue beachfront location",
+        "rationale": "Location is a key conversion driver for Miami Beach spa deals — buyers want to see the beach proximity."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Beach Beauty Health Spa - From $85.50 - Miami Beach | Groupon",
+    "proposed_meta_title": "50-Min Massage + Champagne at Beachfront Spa, Miami Beach | From $71.25 | Groupon",
+    "current_meta_description": "Champagne, Massage & Miami Beach Vibes – The Ultimate Escape at Beach Beauty Health Spa (Up to 52% Off)",
+    "proposed_meta_description": "50-min full-body massage + champagne at Beach Beauty Health Spa on Collins Ave, Miami Beach. Thu–Sat only. From $71.25 with code RELAX. 4.3 stars, 1,000+ reviews.",
+    "schema_recommendations": "Extend existing LocalBusiness schema with 'priceRange' ($72–$165), 'openingHoursSpecification' noting Thu–Sat Groupon validity, and 'amenityFeature' listing champagne service and beachfront access as distinguishing amenities.",
+    "heading_recommendations": []
+  },
+  "competitive_positioning": {
+    "analysis": "Beach Beauty competes on price and beachfront atmosphere vs. luxury hotel spas (Carillon, Ondara) at $199+. The champagne inclusion and Collins Avenue location are genuine differentiators. However, the mandatory $31 service charge erodes the price advantage vs. the nearby Miami Beach Gym ($115 for a comparable standalone massage).",
+    "key_claims_to_add": [
+      "Beachfront spa on Collins Avenue — relax steps from the ocean after your treatment",
+      "Champagne included in every solo and couples package — no extra charge",
+      "4.3-star Google rating across 1,000+ verified reviews — consistently praised for skilled therapists and attentive service",
+      "From ~$102 all-in (with promo RELAX + service charge) — comparable to a standalone 60-min massage at nearby spas, with champagne and beach access included"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Add FAQ and highlights disclosure: mandatory $31 service charge on top of Groupon price",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Fine print buries a $31/person mandatory fee not visible in highlights. TripAdvisor reviewer explicitly warned other buyers about this surprise charge. One FAQ answer and one highlight bullet prevent the most common post-visit complaint."
+    },
+    {
+      "rank": 2,
+      "change": "Add FAQ: valid days (Thu/Fri/Sat only) and full blackout date list",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The voucher is blocked on most high-demand dates (all holiday weekends + major holidays). Buyers who discover this after purchase request refunds and leave negative reviews. A single FAQ prevents this entire complaint category."
+    },
+    {
+      "rank": 3,
+      "change": "Rewrite highlights: replace single generic bullet with 6 specific bullets covering service, days, service charge, promo code, and champagne",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "One vague bullet provides no buying signal. Five new bullets address the top 3 content gaps (service charge, valid days, inclusions) while reinforcing the deal's strongest selling points (champagne, beachfront, promo code)."
+    },
+    {
+      "rank": 4,
+      "change": "Add FAQ: exact inclusions of the $85.50 tier (massage + champagne only vs. sauna/pool/facial)",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Multiple reviews reference sauna, red light therapy, and facials as part of 'the package' — creating confusion about what this specific tier covers. Inclusions clarity prevents post-visit disappointment."
+    },
+    {
+      "rank": 5,
+      "change": "Add parking directions to highlights or FAQ: Collins Hotel across street, $3 special rate",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Yelp Q&A shows repeated pre-visit parking questions. A single parking line eliminates this friction point and improves the arrival experience."
+    },
+    {
+      "rank": 6,
+      "change": "Update meta title and description to include '50-min massage', 'champagne', 'beachfront', lowest price with promo code",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Current meta title shows only brand name and price. Proposed title adds service keywords that match buyer search intent for Miami Beach spa deals."
+    }
+  ]
+}

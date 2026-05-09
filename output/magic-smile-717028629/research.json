@@ -1,0 +1,114 @@
+{
+  "deal_slug": "magic-smile-717028629",
+  "researched_at": "2026-05-08T20:30:00Z",
+  "_groupon_price_used": 78.0,
+  "_limited_sale_price": 70.2,
+  "_groupon_original_price": 199.0,
+  "direct_booking": {
+    "price_per_person": 199.0,
+    "source_url": "http://www.nycteethwhiteningservice.com/",
+    "notes": "Magic Smile at 291 Broadway, Lower Manhattan (Financial District area). Two service tiers: Express 30-min touch-up ($78, was $199) and Full 45-min session ($147, was $299). Family plan for two also available ($269, was $598). Multi-strength whitening formula adjusted to tooth sensitivity. Results: 2–6 shades lighter, lasts up to 2 years with care. Hours: Mon/Wed/Fri 10am–7pm, Tue/Thu 10am–4pm. New customers only. Phone: (646) 340-5252.",
+    "booking_friction": "New customers only (fine print). 24-hour cancellation required. Credit card at booking. Promo code RELAX saves additional 19% off deal price. Family plan uses separate code VIPMOM."
+  },
+  "competitors": [
+    {
+      "name": "Smiles NYC (dr-jacquie-smiles-2-6)",
+      "city": "Midtown Manhattan, NY",
+      "price_per_person": 69.0,
+      "price_notes": "Express at $69, Zoom! at $149 — direct competitor in same category",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": 4.32,
+      "google_review_count": 2935,
+      "source_url": "https://www.groupon.com/deals/dr-jacquie-smiles-2-6",
+      "distance_from_subject": "~2 miles north",
+      "key_differentiator": "Smiles NYC has 3x more reviews (2,935 vs 959) and higher rating (4.3 vs 4.1). Zoom! brand whitening at $149 is well-known. Magic Smile offers lower entry price ($78 vs $69 express) but similar positioning."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": null,
+    "google_rating": 4.09,
+    "google_review_count": 959,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Pain-free process with no sensitivity",
+      "Friendly, attentive, professional staff",
+      "Quick service, easy to visit again",
+      "Good results visible immediately",
+      "Clear explanation of process and expectations"
+    ],
+    "negative_themes": [
+      "Long wait times reported",
+      "Only one operator working at some visits",
+      "Privacy or sanitization concerns mentioned by some reviewers",
+      "15% 1-star review rate — higher than ideal for the category"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "I had an amazing experience today at Magic smile. The treatment was very easy and I did not experience any pain at all or sensitivity. My provider was very attentive and did a good job at explaining the process and setting expectations. I will be back in four weeks for a follow up treatment."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Great service, it was pain free and quick. Will be visiting again."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Andrijana did a great job. Highly recommend"
+      }
+    ],
+    "review_quotes_negative": []
+  },
+  "deal_value_assessment": {
+    "groupon_price": 78.0,
+    "direct_price": 199.0,
+    "actual_savings_dollars": 121.0,
+    "actual_savings_pct": 60.8,
+    "groupon_displayed_discount": "-65%",
+    "verdict": "good",
+    "verdict_reasoning": "Magic Smile at 5,000+ sold and 4.1 stars is a solid performer in the competitive NYC teeth whitening market. The 30-min express at $78 (RELAX: $63.18) and 45-min full session at $147 (RELAX: $119.07) offer genuine value vs. $199–$299 direct prices. However, the 15% 1-star review rate and documented wait time complaints are notable. The new-customers-only restriction is a conversion barrier not disclosed prominently.",
+    "best_competitor_price": 69.0,
+    "groupon_vs_competitor": "Magic Smile Express ($78) is slightly more expensive than Smiles NYC Express ($69) but the Full 45-min ($147) offers more time than Smiles NYC's Zoom! ($149 for comparable duration). The family plan is a unique differentiator."
+  },
+  "category_context": {
+    "category": "Teeth Whitening — In-Office, Lower Manhattan NYC",
+    "typical_price_range": "$150–$350 for in-office professional whitening NYC",
+    "typical_groupon_discount": "40–78% off for teeth whitening deals",
+    "market_position": "Magic Smile competes in a crowded NYC teeth whitening market with a competitive express-to-full-service structure. The family plan is a rare Groupon offering that differentiates from single-person competitors. The 4.1★ rating and 15% 1-star rate indicate quality inconsistency worth disclosing.",
+    "notes": "Hours are limited on Tuesdays and Thursdays (10am–4pm only). This limits availability for working buyers and could cause frustration if not communicated."
+  },
+  "content_gaps": [
+    {
+      "gap": "Express vs. Full session differentiation is unclear — what does each tier actually include?",
+      "evidence": "Highlights explain: Express is 'abbreviated version to remove fresh stains' (best for maintenance); Full session 'lightens 2–6 shades' (first-time whitening). But the page doesn't tell buyers which option is right for them based on their starting point.",
+      "impact": "high"
+    },
+    {
+      "gap": "New-customers-only restriction not disclosed in highlights",
+      "evidence": "Fine print: 'New customers only.' Returning clients who try to redeem will be turned away. This is a common negative experience worth disclosing upfront.",
+      "impact": "high"
+    },
+    {
+      "gap": "Hours not listed on deal page — limited hours on Tue/Thu not discoverable without external research",
+      "evidence": "Hours scraped from location data: Mon/Wed/Fri 10–7pm, Tue/Thu 10–4pm. Not mentioned anywhere in highlights or FAQ. Buyers who arrive outside hours have wasted a trip.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Promo code RELAX saves 19% additional — not surfaced in highlights",
+      "evidence": "Promo code RELAX drops Express from $78 to $63.18 and Full session from $147 to $119.07. This is a meaningful saving not visible without clicking each pricing tier.",
+      "impact": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Magic Smile — Groupon Deal",
+      "url": "https://www.groupon.com/deals/magic-smile-717028629"
+    },
+    {
+      "title": "Magic Smile — NYC Teeth Whitening Service Website",
+      "url": "http://www.nycteethwhiteningservice.com/"
+    }
+  ]
+}

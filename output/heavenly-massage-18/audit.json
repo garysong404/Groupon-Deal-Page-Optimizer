@@ -1,0 +1,440 @@
+{
+  "url": "https://www.groupon.com/deals/heavenly-massage-18?redemptionLocationId=acf4af41-1b49-bed3-9b7d-016d16c1cabb",
+  "final_url": "https://www.groupon.com/deals/heavenly-massage-18?redemptionLocationId=acf4af41-1b49-bed3-9b7d-016d16c1cabb",
+  "slug": "heavenly-massage-18",
+  "scraped_at": "2026-05-08T19:53:54Z",
+  "title": "Nail Day at Heavenly Massage — Manicure, Pedicure & Aromatherapy Treatments - Up to 24% Off",
+  "subtitle": "",
+  "seo_title": "Heavenly Massage - From $49.49 | Groupon",
+  "deal_url": "https://www.groupon.com/deals/heavenly-massage-18",
+  "merchant_name": "Heavenly Massage",
+  "merchant_website": "http://www.heavenlymassage.com",
+  "merchant_rating": 4.63,
+  "merchant_review_total": 19404,
+  "category_path": [
+    "Local",
+    "Beauty And Spas",
+    "Nail Salons",
+    "Mani Pedi",
+    "Salons",
+    "V Nail Salons"
+  ],
+  "breadcrumbs": [
+    "local",
+    "beauty-and-spas",
+    "nail-salons",
+    "mani-pedi"
+  ],
+  "badges": [
+    "Best Rated"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": true
+  },
+  "groupon_rating": "4.6",
+  "sold_quantity_message": "5,000+",
+  "pricing_options": [
+    {
+      "id": "1c0e004a-fa03-4c2b-8c6d-79b3809bea8b",
+      "title": "Pedicure with Aromatherapy",
+      "deal_price": 54.99,
+      "original_price": 60.0,
+      "discount_pct": 18.0,
+      "discount_label": "-18%",
+      "savings": 5.01,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $5.50 Off Ends 5/8",
+        "price": 49.49,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 44.54,
+      "promo_message": "Extra $4.95 off",
+      "address": "1221 North State Pkwy, Chicago, IL US",
+      "buy_url": "https://www.groupon.com/deals/heavenly-massage-18/confirmation?pledge_id=1c0e004a-fa03-4c2b-8c6d-79b3809bea8b"
+    },
+    {
+      "id": "7b681d44-e785-4827-b4f6-c18a9849bcac",
+      "title": "No-Chip Manicure with Aromatherapy",
+      "deal_price": 54.99,
+      "original_price": 60.0,
+      "discount_pct": 18.0,
+      "discount_label": "-18%",
+      "savings": 5.01,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "680+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $5.50 Off Ends 5/8",
+        "price": 49.49,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 44.54,
+      "promo_message": "Extra $4.95 off",
+      "address": "1221 North State Pkwy, Chicago, IL US",
+      "buy_url": "https://www.groupon.com/deals/heavenly-massage-18/confirmation?pledge_id=7b681d44-e785-4827-b4f6-c18a9849bcac"
+    },
+    {
+      "id": "2baa6a7d-1a87-4e41-b374-e310abc227df",
+      "title": "Manicure and Pedicure with Aromatherapy",
+      "deal_price": 79.99,
+      "original_price": 95.0,
+      "discount_pct": 24.0,
+      "discount_label": "-24%",
+      "savings": 15.01,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $8 Off Ends 5/8",
+        "price": 71.99,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 64.79,
+      "promo_message": "Extra $7.2 off",
+      "address": "1221 North State Pkwy, Chicago, IL US",
+      "buy_url": "https://www.groupon.com/deals/heavenly-massage-18/confirmation?pledge_id=2baa6a7d-1a87-4e41-b374-e310abc227df"
+    }
+  ],
+  "highlights": [
+    "Morton Grove: Mon-Sat: 9:00 AM - 10:30 PM | Sun: 9:00 AM - 9:30 PM",
+    "Mount Prospect: Mon-Sat: 9:00 AM - 9:00 PM | Sun: 9:00 AM - 7:00 PM",
+    "Chicago: Mon-Fri: 9:00 AM - 10:00 PM | Sat: 9:00 AM - 8:00 PM | Sun: 9:00 AM - 7:00 PM",
+    "Schaumburg: Mon-Fri: 9:00 AM - 10:00 PM | Sat: 9:00 AM - 8:00 PM | Sun: 9:00 AM - 7:00 PM",
+    "Orland Park: Mon-Fri: 9:00 AM - 9:00 PM | Sat: 9:00 AM - 8:00 PM | Sun: 9:00 AM - 7:00 PM",
+    "60 or 90 Minute Single Massage",
+    "60 or 90 Minute Massage Session for Two",
+    "Spa Day Packages",
+    "Massage and Facial for One or Two",
+    "CBD Oil Massages and Facials",
+    "Hydra Peel Facial Session",
+    "Massage with Stress Relief Gun Session",
+    "Meditation and Steam Shower Session",
+    "Massages, Facials, & Pampering Packages",
+    "Massage's Detoxifying Mud Wrap & Sugar Scrubs Sessions",
+    "40-minute Stretching Session with Aromatherapy"
+  ],
+  "fine_print": [
+    "Additional Info You will be required to provide a valid credit card at time of booking appointment . Gratuity is not included and will be collected at time of service.",
+    "You will be required to provide a valid credit card at time of booking appointment . Gratuity is not included and will be collected at time of service.",
+    "Terms & Conditions Valid only for option purchased. Merchant's standard cancellation policy applies (any fees not to exceed Groupon price). Limit 1 per visit. All goods or services must be used by the same person.",
+    "Valid only for option purchased.",
+    "Merchant's standard cancellation policy applies (any fees not to exceed Groupon price).",
+    "Limit 1 per visit.",
+    "All goods or services must be used by the same person.",
+    "Legal Disclosures Promotional value expires 120 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+    "Promotional value expires 120 days after purchase. Amount paid never expires.",
+    "Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services.",
+    "Learn about Strike-Through Pricing and Savings"
+  ],
+  "fine_print_raw": "Additional Info You will be required to provide a valid credit card at time of booking appointment . Gratuity is not included and will be collected at time of service. Terms & Conditions Valid only for option purchased. Merchant's standard cancellation policy applies (any fees not to exceed Groupon price). Limit 1 per visit. All goods or services must be used by the same person. Legal Disclosures Promotional value expires 120 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "__ref": "FaqItem:215d6ace-2a65-43a1-8536-a8a4b92a3701"
+    },
+    {
+      "__ref": "FaqItem:87b7e24e-ab5e-4f3b-9790-9ff59e715792"
+    },
+    {
+      "__ref": "FaqItem:497bb7c8-4c2b-4428-b4d4-a7c6601f8cbf"
+    },
+    {
+      "__ref": "FaqItem:973d313c-4995-4e10-81d1-f3b5c2a0e616"
+    },
+    {
+      "__ref": "FaqItem:ebbf9114-ad2f-49a6-bcc0-8928b759ce5b"
+    }
+  ],
+  "reviews": {
+    "total": 19404,
+    "rating": "4.6",
+    "distribution": {
+      "_5": {
+        "count": 15529,
+        "percentage": 80
+      },
+      "_4": {
+        "count": 2090,
+        "percentage": 11
+      },
+      "_3": {
+        "count": 805,
+        "percentage": 4
+      },
+      "_2": {
+        "count": 387,
+        "percentage": 2
+      },
+      "_1": {
+        "count": 593,
+        "percentage": 3
+      }
+    },
+    "samples": [
+      {
+        "id": "a0267c82-473c-11f1-9770-42010ab7ca22",
+        "rating": 5,
+        "text": "Excellent service by Kelly and Raminta. Exceeded my expectations.",
+        "created_at": "2026-05-03T23:53:38.667Z",
+        "author": "Gio",
+        "has_media": false
+      },
+      {
+        "id": "27958004-45c7-11f1-af9d-42010ab7ca22",
+        "rating": 5,
+        "text": "Always a great experience! I refuse to go anywhere else.",
+        "created_at": "2026-05-02T02:44:38.521Z",
+        "author": "Guest",
+        "has_media": false
+      },
+      {
+        "id": "aea57080-4505-11f1-884d-42010ab7ca22",
+        "rating": 5,
+        "text": "Great place and staff",
+        "created_at": "2026-05-01T02:32:34.626Z",
+        "author": "John",
+        "has_media": false
+      },
+      {
+        "id": "52fe6a68-441d-11f1-bd10-42010ab7ca22",
+        "rating": 5,
+        "text": "The nail technician was exceptional....she did a great job with my pedicure, great leg massage, and I now have nice fingernails which were in poor shape thanks to her service. Highly recommend!",
+        "created_at": "2026-04-29T23:07:38.656Z",
+        "author": "Paulette",
+        "has_media": false
+      },
+      {
+        "id": "43d7d7ba-43fd-11f1-acae-42010ab7ca22",
+        "rating": 5,
+        "text": "DENNIS WAS THE BEST OMG MY BODY FEEL AMAZING I WENT N THERE BROKEN CAME OUT A NEW WOMAN THANK U DENNIS AND HM DAY SPA💯💯💯💯💯💯💯💯💯💯🙌🏽🙌🏽🙌🏽🙌🏽🙌🏽🙌🏽🤩🤩🤩🤩🤩",
+        "created_at": "2026-04-29T18:57:27.016Z",
+        "author": "Ebony",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/deal/jYw71yjQqwWYt6ptWEHFSH18PW5/jY-4336x2602/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/jYw71yjQqwWYt6ptWEHFSH18PW5/jY-4336x2602/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/jYw71yjQqwWYt6ptWEHFSH18PW5/jY-4336x2602/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/4Aq9VjX3ux7LdygnqKGvFpER1XuZ/4A-5826x3496/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/4Aq9VjX3ux7LdygnqKGvFpER1XuZ/4A-5826x3496/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/4Aq9VjX3ux7LdygnqKGvFpER1XuZ/4A-5826x3496/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/3vPqnf9VktwBBCUdLNnuMaLu2BKU/3v-6021x3612/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/3vPqnf9VktwBBCUdLNnuMaLu2BKU/3v-6021x3612/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/3vPqnf9VktwBBCUdLNnuMaLu2BKU/3v-6021x3612/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2yqnr5SYgRgvRqEN6URJps77q7Uf/2y-5898x3539/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2yqnr5SYgRgvRqEN6URJps77q7Uf/2y-5898x3539/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2yqnr5SYgRgvRqEN6URJps77q7Uf/2y-5898x3539/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/3PsCxcddqDMqLLzt6UhQYJEWvtyW/3P-5806x3484/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/3PsCxcddqDMqLLzt6UhQYJEWvtyW/3P-5806x3484/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/3PsCxcddqDMqLLzt6UhQYJEWvtyW/3P-5806x3484/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2Aw2Zb5eL3wpwrTPQLRgytpmx35z/2A-6720x4032/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2Aw2Zb5eL3wpwrTPQLRgytpmx35z/2A-6720x4032/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2Aw2Zb5eL3wpwrTPQLRgytpmx35z/2A-6720x4032/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2EKuR3q98URw8cz5eRqsdaiUF4no/2E-6542x3926/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2EKuR3q98URw8cz5eRqsdaiUF4no/2E-6542x3926/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2EKuR3q98URw8cz5eRqsdaiUF4no/2E-6542x3926/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/4XxAHQp81dmQEV9gMQ8NdA7fENSS/4X-5874x3524/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/4XxAHQp81dmQEV9gMQ8NdA7fENSS/4X-5874x3524/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/4XxAHQp81dmQEV9gMQ8NdA7fENSS/4X-5874x3524/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2yL9y8LLJEFknwmhRB4iQxXFE3g6/2y-5398x3239/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2yL9y8LLJEFknwmhRB4iQxXFE3g6/2y-5398x3239/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2yL9y8LLJEFknwmhRB4iQxXFE3g6/2y-5398x3239/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/3TFijdRojbCw8L1gSZwJ6KPHaPHF/3T-6457x3874/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/3TFijdRojbCw8L1gSZwJ6KPHaPHF/3T-6457x3874/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/3TFijdRojbCw8L1gSZwJ6KPHaPHF/3T-6457x3874/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [
+    {
+      "__typename": "DealVideo",
+      "youtubeId": "3peLV7LIcZk",
+      "thumbnailUrl": "https://img.youtube.com/vi/3peLV7LIcZk/hqdefault.jpg",
+      "url": "https://www.youtube.com/embed/3peLV7LIcZk"
+    },
+    {
+      "__typename": "DealVideo",
+      "youtubeId": "ZpZNPPUqB18",
+      "thumbnailUrl": "https://img.youtube.com/vi/ZpZNPPUqB18/hqdefault.jpg",
+      "url": "https://www.youtube.com/embed/ZpZNPPUqB18"
+    }
+  ],
+  "location": {
+    "name": "Chicago",
+    "address": "1221 North State Pkwy, Chicago",
+    "street": "1221 North State Pkwy",
+    "city": "Chicago",
+    "state": "IL",
+    "country": "US",
+    "lat": 41.9044263,
+    "lng": -87.6285041,
+    "phone": null,
+    "website": "http://www.heavenlymassage.com",
+    "google_place_id": "GOChIJu45D30_TD4gRJtf8KUSTrDI",
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=41.9044263,-87.6285041",
+    "distance": "1.7 mi",
+    "open_hours": [],
+    "amenities": []
+  },
+  "urgency": {
+    "text": "Selling fast!",
+    "count": null,
+    "type": "SELLING_FAST"
+  },
+  "amenities": [],
+  "ends_at": "2043-04-02T04:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": true,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Heavenly Massage - From $49.49 | Groupon",
+    "meta_description": "Nail Day at Heavenly Massage — Manicure, Pedicure & Aromatherapy Treatments - Up to 24% Off",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/deal/jYw71yjQqwWYt6ptWEHFSH18PW5/jY-4336x2602/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/heavenly-massage-18",
+    "h1": [
+      "Nail Day at Heavenly Massage — Manicure, Pedicure & Aromatherapy Treatments - Up to 24% Off"
+    ],
+    "h2": [
+      "Pedicure with Aromatherapy",
+      "No-Chip Manicure with Aromatherapy",
+      "Manicure and Pedicure with Aromatherapy",
+      "Need To Know Info",
+      "Frequently Asked Questions",
+      "About Heavenly Massage",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Similar deals",
+      "Recommended deals",
+      "More from this merchant"
+    ],
+    "h3": [
+      "Escape from Life’s Daily Grind",
+      "What We Offer",
+      "Why You Should Grab This Offer",
+      "Locations & Hours",
+      "Explore More Heavenly Massage Deals",
+      "Escape from Life’s Daily Grind",
+      "What We Offer",
+      "Why You Should Grab This Offer",
+      "Locations & Hours",
+      "Explore More Heavenly Massage Deals",
+      "Additional Info",
+      "Terms & Conditions",
+      "Legal Disclosures",
+      "What service options are available through Heavenly Massage's Relax & Rejuvenate: Expert Manicures & Pedicures with Aromatherapy deal?",
+      "Which Illinois locations can I visit to redeem the Relax & Rejuvenate: Expert Manicures & Pedicures with Aromatherapy deal?",
+      "What is the No-Chip Manicure with Aromatherapy option at Heavenly Massage?",
+      "Does Heavenly Massage offer services beyond nail care?",
+      "What categories do the services at Heavenly Massage fall under?",
+      "Morton Grove",
+      "Chicago",
+      "Mount Prospect",
+      "Schaumburg",
+      "Orland Park",
+      "Refresh Your Style with No Chip Manicure and/or No Chip Pedicure",
+      "Up to 42% Off on Nail Salon - Mani-Pedi at Artis Nail and Spa Inc",
+      "Spa Pedicure, Gel X Manicure or Gel Mani & Spa Pedi Combo",
+      "Rejuvenate With a Manicure, Pedicure, Massage & Scrub",
+      "Treat Yourself to One Classic or Gel Manicure or/and Pedicure Sessions",
+      "Get Nail Salon - Pedicure Service",
+      "No Chip and Classic Mani Pedi Services for First Time Guests",
+      "Pedicure, No Chip Manicure, Gel X Manicure Extended Nails/Spa Pedicure",
+      "Up to 47% Off on Mani-Pedi at The Nail House On Clybourn",
+      "Up to 55% Off on Nail Salon - Mani-Pedi at Casa Glam Spa",
+      "Pamper Yourself with One Spa Manicure, Pedicure or Both",
+      "Pamper Your Hands & Feet w/ Dip, Gel, Acrylic, Or Deluxe Volcano Care",
+      "Full Spa Day at Heavenly Massage —Massage, Facial & Nail Care Packages",
+      "Sparkle and Shine: One or Two No-Chip Manicures at Hollywood Nail Bar",
+      "Manicure and Pedicure Combo with Collagen Mask, Reflexology & More",
+      "Get a no-chip manicure and pedicure or deep tissue massage",
+      "Couples Massage or Manicure & Pedicure, Facial, or More",
+      "Get Beautiful Gel Nails with a No-Chip Manicure Experience",
+      "Elevate Your Nails: Select Nail Spa & Boutique's Dip Powder and No-Chip Manicures or Gel Full Set- Up to 20% Off",
+      "Pamper Yourself with Massage, Facial & Manicure at Tamor Wellness Spa",
+      "Get a Customized Airbrush Spray Tan for a Radiant Glow",
+      "Get Manicure or Pedicure with Gel/No-Chip or Classic Polish + Paraffin",
+      "Up to 56% Off on Spray Tanning at Celebrity Skin",
+      "Relax and Refresh with One Spa Manicure or Spa Pedicure",
+      "Experience Instant Stress Relief with Aromatherapy & Massage Sessions!",
+      "Massage + Facial Package at Heavenly Massage Solo or Couples",
+      "Swedish or Deep-Tissue Massage for 2 w/ Aromatherapy and Enhancements",
+      "HydraPeel & European Facial Treatments at Heavenly Massage",
+      "Sugar Scrub & Mud Wrap with Aromatherapy & Steam"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Beauty & Spas",
+      "Nail Salons",
+      "Mani Pedis"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1679625,
+    "script_count": 159,
+    "stylesheet_count": 3,
+    "image_tag_count": 55,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "NailSalon",
+      "ProductGroup",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
+  }
+}

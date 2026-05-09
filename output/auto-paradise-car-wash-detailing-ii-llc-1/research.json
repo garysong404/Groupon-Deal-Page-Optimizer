@@ -1,0 +1,108 @@
+{
+  "deal_slug": "auto-paradise-car-wash-detailing-ii-llc-1",
+  "researched_at": "2026-05-08T21:30:00Z",
+  "_groupon_price_used": 8.0,
+  "_limited_sale_price": 7.2,
+  "_groupon_original_price": 10.0,
+  "direct_booking": {
+    "price_per_person": 10.0,
+    "source_url": "https://www.autoparadisewash.com",
+    "notes": "Auto Paradise Car Wash & Detailing at 7300 South Orange Blossom Trail, Orlando FL (also Kissimmee location). Four wash tiers: Basic ($8/Groupon, was $10), Tiki ($12, was $15), Oasis ($16, was $20), Paradise ($20, was $25). With MOM promo: Basic $6.48, Tiki $9.72, Oasis $12.96, Paradise $16.20. Repurchase every 30 days (great for regular wash customers). 360-day promotional value expiry. No hours listed in audit data.",
+    "booking_friction": "No hours in audit. Repurchase every 30 days. Limit 2 per booking, 1 per visit. Not valid with other offers. Title claims 'up to 56% off' but actual base discount is 28% for all tiers."
+  },
+  "competitors": [
+    {
+      "name": "Other Orlando car washes",
+      "city": "Orlando, FL",
+      "price_per_person": null,
+      "price_notes": "Typical car wash in Orlando: $10–$20 for mid-tier automatic",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.groupon.com",
+      "distance_from_subject": "Various",
+      "key_differentiator": "Auto Paradise is on South Orange Blossom Trail — a high-traffic corridor serving multiple neighborhoods south of downtown Orlando."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": null,
+    "google_rating": 3.68,
+    "google_review_count": 242,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Friendly, ultra-friendly staff",
+      "Quick, efficient service",
+      "Car shines after visit",
+      "Good value especially with Groupon"
+    ],
+    "negative_themes": [
+      "22% 1-star reviews — significant complaint rate",
+      "3.7-star rating is well below category average",
+      "Unclear what negative experiences involve — equipment? service quality? complaints about value?"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "What a great experience. The staff was ultra friendly and my ride shines!"
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Awesome and quick service!!"
+      }
+    ],
+    "review_quotes_negative": []
+  },
+  "deal_value_assessment": {
+    "groupon_price": 8.0,
+    "direct_price": 10.0,
+    "actual_savings_dollars": 2.0,
+    "actual_savings_pct": 20.0,
+    "groupon_displayed_discount": "-28%",
+    "verdict": "risky",
+    "verdict_reasoning": "Auto Paradise at 3.7★ (Groupon shows 3.7) with 22% 1-star reviews is an underperforming deal. The title claims 'up to 56% off' but the actual discount is 28% for all tiers — a significant overstatement. At $6.48 with MOM for the Basic wash, this is a low price point but the quality and experience risk is notable. The 30-day repurchase window is buyer-friendly for regulars. However, the 22% 1-star rate will deter repeat conversions without content changes.",
+    "best_competitor_price": null,
+    "groupon_vs_competitor": "At $6.48–$16.20 with MOM, Auto Paradise is price-competitive for Orlando car washes. The base 28% discount is below the '56% off' headline claim — a credibility issue worth addressing."
+  },
+  "category_context": {
+    "category": "Car Wash — Multi-tier Express/Automatic, Orlando FL",
+    "typical_price_range": "$10–$25 for car wash in Orlando FL",
+    "typical_groupon_discount": "40–60% off for car wash deals",
+    "market_position": "Auto Paradise occupies a mid-range car wash position on a high-traffic Orlando corridor with a tiered pricing model. The 30-day repurchase window is exceptionally buyer-friendly — monthly regulars can buy repeatedly. The 3.7-star rating and 22% 1-star reviews are the primary barriers to growth.",
+    "notes": "Wash tiers (Basic, Tiki, Oasis, Paradise) are not described with specific inclusions in current highlights — buyers cannot determine what each tier offers beyond vague descriptors. The title's '56% off' claim doesn't match the actual 28% discount for any tier — a credibility risk."
+  },
+  "content_gaps": [
+    {
+      "gap": "Title claims 'up to 56% off' but all tiers are 28% off — overstated discount",
+      "evidence": "All four pricing options show -28% discount. The '56% off' title claim is inaccurate and could constitute misleading advertising. With MOM promo, maximum is approximately 35% off ($6.48 vs. $10 Basic).",
+      "impact": "high"
+    },
+    {
+      "gap": "Wash tier inclusions not described — buyers don't know what Basic vs. Tiki vs. Oasis vs. Paradise include",
+      "evidence": "Current highlights: 'Basic Wash Voucher: A quick and effective exterior clean'; 'Tiki Wash Voucher: Mid-tier wash with extra shine benefits'; 'Oasis Wash: Enhanced wash with added protective features'; 'Paradise Wash: Comprehensive care including advanced coatings.' These descriptions are vague marketing copy with no specific service list.",
+      "impact": "high"
+    },
+    {
+      "gap": "22% 1-star review rate not addressed — no quality commitment or complaint resolution in highlights",
+      "evidence": "3.7★ overall with 22% 1-star reviews is a significant trust deficit. No quality commitment or satisfaction policy mentioned anywhere on the page to counter the negative review signal.",
+      "impact": "high"
+    },
+    {
+      "gap": "Location address and hours not in highlights — no phone number",
+      "evidence": "Address is 7300 South Orange Blossom Trail, Orlando FL. No phone or hours in audit data. This is the minimum information buyers need to plan a visit.",
+      "impact": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Auto Paradise Car Wash & Detailing — Groupon Deal",
+      "url": "https://www.groupon.com/deals/auto-paradise-car-wash-detailing-ii-llc-1"
+    },
+    {
+      "title": "Auto Paradise — Official Website",
+      "url": "https://www.autoparadisewash.com"
+    }
+  ]
+}

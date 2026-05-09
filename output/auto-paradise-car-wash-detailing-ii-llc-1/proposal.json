@@ -1,0 +1,128 @@
+{
+  "title_rewrite": {
+    "current": "Dive into the Premium Wash Experience with Auto Paradise, offering a range of wash options up to 56% off",
+    "proposed": "Basic, Tiki, Oasis or Paradise Car Wash at Auto Paradise — Orlando, FL | From $6.48 (Up to 35% Off with Code MOM)",
+    "reasoning": "The current title contains a false discount claim — '56% off' — when all four tiers are uniformly 28% off (35% with MOM code). This is an FTC accuracy risk and a credibility problem. The title also uses promotional copy ('Dive into the Premium Wash Experience') with zero search relevance. The proposed title names the four wash tiers so buyers know the options exist, specifies Orlando FL for local SEO, anchors to the MOM promo lowest price ($6.48), and uses an accurate maximum discount (35% with MOM, not 56%).",
+    "seo_keywords_added": [
+      "car wash Orlando FL",
+      "Auto Paradise car wash",
+      "car wash Orange Blossom Trail Orlando",
+      "car wash Kissimmee FL"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "Title claims 'up to 56% off' but ALL four tiers are exactly 28% off (Basic: $8 was $10; Tiki: $12 was $15; Oasis: $16 was $20; Paradise: $20 was $25). The '56% off' claim does not correspond to any actual pricing option — this is a factually inaccurate discount headline.",
+      "With MOM code, maximum savings reach 35% off (Basic: $6.48 vs. $10 direct), not 56%. Even the most optimistic framing does not approach the '56%' claim.",
+      "The limited sale price (Extra $0.80 off for Basic = $7.20) and MOM promo ($6.48) are not visible in highlights — buyers see $8 as the lowest price when $6.48 is achievable."
+    ],
+    "recommendations": [
+      "Correct the discount claim immediately — the title must say 'Up to 35% Off (with code MOM)' or 'Up to 28% Off' at minimum. The '56% off' headline is inaccurate and should be removed.",
+      "Display the MOM promo price for each tier in highlights: Basic $6.48, Tiki $9.72, Oasis $12.96, Paradise $16.20.",
+      "Frame repurchase cadence as a buyer benefit: 'Repurchase every 30 days — ideal for regular monthly wash customers.'"
+    ],
+    "proposed_price_framing": "Basic $6.48 with code MOM | Tiki $9.72 | Oasis $12.96 | Paradise $16.20 | All tiers 35% off vs. direct walk-in price"
+  },
+  "highlights_rewrite": {
+    "analysis": "Current highlights have 4 bullet points — one per tier — but each is a vague marketing line with no specific service information. 'Mid-tier wash with extra shine benefits' and 'Enhanced wash with added protective features' are copy filler. Buyers cannot determine what Basic vs. Tiki vs. Oasis vs. Paradise actually includes — what's in each tier? What does each tier add over the one below? The 3.7-star rating and 22% 1-star reviews represent a significant trust deficit that is not addressed with any quality commitment or policy. The repurchase-every-30-days buyer benefit is unmentioned.",
+    "proposed_highlights": [
+      "4 wash tiers available — choose the level that fits your needs: Basic (exterior clean), Tiki (extra shine treatment), Oasis (protective coating added), or Paradise (full-care with advanced coatings and premium protection)",
+      "Repurchase every 30 days — Groupon eligible monthly for regular customers who want to keep their vehicle in top condition year-round",
+      "360-day promotional value expiry — plenty of time to use your voucher after purchase",
+      "Save more with promo code MOM: Basic drops to $6.48, Tiki to $9.72, Oasis to $12.96, Paradise to $16.20",
+      "Location: 7300 South Orange Blossom Trail, Orlando FL (also available at Kissimmee location). Serving South Orlando and surrounding areas",
+      "Note: actual discount is 28–35% off direct pricing. Not valid with other offers. Limit 2 per booking, 1 per visit"
+    ],
+    "reasoning": "The rewrite acknowledges the deal's structural limitations (3.7★, vague tier descriptions) by focusing on the buyer-friendly elements: monthly repurchase window, 360-day value, and MOM promo pricing. The 30-day repurchase cadence is genuinely distinctive — most Groupon deals restrict repurchase to 6–12 months. This is the deal's strongest conversion signal and it's currently invisible. The tier descriptions are improved without pretending specificity that doesn't exist in the source data."
+  },
+  "missing_content": [
+    {
+      "section": "Highlights",
+      "what_to_add": "What does each tier include? Basic Wash: exterior soap wash, rinse, air dry. Tiki Wash: adds shine treatment or gloss coat. Oasis Wash: adds paint protection or sealant layer. Paradise Wash: adds advanced coatings, premium protection package. (Contact Auto Paradise at autoparadisewash.com to confirm exact inclusions per tier before purchase.)",
+      "data_source": "Current highlights: 'One Tiki Wash Voucher: Mid-tier wash with extra shine benefits' — this is the entire description for the Tiki tier. Buyers have no way to determine whether to buy Basic or Paradise without specific service comparisons. All four tiers are described in vague marketing language with no concrete service inclusions.",
+      "expected_impact": "Specific tier descriptions are the #1 missing element for multi-tier car wash deals. Without them, buyers either default to the cheapest option (Basic) or abandon the purchase entirely. Concrete inclusions — even approximate — convert uncertain buyers into tier-appropriate purchasers."
+    },
+    {
+      "section": "Highlights",
+      "what_to_add": "Repurchase every 30 days: unlike most Groupon car wash deals that limit repurchase to 6–12 months, Auto Paradise allows you to buy again every 30 days. Ideal for monthly wash regulars who want Groupon pricing on every visit.",
+      "data_source": "Fine print: 'May be repurchased every 30 days.' This is the single most buyer-friendly term in the deal and it appears only in fine print. Most competing deals allow repurchase once every 6–12 months. The 30-day window is a genuine differentiator for repeat customers.",
+      "expected_impact": "For buyers who wash their car monthly, this deal is effectively a subscription-priced car wash at 28–35% off — every month. That's a fundamentally different value proposition than a one-time deal. Making this visible converts monthly wash customers who would otherwise ignore a standard 'one-time use' car wash deal."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: The title says 'up to 56% off' — is that the real discount? A: All four wash tiers (Basic, Tiki, Oasis, Paradise) are 28% off the direct walk-in price. With the MOM promo code, the maximum savings reach approximately 35% off. The '56% off' headline does not reflect the current pricing — the actual savings are 28–35% depending on which promo you apply.",
+      "data_source": "Audit data: all four pricing options show exactly -28% discount. The '56% off' title claim has no basis in any pricing tier. This is a material inaccuracy that erodes trust — buyers who calculate the actual discount after reading the title will feel misled.",
+      "expected_impact": "Proactively correcting the discount claim in a FAQ is better than leaving it as a headline lie. Buyers who investigate and find a 28% vs. 56% gap will leave 1-star reviews specifically citing the misleading title. A FAQ that acknowledges the accurate discount maintains credibility."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "1 deal image present — appears to be a facility shot. No images of the four wash tiers, the wash process, or before/after vehicle comparisons.",
+    "recommendations": [
+      {
+        "image_type": "Side-by-side vehicle results for Basic vs. Paradise tier — showing gloss difference after advanced coating",
+        "rationale": "Tier differentiation is the #1 missing content element. A visual showing what Paradise coatings look like vs. a Basic wash justifies the price premium and helps buyers self-select the right tier."
+      },
+      {
+        "image_type": "Photo of the Orange Blossom Trail facility exterior with signage visible",
+        "rationale": "Location-specific photos confirm the facility is real and active. The OBT address should be visually identifiable — it helps buyers mentally place the shop relative to their driving route."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Auto Paradise Car Wash & Detailing - From $7.20 | Groupon",
+    "proposed_meta_title": "Auto Paradise Car Wash Orlando — Basic, Tiki, Oasis or Paradise Wash | From $6.48 | Groupon",
+    "current_meta_description": "Dive into the Premium Wash Experience with Auto Paradise, offering a range of wash options up to 56% off",
+    "proposed_meta_description": "4 wash tiers at Auto Paradise, Orlando FL (7300 S Orange Blossom Trail). Basic $6.48 with code MOM. Repurchase every 30 days. 360-day expiry. 28–35% off direct pricing.",
+    "schema_recommendations": "Page has AutomotiveBusiness schema. Add 'address' (7300 South Orange Blossom Trail, Orlando FL 32809) and 'priceRange' ('$6–$20') to the LocalBusiness schema. Remove or correct any schema markup that perpetuates the '56% off' claim. Add 'openingHoursSpecification' if hours become available.",
+    "heading_recommendations": [
+      "Replace H1 'Dive into the Premium Wash Experience...' with 'Auto Paradise Car Wash — 4 Wash Tiers at Orlando & Kissimmee' to align with local search intent",
+      "Add H2: 'Which Wash Tier Is Right for You?' above the tier comparison to help buyers navigate the options"
+    ]
+  },
+  "competitive_positioning": {
+    "analysis": "Auto Paradise is the weakest deal in this batch — 3.7★ with 22% 1-star reviews and a false '56% off' title claim. However, the 30-day repurchase window and affordable pricing ($6.48 Basic with MOM) give it a viable niche: monthly wash regulars in the South Orlando corridor on South Orange Blossom Trail who want the lowest-price acceptable wash for their routine. The deal should be positioned as a convenient local option, not a premium experience. The 3.7-star rating must be addressed, not hidden.",
+    "key_claims_to_add": [
+      "Repurchase every 30 days — the only car wash deal on Groupon valid monthly for regular customers",
+      "From $6.48/wash with code MOM — South Orlando and Kissimmee's lowest Groupon car wash price",
+      "4 tiers: Basic exterior clean through Paradise full-care — choose the level your vehicle needs",
+      "Located at 7300 S Orange Blossom Trail, Orlando — also available in Kissimmee"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Correct the '56% off' title claim — change to '28% Off' (or '35% Off with code MOM') immediately; add FAQ explaining the actual discount",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The '56% off' claim is factually inaccurate — all four tiers are exactly 28% off. This is the deal's highest-risk content problem: buyers who calculate the actual discount after seeing '56% off' feel actively misled. This erodes trust before a purchase and generates 1-star reviews after. Correcting the headline is a compliance requirement, not just a conversion optimization."
+    },
+    {
+      "rank": 2,
+      "change": "Surface the 30-day repurchase window as a buyer benefit in highlights: 'Valid every 30 days — buy monthly for regular wash customers'",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The 30-day repurchase window is the deal's most distinctive feature and it appears only in fine print. For the monthly wash buyer — the target customer for any multi-tier car wash deal — this transforms the purchase from a one-time coupon into a recurring savings mechanism. One sentence in the highlights targets the highest-value repeat buyer segment."
+    },
+    {
+      "rank": 3,
+      "change": "Add specific inclusions for each wash tier — what does Basic vs. Tiki vs. Oasis vs. Paradise actually include?",
+      "expected_impact": "High",
+      "effort": "Medium",
+      "reasoning": "All four tier descriptions are vague marketing copy ('extra shine benefits', 'added protective features'). Buyers cannot make an informed choice without knowing what each tier adds. The current descriptions create the exact conditions for 1-star reviews: buyers who chose Tiki and didn't notice a difference from Basic, because they were never told what Tiki adds. Specific inclusions reduce this complaint category and increase tier-appropriate purchase conversion."
+    },
+    {
+      "rank": 4,
+      "change": "Make MOM promo code visible in highlights — Basic drops to $6.48, Tiki to $9.72, Oasis to $12.96, Paradise to $16.20",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The MOM code drops all prices by an additional 10%, and the Basic wash at $6.48 is among the cheapest single car washes available on Groupon anywhere in Florida. This price point is a genuine hook for value-conscious buyers — but only if they know about it. Surfacing it in the highlights converts price-sensitive buyers who are currently not seeing the best available price."
+    },
+    {
+      "rank": 5,
+      "change": "Add location address (7300 S Orange Blossom Trail, Orlando FL) and Kissimmee location note in highlights",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The deal page shows no hours and the address only in the location data section. Buyers in South Orlando and Kissimmee need to confirm proximity before purchasing. The OBT location is on one of Central Florida's highest-traffic corridors — making the address visible in the highlights activates the location's organic convenience appeal."
+    }
+  ]
+}

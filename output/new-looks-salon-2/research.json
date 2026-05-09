@@ -1,0 +1,133 @@
+{
+  "deal_slug": "new-looks-salon-2",
+  "researched_at": "2026-05-09T03:15:00Z",
+  "_groupon_price_used": 40.0,
+  "_limited_sale_price": null,
+  "_groupon_original_price": 70.0,
+  "direct_booking": {
+    "price_per_person": 70.0,
+    "source_url": "https://www.newlookssalon.com/service-page/nails",
+    "notes": "New Looks Salon is a nail and hair salon at 840 Foothill Blvd, La Cañada Flintridge, CA 91011. Services include pedicure, gel manicure, nail fill-in, and toe nail fill-in. Merchant website (newlookssalon.com) offers online booking. Direct pricing: luxury pedicure and gel manicure combo priced at $117 on Groupon vs. $70 direct for luxury pedicure alone suggests these are bundled deal tiers.",
+    "booking_friction": "Appointment-based — online booking via merchant website. No walk-in confirmation available."
+  },
+  "competitors": [
+    {
+      "name": "H2O Nails Spa",
+      "city": "La Cañada Flintridge, CA",
+      "price_per_person": null,
+      "price_notes": "Located at 653 Foothill Blvd, same street. Competitor nail salon with separate Groupon listing.",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.groupon.com/biz/la-canada-flintridge-ca/h2o-nails-spa",
+      "distance_from_subject": "~0.2 miles",
+      "key_differentiator": "Direct local competitor with Groupon presence."
+    },
+    {
+      "name": "Melody Nails",
+      "city": "La Cañada Flintridge, CA",
+      "price_per_person": null,
+      "price_notes": "At 962 Foothill Blvd — on the same street. Also has Groupon listing.",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.groupon.com/biz/la-canada-flintridge-ca/melody-nails",
+      "distance_from_subject": "~0.3 miles",
+      "key_differentiator": "Direct local competitor with Groupon presence."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": 19,
+    "google_rating": 2.38,
+    "google_review_count": 8,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Tech was very nice, clean facility",
+      "No issues using Groupon voucher (one reviewer)"
+    ],
+    "negative_themes": [
+      "Nails popping off shortly after service with refund refusals",
+      "Long wait times despite few customers in the salon",
+      "Waxing burns reported",
+      "Very few reviews (8 total) — insufficient data to assess consistent quality"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "Excellent service! I fully recommend this nail salon."
+      }
+    ],
+    "review_quotes_negative": [
+      {
+        "source": "Yelp/Google review",
+        "quote": "Nails popping off after installation with refund refusals."
+      },
+      {
+        "source": "Yelp/Google review",
+        "quote": "Long wait times even when there weren't many people in the salon."
+      }
+    ]
+  },
+  "deal_value_assessment": {
+    "groupon_price": 40.0,
+    "direct_price": 70.0,
+    "actual_savings_dollars": 30.0,
+    "actual_savings_pct": 42.9,
+    "groupon_displayed_discount": "-49%",
+    "verdict": "poor",
+    "verdict_reasoning": "At $40 vs. $70 direct, the savings are real. However, the merchant's 2.4/5 Groupon rating (only 8 reviews) and documented complaints (nails popping off, long waits, refund refusals) represent significant quality risk. Two local competitors (H2O Nails Spa, Melody Nails) on the same street likely offer higher confidence at similar Groupon price points. With only 30+ sold, this deal has not built buyer trust.",
+    "best_competitor_price": null,
+    "groupon_vs_competitor": "Insufficient competitor pricing data. H2O Nails Spa and Melody Nails both have Groupon listings on Foothill Blvd — direct comparison not available but buyers have local alternatives."
+  },
+  "category_context": {
+    "category": "Nail Salon — Luxury Pedicure and Gel Manicure, La Cañada Flintridge CA",
+    "typical_price_range": "$35–$70 for luxury pedicure; $30–$50 for gel manicure in the Los Angeles suburbs",
+    "typical_groupon_discount": "35–55% off for nail salon deals",
+    "market_position": "New Looks Salon is an underperforming deal with a 2.4/5 rating and only 30+ sold. With 2 local competitors on the same street and documented quality complaints, the path to conversion improvement requires addressing trust barriers directly.",
+    "notes": "The 2.4/5 Groupon rating is driven by only 8 reviews — bimodal split (2 five-stars, 4 one-stars). The small review sample means the rating is volatile but the documented complaints (nail durability, wait times) are real friction points."
+  },
+  "content_gaps": [
+    {
+      "gap": "No mention of nail durability, quality guarantee, or correction policy — top concern given documented complaints",
+      "evidence": "Yelp/Google review: 'Nails popping off after installation with refund refusals.' With a 2.4-star rating driven by this theme, the deal page must address it proactively or buyers will be deterred by reviews.",
+      "impact": "high"
+    },
+    {
+      "gap": "Wait time disclosure missing — reviews cite long waits despite low customer volume",
+      "evidence": "Review: 'Long wait times even when there weren't many people in the salon.' For a high-consideration purchase like gel nails, unexpected wait times convert a minor annoyance into a 1-star review.",
+      "impact": "high"
+    },
+    {
+      "gap": "No portfolio photos of actual nail work — buyers cannot assess quality",
+      "evidence": "Nail salon category: photos of actual work are the #1 conversion factor. With a 2.4-star rating, the absence of quality photos removes the only trust-builder available.",
+      "impact": "high"
+    },
+    {
+      "gap": "Booking process not stated — appointment required or walk-in?",
+      "evidence": "Fine print is empty. No booking instruction in highlights. Buyers don't know whether to call ahead or walk in.",
+      "impact": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "title": "New Looks Salon — Official Website",
+      "url": "https://www.newlookssalon.com/"
+    },
+    {
+      "title": "New Looks Salon — Yelp",
+      "url": "https://www.yelp.com/biz/new-looks-salon-la-ca%C3%B1ada-flintridge"
+    },
+    {
+      "title": "New Looks Salon — Yahoo Local",
+      "url": "https://local.yahoo.com/info-230241741-new-looks-salon-la-canada-flintridge/"
+    },
+    {
+      "title": "New Looks Salon — Groupon Deal",
+      "url": "https://www.groupon.com/deals/new-looks-salon-2"
+    }
+  ]
+}

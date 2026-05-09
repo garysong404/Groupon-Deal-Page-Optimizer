@@ -1,0 +1,443 @@
+{
+  "url": "https://www.groupon.com/deals/three-oaks-car-wash-1?redemptionLocationId=e5bdc4fe-4259-b000-0000-013a8fb27773",
+  "final_url": "https://www.groupon.com/deals/three-oaks-car-wash-1?redemptionLocationId=e5bdc4fe-4259-b000-0000-013a8fb27773",
+  "slug": "three-oaks-car-wash-1",
+  "scraped_at": "2026-05-08T19:56:47Z",
+  "title": "Transform Your Ride with Three Oaks Car Wash's Silver or Gold Level Car Wash (Up to 36% Off)",
+  "subtitle": "",
+  "seo_title": "Three Oaks Car Wash - From $85.50 - Schaumburg | Groupon",
+  "deal_url": "https://www.groupon.com/deals/three-oaks-car-wash-1",
+  "merchant_name": "Three Oaks Car Wash",
+  "merchant_website": "http://threeoakscarwash.com",
+  "merchant_rating": 4.73,
+  "merchant_review_total": 132,
+  "category_path": [
+    "Local",
+    "Automotive",
+    "Auto Cleaning",
+    "Car Wash"
+  ],
+  "breadcrumbs": [
+    "local",
+    "automotive",
+    "auto-cleaning",
+    "car-wash"
+  ],
+  "badges": [
+    "Best Rated",
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": false
+  },
+  "groupon_rating": "4.7",
+  "sold_quantity_message": "20+",
+  "pricing_options": [
+    {
+      "id": "d4382013-459e-4bc1-a62b-61c85b84acf2",
+      "title": "5 Pack of Silver Level Car Wash",
+      "deal_price": 96.0,
+      "original_price": 124.54,
+      "discount_pct": 31.0,
+      "discount_label": "-31%",
+      "savings": 28.54,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "3",
+      "expires_at": "2026-10-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $9.60 Off Ends 5/8",
+        "price": 86.4,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 77.76,
+      "promo_message": "Extra $8.64 off",
+      "address": "985 W Wise Rd, Schaumburg, IL US",
+      "buy_url": "https://www.groupon.com/deals/three-oaks-car-wash-1/confirmation?pledge_id=d4382013-459e-4bc1-a62b-61c85b84acf2"
+    },
+    {
+      "id": "7845ba41-4af7-4f15-94e7-d4bf948f087b",
+      "title": "10 Pack of Silver Level Car Wash",
+      "deal_price": 180.0,
+      "original_price": 249.09,
+      "discount_pct": 35.0,
+      "discount_label": "-35%",
+      "savings": 69.09,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "3",
+      "expires_at": "2026-10-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $18 Off Ends 5/8",
+        "price": 162.0,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 145.8,
+      "promo_message": "Extra $16.2 off",
+      "address": "985 W Wise Rd, Schaumburg, IL US",
+      "buy_url": "https://www.groupon.com/deals/three-oaks-car-wash-1/confirmation?pledge_id=7845ba41-4af7-4f15-94e7-d4bf948f087b"
+    },
+    {
+      "id": "5004ef6c-7dd0-40de-89f0-f4e25964ed68",
+      "title": "5 Pack of Gold Level Car Wash",
+      "deal_price": 95.0,
+      "original_price": 124.54,
+      "discount_pct": 31.0,
+      "discount_label": "-31%",
+      "savings": 29.54,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "20+",
+      "expires_at": "2026-10-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $9.50 Off Ends 5/8",
+        "price": 85.5,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 76.95,
+      "promo_message": "Extra $8.55 off",
+      "address": "985 W Wise Rd, Schaumburg, IL US",
+      "buy_url": "https://www.groupon.com/deals/three-oaks-car-wash-1/confirmation?pledge_id=5004ef6c-7dd0-40de-89f0-f4e25964ed68"
+    },
+    {
+      "id": "e185f96c-82e2-4949-888a-d2cf8332cb28",
+      "title": "10 Pack of Gold Level Car Wash",
+      "deal_price": 220.0,
+      "original_price": 311.48,
+      "discount_pct": 36.0,
+      "discount_label": "-36%",
+      "savings": 91.48,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1",
+      "expires_at": "2026-10-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $22 Off Ends 5/8",
+        "price": 198.0,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 178.2,
+      "promo_message": "Extra $19.8 off",
+      "address": "985 W Wise Rd, Schaumburg, IL US",
+      "buy_url": "https://www.groupon.com/deals/three-oaks-car-wash-1/confirmation?pledge_id=e185f96c-82e2-4949-888a-d2cf8332cb28"
+    }
+  ],
+  "highlights": [
+    "5 Pack of Silver Level Car Wash: A thorough wash package including Full-Service Wash and Towel Dry",
+    "5 Pack of Gold Level Car Wash: Enhanced package adding Tire Dressing and extra sealant layers",
+    "10 Pack of Silver Level Car Wash: Double the washes for consistent shine all year long",
+    "10 Pack of Gold Level Car Wash: Comprehensive care with added polish and protection",
+    "Silver Package (Full-Service Wash, Paint & Clear Coat Sealer, On-Line Wheel Brite Deep Scrub, Double Underbody Bath, and Towel Dry)",
+    "Gold Package (Includes everything in the Silver Package plus Tire Dressing Hand Applied, Triple Polish and Protectant, and extra layers of sealant for long-lasting shine)"
+  ],
+  "fine_print": [
+    "Additional Info Valid only for option purchased. Walk-ins welcome. No booking required, present Groupon on arrival.",
+    "Valid only for option purchased. Walk-ins welcome. No booking required, present Groupon on arrival.",
+    "Terms & Conditions May be repurchased every 180 days. Limit 2 per person(s), may buy 2 additional as gift(s).",
+    "May be repurchased every 180 days.",
+    "Limit 2 per person(s), may buy 2 additional as gift(s).",
+    "Legal Disclosures Promotional value expires 150 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+    "Promotional value expires 150 days after purchase. Amount paid never expires.",
+    "Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services.",
+    "Learn about Strike-Through Pricing and Savings"
+  ],
+  "fine_print_raw": "Additional Info Valid only for option purchased. Walk-ins welcome. No booking required, present Groupon on arrival. Terms & Conditions May be repurchased every 180 days. Limit 2 per person(s), may buy 2 additional as gift(s). Legal Disclosures Promotional value expires 150 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "__ref": "FaqItem:4f82e943-ffe4-44a7-8bd4-f2d4945e9a3a"
+    },
+    {
+      "__ref": "FaqItem:4e103079-d957-4a0e-a521-b9b0e202f265"
+    },
+    {
+      "__ref": "FaqItem:f492245d-91ef-4b62-8904-9238e0803dbb"
+    },
+    {
+      "__ref": "FaqItem:a3ce6876-2de3-49e6-9e9a-688f48f4cf58"
+    }
+  ],
+  "reviews": {
+    "total": 132,
+    "rating": "4.7",
+    "distribution": {
+      "_5": {
+        "count": 123,
+        "percentage": 93
+      },
+      "_4": {
+        "count": 0,
+        "percentage": 0
+      },
+      "_3": {
+        "count": 0,
+        "percentage": 0
+      },
+      "_2": {
+        "count": 0,
+        "percentage": 0
+      },
+      "_1": {
+        "count": 9,
+        "percentage": 7
+      }
+    },
+    "samples": [
+      {
+        "id": "ab1dc5a6-6d3e-11f0-b03b-42010ab7ca86",
+        "rating": 5,
+        "text": "Love Three Oaks - they do a great job on my car!",
+        "created_at": "2025-07-30T12:13:57.498Z",
+        "author": "Stephanie",
+        "has_media": false
+      },
+      {
+        "id": "1e49ae08-ff8c-4e76-8c8c-189cc5b44a11",
+        "rating": 5,
+        "text": "They do a great job and you have 5 days. If it rains/ snows you can go back for a redo!",
+        "created_at": "2014-12-19T21:59:06.000Z",
+        "author": "Jenny",
+        "has_media": false
+      },
+      {
+        "id": "9ec2a645-2656-41cf-87fa-0a4ea76e9193",
+        "rating": 5,
+        "text": "They do close on days when weather may not be less than perfect....forecast possible rain...I would definitely call ahead. Service is friendly and washes are pretty good. Lots of competition in the area, groupon makes them best value.",
+        "created_at": "2014-12-12T22:38:13.000Z",
+        "author": "john",
+        "has_media": false
+      },
+      {
+        "id": "1e17706c-3c8a-4a8f-810a-8b0dd2c19ec2",
+        "rating": 5,
+        "text": "They do a great job and have been in business for years. They offer all different levels of clean...from the $5 express to a total detail.",
+        "created_at": "2014-12-10T18:55:14.000Z",
+        "author": "Patti",
+        "has_media": false
+      },
+      {
+        "id": "7d8d8925-24ac-4d88-8932-30c308732d14",
+        "rating": 5,
+        "text": "Always pleasant, somedays you have to wait but today it was raining and not too many cars. Always do a good job.",
+        "created_at": "2014-11-23T20:52:47.000Z",
+        "author": "sandra",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/bynder/ngUTZByXvG6p2yV43ffDKjHC5RV/ng-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/bynder/ngUTZByXvG6p2yV43ffDKjHC5RV/ng-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/bynder/ngUTZByXvG6p2yV43ffDKjHC5RV/ng-2048x1229/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [],
+  "location": {
+    "name": "Schaumburg",
+    "address": "985 W Wise Rd, Schaumburg",
+    "street": "985 W Wise Rd",
+    "city": "Schaumburg",
+    "state": "IL",
+    "country": "US",
+    "lat": 42.004266,
+    "lng": -88.104559,
+    "phone": "+18473525400",
+    "website": "http://threeoakscarwash.com",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=42.004266,-88.104559",
+    "distance": "26 mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "08:00 - 18:00",
+        "openNow": true,
+        "startTime": "2026-05-08T08:00:00-05:00",
+        "endTime": "2026-05-08T18:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 6,
+        "displayTime": "08:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-09T08:00:00-05:00",
+        "endTime": "2026-05-09T18:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 7,
+        "displayTime": "09:00 - 17:00",
+        "openNow": false,
+        "startTime": "2026-05-10T09:00:00-05:00",
+        "endTime": "2026-05-10T17:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 1,
+        "displayTime": "08:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-11T08:00:00-05:00",
+        "endTime": "2026-05-11T18:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 2,
+        "displayTime": "08:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-12T08:00:00-05:00",
+        "endTime": "2026-05-12T18:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 3,
+        "displayTime": "08:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-13T08:00:00-05:00",
+        "endTime": "2026-05-13T18:00:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 4,
+        "displayTime": "08:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-14T08:00:00-05:00",
+        "endTime": "2026-05-14T18:00:00-05:00"
+      }
+    ],
+    "amenities": []
+  },
+  "urgency": {
+    "text": "",
+    "count": null,
+    "type": ""
+  },
+  "amenities": [],
+  "ends_at": "2049-08-19T04:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": false,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Three Oaks Car Wash - From $85.50 - Schaumburg | Groupon",
+    "meta_description": "Transform Your Ride with Three Oaks Car Wash's Silver or Gold Level Car Wash (Up to 36% Off)",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/bynder/ngUTZByXvG6p2yV43ffDKjHC5RV/ng-2048x1229/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/three-oaks-car-wash-1",
+    "h1": [
+      "Transform Your Ride with Three Oaks Car Wash's Silver or Gold Level Car Wash (Up to 36% Off)"
+    ],
+    "h2": [
+      "5 Pack of Silver Level Car Wash",
+      "10 Pack of Silver Level Car Wash",
+      "5 Pack of Gold Level Car Wash",
+      "10 Pack of Gold Level Car Wash",
+      "Need To Know Info",
+      "Frequently Asked Questions",
+      "About Three Oaks Car Wash",
+      "Where To Redeem",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "What We Offer",
+      "Why You Should Grab The Offer",
+      "What We Offer",
+      "Why You Should Grab The Offer",
+      "Additional Info",
+      "Terms & Conditions",
+      "Legal Disclosures",
+      "What wash pack options are available through the Keep Your Car Gleaming with Silver or Gold Level Car Wash deal at Three Oaks Car Wash?",
+      "Where is Three Oaks Car Wash located?",
+      "Is the Keep Your Car Gleaming with Silver or Gold Level Car Wash deal suitable for someone who wants multiple washes?",
+      "What category of service does Three Oaks Car Wash fall under?",
+      "Schaumburg",
+      "Up to 10% Off on Airplane Experience at",
+      "Valvoline Instant Oil Change (Up to 19% Off) - 33 Locations",
+      "Schaumburg Boomers Baseball - Up to 43% Off",
+      "Revitalize with a Reflexology Package for Total Relaxation & Detox!",
+      "Enjoy a Relaxing Reflexology Package with Ionic Foot Soak",
+      "Dive into Adventure with PADI Certification Course",
+      "Custom Tattoo Sessions",
+      "Relaxing Couples Massage with Hot Stone and Essential Oil",
+      "Four Ultimate Car Washes at Circle K, Multiple Locations",
+      "Valvoline Instant Oil Change (Up to 19% Off) - 33 Locations",
+      "5% Cash Back at Phat Phat",
+      "$15 For $30 Worth Of Casual Dining",
+      "Enjoy Tex-Mex Favorites for Two or Four, Valid Any Day for Dine-In",
+      "5% Cash Back at Franco's Cucina",
+      "Weekday Lunch or Dinner for 2 or 4+ Guests",
+      "5% Cash Back at Time Out West Sports Pub",
+      "Four Ultimate Car Washes at Circle K, Multiple Locations",
+      "Up to 15% Off on Exterior & Interior Detail - Car at Skokie Hand Car Wash",
+      "Interior, Exterior, or Full Detailing Package for Medium/Small Vehicle",
+      "Exterior and Interior Detailing Services for All Vehicle Sizes",
+      "Up to 55% Off Ceramic Coating and Auto Detailing at Mr. Kleen",
+      "Interior & Exterior Car Wash or Full Detail for All Vehicle Sizes",
+      "Signature Winter Interior Detail for Sedan/SUV and Truck",
+      "Full Service Detail for Car or Truck/SUV at Precision Auto Detailing",
+      "Up to 37% Off Interior & Exterior Detail at Quiroga Car Washes",
+      "Up to 55% Off on Toward Mobile Detailing at Automaid cleaning",
+      "Refresh Your Ride with Interior Detailing or Full Service Detailing",
+      "Complete interior and exterior car detailing services",
+      "Carrectly's car detailing options Interior Car Detailing Package",
+      "Complete air-conditioning recharge service for your car",
+      "Premium Car Care – Wash, Detail & Shine for All Vehicle Sizes",
+      "Up to 35% Off on Exterior & Interior Car Detail at AAG Auto Repair",
+      "Exterior and Interior Car Detail at Final Finish (Up to 20% Off)",
+      "Front and/or Back Brake Pad Replacement",
+      "$39.50 For A Full Synthetic Oil Change (Reg. $79)",
+      "Front or Rear Brake Pads with Optional Rotor Replacement at Meineke Addison"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Oil Change & Maintenance",
+      "Auto Cleaning",
+      "Car Wash"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1698552,
+    "script_count": 159,
+    "stylesheet_count": 3,
+    "image_tag_count": 45,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "AutomotiveBusiness",
+      "ProductGroup",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
+  }
+}

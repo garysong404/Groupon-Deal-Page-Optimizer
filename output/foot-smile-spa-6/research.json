@@ -1,0 +1,208 @@
+{
+  "deal_slug": "foot-smile-spa-6",
+  "researched_at": "2026-05-08T20:01:45Z",
+  "_groupon_price_used": 72.0,
+  "_limited_sale_price": 64.8,
+  "_groupon_original_price": 130.0,
+  "direct_booking": {
+    "price_per_person": 130.0,
+    "source_url": "https://footsmilespa.com/",
+    "notes": "Merchant website (footsmilespa.com) shows only a call-to-book prompt with no published price menu. The $130 figure is taken from the Groupon listed original price. Facebook page notes starting price of $29 for a foot massage; the 75-minute build-your-own massage is priced at $130 per the Groupon listing. A seasonal gift card promo (Buy 6 Get 1 Free, cash only) was advertised Nov–Jan 2026. Gratuity is not included and tip pressure is noted in multiple reviews.",
+    "booking_friction": "By appointment only (phone booking required per website). No online booking portal found on footsmilespa.com. Walk-ins may be accepted but are not confirmed."
+  },
+  "competitors": [
+    {
+      "name": "The NOW Massage Lincoln Park",
+      "city": "Chicago, IL",
+      "price_per_person": 110.0,
+      "price_notes": "50-minute session reported at ~$100 by a reviewer; 80-minute session is the next tier up. No exact 75-minute price published; estimated ~$110–$130 for 80 min non-member based on membership saving ~$10 vs. non-member rate of ~$90/month. Enhancements (deep tissue, cupping, hot stones) cost extra.",
+      "yelp_rating": 4.5,
+      "yelp_review_count": 112,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.yelp.com/biz/the-now-massage-lincoln-park-chicago-4",
+      "distance_from_subject": "~0.7 miles",
+      "key_differentiator": "Private rooms, modern boutique aesthetic, customizable massage styles (therapeutic, relaxation, sports-inspired) with à-la-carte enhancements; monthly membership available; appointments strongly recommended due to high demand."
+    },
+    {
+      "name": "Spavia Day Spa - Lincoln Park",
+      "city": "Chicago, IL",
+      "price_per_person": null,
+      "price_notes": "Exact per-session price not published on website; site notes prices vary by location. Full-day luxury spa experience with robe, retreat room, sandals, and neck pillow included with service booking. Membership tiers available; non-member single service pricing not confirmed via search results. Industry comparables suggest ~$100–$140 for 60–80 min massage at this tier.",
+      "yelp_rating": 4.0,
+      "yelp_review_count": 263,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.yelp.com/biz/spavia-day-spa-lincoln-park-chicago",
+      "distance_from_subject": "~0.9 miles",
+      "key_differentiator": "Full luxury day spa with retreat room, robes, spa sandals, aromatherapy neck pillow, and tea service included; multiple treatment types (massage, facial, body wraps, waxing); awards as luxury day spa brand."
+    },
+    {
+      "name": "Lincoln Park Massage Spa",
+      "city": "Chicago, IL",
+      "price_per_person": null,
+      "price_notes": "Price not confirmed from website or Yelp search results; described as '$$' on Yelp. Reviewer quote references 'reasonable prices.' Specialty: Swedish, deep tissue, aromatherapy, couples massages, foot facials.",
+      "yelp_rating": 4.0,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.yelp.com/biz/lincoln-park-massage-spa-chicago",
+      "distance_from_subject": "~1.1 miles",
+      "key_differentiator": "Established since 2007; described as one of Chicago's premier luxury massage providers; focused on technique variety; parking available on-site."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": 175,
+    "google_rating": 4.2,
+    "google_review_count": 452,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Affordable and reasonable pricing",
+      "Effective pressure and skill at foot reflexology",
+      "Relaxing atmosphere and clean environment",
+      "Massage includes foot soak plus full-body treatment",
+      "Friendly and welcoming staff (when tipping is not an issue)"
+    ],
+    "negative_themes": [
+      "Aggressive and repeated tip solicitation by receptionist",
+      "Inconsistent massage quality — some therapists inexperienced",
+      "Street parking only, can be difficult to find",
+      "Community/open-room setting may not suit guests expecting private rooms",
+      "Website lacks pricing and service details"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Google (via Birdeye)",
+        "quote": "Prices are very reasonable. I told them I like a lot of pressure because I have very sore feet and they delivered."
+      },
+      {
+        "source": "Yelp",
+        "quote": "Our massage included foot soak, head to toe full body massage."
+      }
+    ],
+    "review_quotes_negative": [
+      {
+        "source": "Google (via Birdeye)",
+        "quote": "This place pressures customers for tips aggressively."
+      },
+      {
+        "source": "Google (via Birdeye)",
+        "quote": "The massage was mediocre at best mostly pounding and pulling, not relaxing or therapeutic."
+      }
+    ]
+  },
+  "deal_value_assessment": {
+    "groupon_price": 72.0,
+    "direct_price": 130.0,
+    "actual_savings_dollars": 58.0,
+    "actual_savings_pct": 44.6,
+    "groupon_displayed_discount": "-50% (listed as up to 45% off on Groupon page title)",
+    "verdict": "good",
+    "verdict_reasoning": "At $72 vs. a direct price of $130, the Groupon delivers roughly $58 in savings (~45% off) for a 75-minute customizable massage — a genuinely meaningful discount for this category. The NOW Massage nearby prices a 50-minute session at ~$100, making Foot Smile Spa's Groupon a competitive rate for a longer session, albeit at a lower-end, community-room format rather than a private-room experience. The value is real but partially offset by the spa's inconsistent quality reviews and tip-pressure complaints.",
+    "best_competitor_price": 100.0,
+    "groupon_vs_competitor": "The $72 Groupon price undercuts The NOW Massage's ~$100 non-member 50-minute rate, making it a cheaper entry point for more session time. However, competitors like Spavia and The NOW offer private rooms and more amenities at comparable or only modestly higher price points."
+  },
+  "category_context": {
+    "category": "Chinese foot reflexology and body massage spa (Asian-style community room)",
+    "typical_price_range": "$60–$130 per person for a 60–80 minute massage in Lincoln Park / Chicago",
+    "typical_groupon_discount": "30–50% off for massage/spa deals in this Chicago market",
+    "market_position": "Foot Smile Spa is a value-tier provider in a neighborhood with several mid-to-upscale competitors. The Groupon price of $72 places it at the low end of the local market for a 75-minute session, making it attractive for budget-conscious buyers. However, the open/community-room format and reported service inconsistency may limit repeat conversion compared to private-room studios.",
+    "notes": "The Family Foot Smile Spa (sister location, Morton Grove) advertises starting at $45 for Chinese foot reflexology, suggesting the brand's walk-in value positioning. Facebook lists the Lincoln Park location's starting price at $29 for a foot massage — the 75-minute build-your-own is a premium tier. Spavia and The NOW represent the step-up private-room experience at $100–$140+."
+  },
+  "content_gaps": [
+    {
+      "gap": "Tipping policy and tip pressure not disclosed anywhere on the Groupon deal page or fine print",
+      "evidence": "Multiple Google reviews explicitly describe aggressive, repeated tip solicitation, including one reviewer who was approached outside the building. This is the single most common negative theme and will surprise Groupon buyers who assume the voucher price is all-in.",
+      "impact": "high"
+    },
+    {
+      "gap": "Community/open-room format versus private room not stated on the deal page",
+      "evidence": "Foot Smile Spa's own promotional copy states the massage 'is done partially clothed Asian style in a community room.' Buyers expecting a private massage room (standard at Spavia, The NOW, etc.) will be caught off guard.",
+      "impact": "high"
+    },
+    {
+      "gap": "Exact what-is-included in the '75-minute build-your-own' (massage types, foot soak, etc.) is not specified",
+      "evidence": "Yelp review snippet references 'foot soak, head to toe full body massage' as part of the experience, but the Groupon highlights only say 'Build Your Own Massage.' Buyers cannot determine modality options (Swedish, deep tissue, reflexology combo) without calling.",
+      "impact": "high"
+    },
+    {
+      "gap": "Appointment booking process — phone-only, no online booking available",
+      "evidence": "Merchant website shows only 'Please call to book your appointment now!' with no online scheduler. The Groupon FAQ fields are blank. Buyers accustomed to online booking (as offered by The NOW and Spavia) may be frustrated or miss redemption windows.",
+      "impact": "high"
+    },
+    {
+      "gap": "Parking situation not mentioned — street parking only, can be difficult",
+      "evidence": "Yelp Q&A answer from the business states 'Yes street parking only no parking lot - it could take a while to find a spot.' Lincoln Park is a dense urban neighborhood; buyers should budget extra time.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Clothing requirements for the massage are not disclosed (partially clothed, bring loose pants for foot soak)",
+      "evidence": "A sister-location Yelp review advises to 'wear loose comfortable clothes and come prepared to roll your pants up to the knee because you start with a foot soak in warm water.' The Chicago location's own copy notes 'partially clothed Asian style.' This is non-standard versus typical Western spa draping and should be disclosed upfront.",
+      "impact": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Foot Smile Spa Official Website",
+      "url": "https://footsmilespa.com/"
+    },
+    {
+      "title": "Foot Smile Spa Chicago — Yelp",
+      "url": "https://www.yelp.com/biz/foot-smile-spa-chicago-chicago-9"
+    },
+    {
+      "title": "Foot Smile Spa — Birdeye (Google reviews aggregator)",
+      "url": "https://reviews.birdeye.com/foot-smile-spa-169824213735219"
+    },
+    {
+      "title": "Foot Smile Spa — Facebook",
+      "url": "https://www.facebook.com/footsmilespa/"
+    },
+    {
+      "title": "Foot Smile Spa — GitHub Pages (service descriptions)",
+      "url": "https://foot-smile-spa.github.io/"
+    },
+    {
+      "title": "Groupon Deal Page — Foot Smile Spa",
+      "url": "https://www.groupon.com/deals/foot-smile-spa-6"
+    },
+    {
+      "title": "The NOW Massage Lincoln Park — Yelp",
+      "url": "https://www.yelp.com/biz/the-now-massage-lincoln-park-chicago-4"
+    },
+    {
+      "title": "The NOW Massage Lincoln Park — Official Site",
+      "url": "https://www.thenowmassage.com/boutique/lincoln-park"
+    },
+    {
+      "title": "The NOW Massage — Lincoln Park Chamber of Commerce",
+      "url": "https://www.lincolnparkchamber.com/member/the-now-massage-lincoln-park/"
+    },
+    {
+      "title": "Spavia Day Spa Lincoln Park — Yelp",
+      "url": "https://www.yelp.com/biz/spavia-day-spa-lincoln-park-chicago"
+    },
+    {
+      "title": "Spavia Day Spa Lincoln Park — Official Site",
+      "url": "https://chicagoil.spaviadayspa.com/"
+    },
+    {
+      "title": "Spavia Day Spa Lincoln Park — Massage Pricing",
+      "url": "https://chicagoil.spaviadayspa.com/massage"
+    },
+    {
+      "title": "Lincoln Park Massage Spa — Yelp",
+      "url": "https://www.yelp.com/biz/lincoln-park-massage-spa-chicago"
+    },
+    {
+      "title": "The Family Foot Smile Spa (Morton Grove) — Yelp",
+      "url": "https://www.yelp.com/biz/the-family-foot-smile-spa-morton-grove"
+    },
+    {
+      "title": "Yelp Best Massage near Lincoln Park 2026",
+      "url": "https://www.yelp.com/search?find_desc=Massage&find_loc=Lincoln+Park%2C+Chicago%2C+IL"
+    }
+  ]
+}

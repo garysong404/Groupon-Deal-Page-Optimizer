@@ -1,0 +1,109 @@
+{
+  "title_rewrite": {
+    "current": "Whale Watching Deals & Discounts at Legacy Whale Watch - Up to 52% Off",
+    "proposed": "3-Hour Naturalist-Guided Whale Watching at Legacy Whale Watch, San Diego — From $34.82 (Up to 56% Off)",
+    "reasoning": "Adding 'Naturalist-Guided' immediately communicates the educational premium that reviewers praise. Adding the duration (3 hours), city, and lowest price ($34.82 with MOM promo) gives buyers the information they need without clicking. With MOM, single-person drops to $34.82 vs. $68 direct = 49% off; with limited sale the discount reaches 56% — more accurate and compelling than '52%'.",
+    "seo_keywords_added": [
+      "whale watching San Diego",
+      "whale watch tour Mission Bay",
+      "San Diego whale watching cruise",
+      "naturalist whale watching San Diego"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "All sales final after voucher is viewed — this is a stricter-than-usual policy that means buyers lose refund rights as soon as they open the voucher. This critical policy is buried in fine print."
+    ],
+    "recommendations": [
+      "Feature promo code MOM: 1-person $34.82 (was $68, 49% off), 2-person $66.41, 3-person $95.57, group of 6 at $175.76. Disclose all-sales-final policy prominently."
+    ],
+    "proposed_price_framing": "From $34.82/person (code MOM, was $68 direct) | Group of 6 for $175.76 (code MOM) — save up to 49% on a 3-hour naturalist-guided whale watching tour | Note: all sales final after voucher is viewed"
+  },
+  "highlights_rewrite": {
+    "analysis": "Current highlights cover the basics (departure, location, duration, what to bring) but miss: the naturalist guide (the deal's #1 differentiator per reviews), the multi-deck boat experience, the all-sales-final policy, the online booking URL, and the snack bar framing. The what-to-bring list is useful but passive — it should be in a FAQ, not the primary highlights.",
+    "proposed_highlights": [
+      "3-hour whale watching tour with an on-board naturalist — expert commentary on marine life, whale behavior, and the San Diego coast throughout your trip",
+      "Comfortable boat with multiple deck areas (front, top, rear) — move freely to find the best vantage point; kids can sit near the captain and interact with the guide",
+      "Snack bar on board (cash only) — bring cash for drinks and snacks during the tour",
+      "What to bring: extra layers (ocean temperatures vary), sun protection (hat, sunscreen), camera or binoculars, cash for snack bar",
+      "4.8-star Groupon rating, 2,100+ reviews — 'Best Rated' and 'Trending' badges | Good for families and groups (up to 6-person options available)",
+      "Important: all sales are final after the voucher is viewed — book your date before opening the voucher to redeem",
+      "Book online at sdwhale.com/reserve — use promo code MOM at Groupon checkout first; from $34.82/person (was $68)"
+    ],
+    "reasoning": "Each bullet addresses a documented gap: (1) surfaces the naturalist as the primary differentiator; (2) describes the multi-deck boat and kid-friendly angle; (3) surfaces the snack bar as a feature while disclosing the cash-only requirement; (4) retains the practical what-to-bring list; (5) consolidates social proof; (6) discloses the all-sales-final policy that currently exists only in fine print; (7) provides the booking URL and promo code."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: What happens if we don't see any whales? A: Whale sightings are likely but not guaranteed — they depend on ocean conditions and seasonal migration patterns. Legacy Whale Watch's professional crew and naturalist guide make every effort to locate whales, and the 3-hour tour covers a wide area. San Diego waters are active with multiple whale species year-round, including gray whales (Jan–April migration), blue whales (summer), and common dolphins. Even tours without whale sightings are educational and scenic.",
+      "data_source": "Review: 'Our particular day had very rough water and we did not see whales, but neither of those things were the fault of the tour operator.' The reviewer gave 5 stars despite no whale sightings — confirming the experience is worthwhile either way. A FAQ managing expectations prevents 1-star reviews from buyers who expected a guarantee.",
+      "expected_impact": "Prevents 1-star reviews from buyers who expected guaranteed whale sightings. Sets correct expectations while maintaining excitement about the experience. Buyers who read this FAQ are better prepared and more likely to enjoy the tour regardless of sighting conditions."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: How do I book after purchasing the Groupon? A: After purchase, visit sdwhale.com/reserve to complete your online reservation. Do not open your Groupon voucher until you're ready to redeem — all sales are final once the voucher has been viewed. If you have questions, call (619) 309-1680.",
+      "data_source": "Fine print: 'Online registration required. Visit https://www.sdwhale.com/reserve.' and 'All sales final after voucher is viewed.' The two-step purchase-then-book flow with an irreversible voucher-view trigger is a significant buyer experience risk. A clear FAQ explaining the sequence prevents accidental voucher exposure before booking.",
+      "expected_impact": "Prevents the most consequential buyer error: opening the voucher before completing the reservation, thereby forfeiting all refund rights. A FAQ with the booking sequence protects buyers from an avoidable mistake."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "1 image + 1 video. For a 4.8-star, 25,000+ sold deal, more visual assets would improve conversion.",
+    "recommendations": [
+      {
+        "image_type": "Photo of actual whale sighting from the Legacy Whale Watch boat",
+        "rationale": "A whale photo from an actual tour is the single most compelling image for a whale watching deal. It confirms sightings happen and creates emotional excitement."
+      },
+      {
+        "image_type": "Photo of the multi-deck boat with guests at front deck",
+        "rationale": "Shows the spacious, comfortable boat that reviewers praise. The multi-deck free-roaming aspect is a differentiator from smaller, cramped whale watch boats."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Legacy Whale Watch - From $38.69 - San Diego | Groupon",
+    "proposed_meta_title": "3-Hr Naturalist Whale Watching at Legacy Whale Watch San Diego | From $34.82 | Groupon",
+    "current_meta_description": "Whale Watching Deals & Discounts at Legacy Whale Watch - Up to 52% Off",
+    "proposed_meta_description": "3-hour naturalist-guided whale watching in San Diego. 4.8 stars, 2,100+ reviews, Best Rated. Multi-deck boat, snack bar. From $34.82/person with code MOM.",
+    "schema_recommendations": "TouristAttraction schema present. Add 'touristType' (families, nature), 'description' mentioning naturalist guide and whale species (gray, blue, dolphins), and 'amenityFeature' for snack bar.",
+    "heading_recommendations": []
+  },
+  "competitive_positioning": {
+    "analysis": "Legacy Whale Watch's primary differentiators are: on-board naturalist guide (educational experience beyond just watching), multi-deck boat allowing free movement, and the exceptional 4.8-star rating with Best Rated + Trending badges. In the San Diego whale watching market, the naturalist guide and kid-friendly environment are genuine premium features.",
+    "key_claims_to_add": [
+      "On-board naturalist guide — expert marine commentary throughout the 3-hour tour",
+      "Multi-deck boat: front, top, and rear decks — move freely to find the best whale-watching vantage point",
+      "4.8 stars across 2,100+ reviews — Best Rated and Trending in San Diego whale watching",
+      "Great for families: kids get to sit near the captain and interact with the naturalist guide"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Disclose all-sales-final policy after voucher view — add to highlights and FAQ with booking sequence explanation",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The all-sales-final-after-voucher-view policy is the most consequential fine print on this deal. Buyers who open their voucher to check the code before booking their tour lose all refund rights. Since the booking URL (sdwhale.com/reserve) is also in fine print, buyers who miss both pieces of information will make a costly mistake. A FAQ explaining the correct sequence (book first, then view voucher) prevents the most damaging buyer error on this page."
+    },
+    {
+      "rank": 2,
+      "change": "Add naturalist guide as the headline feature in highlights — the #1 differentiator per reviews",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The on-board naturalist guide is the feature reviewers consistently highlight as what makes Legacy Whale Watch exceptional vs. competitors. A generic whale watching tour is a commodity; a naturalist-guided experience is a premium product. The current highlights don't mention the naturalist at all — it appears only in reviews. Moving this to the first highlight bullet directly communicates the deal's premium positioning."
+    },
+    {
+      "rank": 3,
+      "change": "Add FAQ: What if we don't see any whales? Set expectations, note seasonal species, reassure about the experience",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Whale sightings are the primary purchase motivator but cannot be guaranteed. The most damaging reviews in this category come from buyers who expected a sighting guarantee and didn't get one. A FAQ acknowledging the variability while highlighting the educational experience and naturalist guide converts worried buyers into confident ones — and prepares them to give 5-star reviews regardless of sighting outcome."
+    },
+    {
+      "rank": 4,
+      "change": "Surface promo code MOM in highlights — drops single-person to $34.82 (49% off $68 direct)",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The MOM promo reduces the single-person price from $42.99 to $34.82 — nearly half the $68 direct price. For a group of six, the promo saves $41.23 vs. buying without the code. This saving is visible only in the pricing tier detail, not in highlights. Surfacing the promo code converts price-sensitive buyers who see only the headline rate and move on."
+    }
+  ]
+}

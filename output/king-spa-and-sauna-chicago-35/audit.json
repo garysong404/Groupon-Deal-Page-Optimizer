@@ -1,0 +1,484 @@
+{
+  "url": "https://www.groupon.com/deals/king-spa-and-sauna-chicago-35?redemptionLocationId=8b1313fe-5df1-bg06a-768a-013a91155c05",
+  "final_url": "https://www.groupon.com/deals/king-spa-and-sauna-chicago-35?redemptionLocationId=8b1313fe-5df1-bg06a-768a-013a91155c05",
+  "slug": "king-spa-and-sauna-chicago-35",
+  "scraped_at": "2026-05-07T19:36:34Z",
+  "title": "Up to 32%: All-day Spa Admission for One or Two at King Spa Chicago",
+  "subtitle": "",
+  "seo_title": "King Spa and Sauna Chicago - From $58.50 - Niles | Groupon",
+  "deal_url": "https://www.groupon.com/deals/king-spa-and-sauna-chicago-35",
+  "merchant_name": "King Spa and Sauna Chicago",
+  "merchant_website": "http://kingspa.com/chicago/",
+  "merchant_rating": 4.76,
+  "merchant_review_total": 65628,
+  "category_path": [
+    "Local",
+    "Beauty And Spas",
+    "Spa",
+    "Day Spa"
+  ],
+  "breadcrumbs": [
+    "local",
+    "beauty-and-spas",
+    "spa",
+    "day-spa"
+  ],
+  "badges": [
+    "Best Rated",
+    "Trending",
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": true
+  },
+  "groupon_rating": "4.8",
+  "sold_quantity_message": "100,000+",
+  "pricing_options": [
+    {
+      "id": "9253c149-ddb0-4122-b77b-d3280d351099",
+      "title": "General Spa Admission Plus Base Room Access for One",
+      "deal_price": 65.0,
+      "original_price": 75.0,
+      "discount_pct": 22.0,
+      "discount_label": "-22%",
+      "savings": 10.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "100,000+",
+      "expires_at": "2026-08-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $6.50 Off Ends 5/8",
+        "price": 58.5,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 52.65,
+      "promo_message": "Extra $5.85 off",
+      "address": "809 Civic Center Drive, Niles, IL US",
+      "buy_url": "https://www.groupon.com/deals/king-spa-and-sauna-chicago-35/confirmation?pledge_id=9253c149-ddb0-4122-b77b-d3280d351099"
+    },
+    {
+      "id": "dfb6fc27-8a2e-4dc7-bd7d-48f289071dbe",
+      "title": "General Spa Admission Plus Base Room Access for Two",
+      "deal_price": 130.0,
+      "original_price": 150.0,
+      "discount_pct": 22.0,
+      "discount_label": "-22%",
+      "savings": 20.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "25,000+",
+      "expires_at": "2026-08-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $13 Off Ends 5/8",
+        "price": 117.0,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 105.3,
+      "promo_message": "Extra $11.7 off",
+      "address": "809 Civic Center Drive, Niles, IL US",
+      "buy_url": "https://www.groupon.com/deals/king-spa-and-sauna-chicago-35/confirmation?pledge_id=dfb6fc27-8a2e-4dc7-bd7d-48f289071dbe"
+    }
+  ],
+  "highlights": [
+    "Access to 9 sauna rooms made from crystals, salt, stone, and wood to detox and refresh!",
+    "Thermal pools & wet rooms to soothe muscles in healing hot & cold hydrotherapy baths.",
+    "Complimentary spa amenities – showers, robes, and lockers included!",
+    "Free WiFi & peaceful lounge areas to unwind in comfort.",
+    "Exclusive Access to Base Rock Room - One of only three in the world! Melt into Siraka mineral stones, with amethyst & coal therapy. (Don't forget to select it!)",
+    "Perfect for Gifting! Treat someone special to the ultimate day of relaxation!",
+    "Weekdays: 10 AM - 12 PM",
+    "Weekends: 10 AM - 1 AM",
+    "Stay past 2 AM: $20 overnight stay fee",
+    "24+ hours? Additional entrance fee applies",
+    "Extra Comfort: Another spa uniform? Just $1 per set!",
+    "No reservations needed – Just walk in whenever you’re ready to relax.",
+    "Show your Groupon voucher – it’s your ticket to tranquility.",
+    "That’s it! – Relax and recharge at your own pace!"
+  ],
+  "fine_print": [
+    "Valid for adult admission only.",
+    "Must be 8 or older. Children under 18 must be accompanied by an adult.",
+    "Hours and last entry: See current hours and last-entry time on King Spa’s website before visiting. Last entry is strictly enforced.",
+    "Admission is first-come, first-served and subject to building capacity. Weekends/holidays (approx. 11 a.m.–5 p.m.) are busiest; waits or denial of entry may occur. Tip: Arrive early or visit on weekdays to avoid lines.",
+    "Admission does not include massage, facial, or body scrub services; they are available for an additional fee.",
+    "All goods or services must be used by the same person.",
+    "Valid only at the Niles, IL location for King Spa Chicago.",
+    "Nudity may be required for certain amenities, which are separated by gender. Participation is optional.",
+    "Heat facilities may not be suitable for pregnant guests or individuals with certain medical conditions. Consult your physician if unsure.",
+    "Need more information? Visit the FAQs section or King Spa’s Guide for details."
+  ],
+  "fine_print_raw": "Promotional value expires 90 days after purchase. Amount paid never expires. Terms & Conditions Valid for adult admission only. Must be 8 or older. Children under 18 must be accompanied by an adult. Hours and last entry: See current hours and last-entry time on King Spa’s website before visiting. Last entry is strictly enforced. Admission is first-come, first-served and subject to building capacity. Weekends/holidays (approx. 11 a.m.–5 p.m.) are busiest; waits or denial of entry may occur. Tip: Arrive early or visit on weekdays to avoid lines. Admission does not include massage, facial, or body scrub services; they are available for an additional fee. All goods or services must be used by the same person. Valid only at the Niles, IL location for King Spa Chicago. Additional Info Nudity may be required for certain amenities, which are separated by gender. Participation is optional. Heat facilities may not be suitable for pregnant guests or individuals with certain medical conditions. Consult your physician if unsure. Need more information? Visit the FAQs section or King Spa’s Guide for details. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "question": "What’s the admission price?",
+      "answer": "General admission is $60 per person—unless you score this Groupon deal! No reservations required for entry or treatments. Children under 2 aren’t allowed, and minors under 18 must have an adult of the same gender, as do guests over 75."
+    },
+    {
+      "question": "Are kids allowed?",
+      "answer": "Children under 8 years old are not permitted inside the facility."
+    },
+    {
+      "question": "Do I need an ID to enter?",
+      "answer": "Yes, everyone (except minors) needs a valid driver’s license, government-issued ID, or military ID. Expired IDs, passports, or school IDs are not accepted."
+    },
+    {
+      "question": "What’s the shoe policy?",
+      "answer": "King Spa is a barefoot facility—no sandals or slippers allowed. Clean socks are permitted."
+    },
+    {
+      "question": "What should I wear?",
+      "answer": "We provide loungewear (sizes M-3XL) for all guests. The wet spa area is nude-only, and swimsuits are not allowed."
+    }
+  ],
+  "reviews": {
+    "total": 65628,
+    "rating": "4.8",
+    "distribution": {
+      "_5": {
+        "count": 57100,
+        "percentage": 87
+      },
+      "_4": {
+        "count": 5073,
+        "percentage": 8
+      },
+      "_3": {
+        "count": 1494,
+        "percentage": 2
+      },
+      "_2": {
+        "count": 468,
+        "percentage": 1
+      },
+      "_1": {
+        "count": 1493,
+        "percentage": 2
+      }
+    },
+    "samples": [
+      {
+        "id": "4460acbe-4a2b-11f1-8724-42010ab7ca22",
+        "rating": 5,
+        "text": "King Spa Chicago was a wonderful experience. The facility was immaculate. The staff was both friendly and professional. The food was absolutely delicious. We had the Chicken Teriyaki. The rooms were nice as well. The one complaint is that the sound in the movie theater wasn't loud enough to hear what was being said most of the time.",
+        "created_at": "2026-05-07T15:51:25.166Z",
+        "author": "Rockeal",
+        "has_media": false
+      },
+      {
+        "id": "6fcd4c28-4958-11f1-8e82-42010ab7ca22",
+        "rating": 5,
+        "text": "OMG my first massage, and it was wonderful. Will be there every month, so Tony get ready! (That's the masseuse's name)💆‍♂️",
+        "created_at": "2026-05-06T16:35:07.774Z",
+        "author": "queda",
+        "has_media": false
+      },
+      {
+        "id": "7fea877e-48d1-11f1-8a30-42010ab7ca22",
+        "rating": 5,
+        "text": "Clean, staff friendly and helpful, relaxing. Combo massage was everything. Going back within the month",
+        "created_at": "2026-05-05T23:46:31.058Z",
+        "author": "Ashley",
+        "has_media": false
+      },
+      {
+        "id": "c4d9d012-4735-11f1-9147-42010ab7ca22",
+        "rating": 5,
+        "text": "Very professional! Great scrub and massage!",
+        "created_at": "2026-05-03T23:34:48.045Z",
+        "author": "Mary",
+        "has_media": false
+      },
+      {
+        "id": "c7e2c5ba-4727-11f1-8671-42010ab7ca22",
+        "rating": 5,
+        "text": "Absolutely amazing. Worth the money. I got to relax and sleep alot. Bought the groupon for my nieces birthday and we had a blast. Bring your own water bottle.",
+        "created_at": "2026-05-03T23:32:08.272Z",
+        "author": "Claudia",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/deal/ddPzt2ANHPaiTDHemkY3/1i-984x591/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/ddPzt2ANHPaiTDHemkY3/1i-984x591/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/ddPzt2ANHPaiTDHemkY3/1i-984x591/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/3VJ6ekj2maQ5JfVxyi8ZT67Bq7AS/3V-1170x700/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/3VJ6ekj2maQ5JfVxyi8ZT67Bq7AS/3V-1170x700/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/3VJ6ekj2maQ5JfVxyi8ZT67Bq7AS/3V-1170x700/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/kK8X84148NniKB9oofjT/Sb-2046x1228/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/kK8X84148NniKB9oofjT/Sb-2046x1228/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/kK8X84148NniKB9oofjT/Sb-2046x1228/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/kYitr5ZZN4aiBjP8fJvr/HN-2046x1228/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/kYitr5ZZN4aiBjP8fJvr/HN-2046x1228/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/kYitr5ZZN4aiBjP8fJvr/HN-2046x1228/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/7pa25zqtuvimEJVirEkv/nz-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/7pa25zqtuvimEJVirEkv/nz-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/7pa25zqtuvimEJVirEkv/nz-2048x1229/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/8zUdBWa8s3XjPh8udriy/3T-984x591/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/8zUdBWa8s3XjPh8udriy/3T-984x591/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/8zUdBWa8s3XjPh8udriy/3T-984x591/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/3oJGfQpDN6Ck7BCYQFMZ8xM43X2x/3o-1170x700/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/3oJGfQpDN6Ck7BCYQFMZ8xM43X2x/3o-1170x700/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/3oJGfQpDN6Ck7BCYQFMZ8xM43X2x/3o-1170x700/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/4EmbzhqoNcgM9GyK4Man9MBkLDhx/4E-1170x700/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/4EmbzhqoNcgM9GyK4Man9MBkLDhx/4E-1170x700/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/4EmbzhqoNcgM9GyK4Man9MBkLDhx/4E-1170x700/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [
+    {
+      "__typename": "DealVideo",
+      "youtubeId": "ZpZNPPUqB18",
+      "thumbnailUrl": "https://img.youtube.com/vi/ZpZNPPUqB18/hqdefault.jpg",
+      "url": "https://www.youtube.com/embed/ZpZNPPUqB18"
+    }
+  ],
+  "location": {
+    "name": "Niles",
+    "address": "809 Civic Center Drive, Niles",
+    "street": "809 Civic Center Drive",
+    "city": "Niles",
+    "state": "IL",
+    "country": "US",
+    "lat": 42.022376,
+    "lng": -87.79993979999999,
+    "phone": "+19133252334",
+    "website": "http://kingspa.com/chicago/",
+    "google_place_id": "GOChIJzyQrI-TID4gR8mgPIjV1-Zo",
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=42.022376,-87.79993979999999",
+    "distance": "13 mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 4,
+        "displayTime": "08:00 - 23:59",
+        "openNow": true,
+        "startTime": "2026-05-07T08:00:00-05:00",
+        "endTime": "2026-05-07T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "08:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-08T08:00:00-05:00",
+        "endTime": "2026-05-08T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 6,
+        "displayTime": "08:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-09T08:00:00-05:00",
+        "endTime": "2026-05-09T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 7,
+        "displayTime": "08:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-10T08:00:00-05:00",
+        "endTime": "2026-05-10T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 1,
+        "displayTime": "08:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-11T08:00:00-05:00",
+        "endTime": "2026-05-11T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 2,
+        "displayTime": "08:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-12T08:00:00-05:00",
+        "endTime": "2026-05-12T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 3,
+        "displayTime": "08:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-13T08:00:00-05:00",
+        "endTime": "2026-05-13T23:59:00-05:00"
+      }
+    ],
+    "amenities": [
+      {
+        "name": "Parking",
+        "available": true
+      },
+      {
+        "name": "Good for Kids",
+        "available": false
+      },
+      {
+        "name": "Takes Reservations",
+        "available": false
+      }
+    ]
+  },
+  "urgency": {
+    "text": "100+ bought today",
+    "count": 100,
+    "type": "DAILY_PURCHASES"
+  },
+  "amenities": [
+    {
+      "name": "Parking",
+      "available": true
+    },
+    {
+      "name": "Good for Kids",
+      "available": false
+    },
+    {
+      "name": "Takes Reservations",
+      "available": false
+    }
+  ],
+  "ends_at": "2045-07-18T04:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": true,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "King Spa and Sauna Chicago - From $58.50 - Niles | Groupon",
+    "meta_description": "Up to 32%: All-day Spa Admission for One or Two at King Spa Chicago",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/deal/ddPzt2ANHPaiTDHemkY3/1i-984x591/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/king-spa-and-sauna-chicago-35",
+    "h1": [
+      "Up to 32%: All-day Spa Admission for One or Two at King Spa Chicago"
+    ],
+    "h2": [
+      "General Spa Admission Plus Base Room Access for One",
+      "General Spa Admission Plus Base Room Access for Two",
+      "Amenities",
+      "What To Expect",
+      "When We Say Relax, We Mean It!",
+      "Plan Your Visit",
+      "FAQs",
+      "How It Works",
+      "What To Expect",
+      "When We Say Relax, We Mean It!",
+      "Plan Your Visit",
+      "FAQs",
+      "How It Works",
+      "Need To Know Info",
+      "About King Spa and Sauna Chicago",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "Niles",
+      "Love & Relationship, Tarot Card, Mini or Full Life Readings, and More",
+      "Up to 89% Off Unlimited Indoor Amusement Park Play Deals",
+      "Up to 55% Off on Injection - B12 at Rejuven8 by Anita",
+      "Bowlero Bowling Deals: Up to 72% Off with Free Shoe Rental Included",
+      "Relax with 50-Minute Introductory Therapeutic Massage",
+      "90 Minute Head Spa and Combination Massage Packages",
+      "Luxury Japanese Head Spa: Deep Cleansing and Stress-Relief Treatment",
+      "Two-Hour Group Play for 2, 4 or 6 People (Valid Monday-Thursday Only)",
+      "Spa Pampering Experience for Four, Two, or One with Extras",
+      "Luxury Japanese Head Spa: Deep Cleansing and Stress-Relief Treatment",
+      "Ultimate Relaxation Package: Scalp, Massages & Facials - Le NuVo Bliss",
+      "Relax with a 60-Minute 24K Gold or Back Facial Experience",
+      "Up to 55% Off on Injection - B12 at Rejuven8 by Anita",
+      "Relax with 50-Minute Introductory Therapeutic Massage",
+      "90 Minute Head Spa and Combination Massage Packages",
+      "Experience 60- or 90-Minute Deep Tissue/Acupressure Massage with Hot Stone at Ming Massage, Up to 30% Off",
+      "Full Spa Day at Heavenly Massage —Massage, Facial & Nail Care Packages",
+      "LondonHouse Chicago: Luxurious Facial, Massage & Manicure Combos",
+      "Enjoy 60-Minute Choice of Facial Options with 30-60 Min Back Massage",
+      "One or Three Sauna, Cold Plunge Sessions in Community or Private Room",
+      "Massage + Facial Package at Heavenly Massage Solo or Couples",
+      "60 or 90-Minute Reflexology and Upper Back Deep-Tissue Massage",
+      "Couples Massage or Manicure & Pedicure, Facial, or More",
+      "Experience Weightless Relaxation with 60-Minute Float Therapy Session",
+      "Piva Beer Spa: Halotherapy, Sauna, Steam & Beer/CBD Soak",
+      "Pamper Yourself with Massage, Facial & Manicure at Tamor Wellness Spa",
+      "Luxury Spa Day w/ Massage, Facial, Manicure or Pedicure & Champagne",
+      "Experience Handcrafted Salt Cave Bliss at The Salt Escape Arlington",
+      "Experience Instant Stress Relief with Aromatherapy & Massage Sessions!",
+      "Experience Total Colon Rejuvenation and Wellness with Hydro Therapy!",
+      "Sparkle and Shine: One or Two No-Chip Manicures at Hollywood Nail Bar",
+      "Up to 84% Off Chiropractic Packages at The Chicago FIX",
+      "Nail Day at Heavenly Massage — Manicure, Pedicure & Aromatherapy",
+      "Indulge in Royal Treatment Packages or Swedish/Deep Tissue Massage",
+      "Solo or Couples Deep-Tissue or Swedish Massage with Hot Stones & More",
+      "Pamper Yourself with a Choice of 1 Hour Facials",
+      "Holistic Healing & Personalized Care Await with Shiatsu Massages",
+      "Up to 33% Off Swedish Massage at Ravenswood Health and Wellness Center",
+      "One Colonic Hydrotherapy Treatment",
+      "Ambient Beauty: Microdermabrasion & Dermaplaning Treatments!"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Beauty & Spas",
+      "Spas",
+      "Day Spas"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1836424,
+    "script_count": 161,
+    "stylesheet_count": 3,
+    "image_tag_count": 89,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "DaySpa",
+      "ProductGroup",
+      "BreadcrumbList"
+    ]
+  }
+}

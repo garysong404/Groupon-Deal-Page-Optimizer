@@ -1,0 +1,341 @@
+{
+  "url": "https://www.groupon.com/deals/circle-k-rdk?redemptionLocationId=15582684-5f30-b06a-768b-0147458e97bd",
+  "final_url": "https://www.groupon.com/deals/circle-k-rdk?redemptionLocationId=15582684-5f30-b06a-768b-0147458e97bd",
+  "slug": "circle-k-rdk",
+  "scraped_at": "2026-05-08T19:56:31Z",
+  "title": "Four Ultimate Car Washes at Circle K, Multiple Locations (Up to 48% Off)",
+  "subtitle": "",
+  "seo_title": "Circle K - From $31.50 | Groupon",
+  "deal_url": "https://www.groupon.com/deals/circle-k-rdk",
+  "merchant_name": "Circle K",
+  "merchant_website": "http://www.circlekmidwest.com/",
+  "merchant_rating": 4.35,
+  "merchant_review_total": 3459,
+  "category_path": [
+    "Local",
+    "Automotive",
+    "Auto Cleaning",
+    "Car Wash"
+  ],
+  "breadcrumbs": [
+    "local",
+    "automotive",
+    "auto-cleaning",
+    "car-wash"
+  ],
+  "badges": [
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": false
+  },
+  "groupon_rating": "4.4",
+  "sold_quantity_message": "5,000+",
+  "pricing_options": [
+    {
+      "id": "db36c956-3dc2-4fd1-90c8-8d6206f63a07",
+      "title": "Four Ultimate Washes",
+      "deal_price": 35.0,
+      "original_price": 60.0,
+      "discount_pct": 48.0,
+      "discount_label": "-48%",
+      "savings": 25.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "5,000+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $3.50 Off Ends 5/8",
+        "price": 31.5,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "",
+      "promo_price": null,
+      "promo_message": "",
+      "address": "2010 87th St., Woodridge, IL US",
+      "buy_url": "https://www.groupon.com/deals/circle-k-rdk/confirmation?pledge_id=db36c956-3dc2-4fd1-90c8-8d6206f63a07"
+    }
+  ],
+  "highlights": [
+    "Cars sport a new shine after a spin through the Circle K ultimate car wash; valid at any participating Illinois and Missouri location"
+  ],
+  "fine_print": [],
+  "fine_print_raw": "Promotional value expires 90 days after purchase. Amount paid never expires. ❕ Purchase: Limit 6 per person, may buy 6 additional as gift(s). ☎ Booking: No appointment required. ✘ Restrictions: Valid at any Circle K in Illinois and Missouri. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "__ref": "FaqItem:ce7beb78-c716-4b42-968c-481d37f59363"
+    },
+    {
+      "__ref": "FaqItem:adcffe8c-e3e6-4141-ab92-d62ae7bc771c"
+    },
+    {
+      "__ref": "FaqItem:e26281af-c7ca-4e20-9c41-aa066a4f290f"
+    },
+    {
+      "__ref": "FaqItem:622a80e3-bc26-4dbe-98f2-1f1d2de48713"
+    }
+  ],
+  "reviews": {
+    "total": 3459,
+    "rating": "4.3",
+    "distribution": {
+      "_5": {
+        "count": 2524,
+        "percentage": 73
+      },
+      "_4": {
+        "count": 375,
+        "percentage": 11
+      },
+      "_3": {
+        "count": 154,
+        "percentage": 4
+      },
+      "_2": {
+        "count": 68,
+        "percentage": 2
+      },
+      "_1": {
+        "count": 338,
+        "percentage": 10
+      }
+    },
+    "samples": [
+      {
+        "id": "05dc1da6-328a-11f1-bf14-42010ab7caaf",
+        "rating": 5,
+        "text": "With the groupon this car wash is a good value. It's well maintained.",
+        "created_at": "2026-04-07T13:59:41.066Z",
+        "author": "Brian",
+        "has_media": false
+      },
+      {
+        "id": "eca37ff2-2486-11f1-8d16-42010ab7caaf",
+        "rating": 5,
+        "text": "Excellent value",
+        "created_at": "2026-03-20T18:02:40.440Z",
+        "author": "Donna",
+        "has_media": false
+      },
+      {
+        "id": "0d0b65fe-167a-11f1-8f4c-42010ab7caaf",
+        "rating": 5,
+        "text": "The staff was excellent",
+        "created_at": "2026-03-02T20:54:48.618Z",
+        "author": "Brian",
+        "has_media": false
+      },
+      {
+        "id": "e5e8a4e2-14de-11f1-9a50-42010ab7caaf",
+        "rating": 5,
+        "text": "Half price car wash.",
+        "created_at": "2026-02-28T19:51:39.814Z",
+        "author": "Carol",
+        "has_media": false
+      },
+      {
+        "id": "03175a58-12b0-11f1-863f-42010ab7caaf",
+        "rating": 5,
+        "text": "Decent car wash especially for the price",
+        "created_at": "2026-02-26T01:11:10.044Z",
+        "author": "Tim",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/deal/fydZ7EgGhgRHYepshJRUyEuPZGQ/fy-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/fydZ7EgGhgRHYepshJRUyEuPZGQ/fy-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/fydZ7EgGhgRHYepshJRUyEuPZGQ/fy-2048x1229/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/J2kKMUbqf3ZWBZiuML5VxQ/3X-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/J2kKMUbqf3ZWBZiuML5VxQ/3X-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/J2kKMUbqf3ZWBZiuML5VxQ/3X-2048x1229/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [],
+  "location": {
+    "name": "Circle K - Midwest",
+    "address": "2010 87th St., Woodridge",
+    "street": "2010 87th St.",
+    "city": "Circle K - Midwest",
+    "state": "IL",
+    "country": "US",
+    "lat": 41.7269715,
+    "lng": -88.0282654,
+    "phone": null,
+    "website": "http://www.circlekmidwest.com/",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=41.7269715,-88.0282654",
+    "distance": "23 mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "00:00 - 23:59",
+        "openNow": true,
+        "startTime": "2026-05-08T00:00:00-05:00",
+        "endTime": "2026-05-08T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 6,
+        "displayTime": "00:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-09T00:00:00-05:00",
+        "endTime": "2026-05-09T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 7,
+        "displayTime": "00:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-10T00:00:00-05:00",
+        "endTime": "2026-05-10T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 1,
+        "displayTime": "00:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-11T00:00:00-05:00",
+        "endTime": "2026-05-11T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 2,
+        "displayTime": "00:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-12T00:00:00-05:00",
+        "endTime": "2026-05-12T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 3,
+        "displayTime": "00:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-13T00:00:00-05:00",
+        "endTime": "2026-05-13T23:59:00-05:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 4,
+        "displayTime": "00:00 - 23:59",
+        "openNow": false,
+        "startTime": "2026-05-14T00:00:00-05:00",
+        "endTime": "2026-05-14T23:59:00-05:00"
+      }
+    ],
+    "amenities": []
+  },
+  "urgency": {
+    "text": "60+ viewed today",
+    "count": 60,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [],
+  "ends_at": "2047-08-27T04:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": false,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Circle K - From $31.50 | Groupon",
+    "meta_description": "Four Ultimate Car Washes at Circle K, Multiple Locations (Up to 48% Off)",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/deal/fydZ7EgGhgRHYepshJRUyEuPZGQ/fy-2048x1229/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/circle-k-rdk",
+    "h1": [
+      "Four Ultimate Car Washes at Circle K, Multiple Locations (Up to 48% Off)"
+    ],
+    "h2": [
+      "Four Ultimate Washes",
+      "Need To Know Info",
+      "Frequently Asked Questions",
+      "About Circle K",
+      "Where To Redeem (71)",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "What does the Four Ultimate Car Washes at Circle K deal include?",
+      "Which Circle K locations in Illinois can this deal be redeemed at?",
+      "How do customers redeem their voucher for the Four Ultimate Car Washes at Circle K?",
+      "Can the Four Ultimate Car Washes at Circle K in Woodridge, IL be used across multiple visits?",
+      "Circle K - Midwest",
+      "Circle K - Midwest",
+      "Circle K - Midwest",
+      "Circle K - Midwest",
+      "Circle K - Midwest",
+      "Up to 15% Off on Exterior & Interior Detail - Car at Skokie Hand Car Wash",
+      "Exterior and Interior Detailing Services for All Vehicle Sizes",
+      "Interior, Exterior, or Full Detailing Package for Medium/Small Vehicle",
+      "Up to 55% Off Ceramic Coating and Auto Detailing at Mr. Kleen",
+      "Interior & Exterior Car Wash or Full Detail for All Vehicle Sizes",
+      "Up to 37% Off Interior & Exterior Detail at Quiroga Car Washes",
+      "Signature Winter Interior Detail for Sedan/SUV and Truck",
+      "Full Service Detail for Car or Truck/SUV at Precision Auto Detailing",
+      "Up to 55% Off on Toward Mobile Detailing at Automaid cleaning",
+      "Refresh Your Ride with Interior Detailing or Full Service Detailing",
+      "Complete interior and exterior car detailing services",
+      "Carrectly's car detailing options Interior Car Detailing Package",
+      "Complete air-conditioning recharge service for your car",
+      "Up to 35% Off on Exterior & Interior Car Detail at AAG Auto Repair",
+      "Premium Car Care – Wash, Detail & Shine for All Vehicle Sizes",
+      "Exterior and Interior Car Detail at Final Finish (Up to 20% Off)",
+      "Front and/or Back Brake Pad Replacement",
+      "Complete Car Detailing for Sedans, SUVs & More",
+      "$39.50 For A Full Synthetic Oil Change (Reg. $79)",
+      "Semi-metallic brake and rotor service per axel available",
+      "Front or Rear Brake Pads with Optional Rotor Replacement at Meineke Addison"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Oil Change & Maintenance",
+      "Auto Cleaning",
+      "Car Wash"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1551400,
+    "script_count": 160,
+    "stylesheet_count": 3,
+    "image_tag_count": 37,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "AutomotiveBusiness",
+      "ProductGroup",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
+  }
+}

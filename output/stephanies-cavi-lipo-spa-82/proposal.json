@@ -1,0 +1,126 @@
+{
+  "title_rewrite": {
+    "current": "Enhance Your Smile: One Laser Teeth Whitening Session or Teeth Whitening with Tooth Gem. Save Up to 66%",
+    "proposed": "Laser Teeth Whitening or Whitening + Tooth Gem at Stephanie's Cavi Lipo Spa, San Diego — From $56.71 (Up to 72% Off)",
+    "reasoning": "Current title is functional but misses two opportunities: (1) 'San Diego' for local search; (2) the RELAX promo brings the price to $56.71 vs. $199 direct = 71.5% off, which is more compelling than '66%' and accurate. Adding the spa name with full location improves trust and local discoverability.",
+    "seo_keywords_added": [
+      "laser teeth whitening San Diego",
+      "teeth whitening Bankers Hill",
+      "tooth gem San Diego",
+      "professional whitening First Avenue SD"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "The $50 cancellation fee represents 73% of the deal price ($68.05) and is buried in fine print. Buyers who cancel with less than the required notice could lose most of what they paid. This must be prominently disclosed. Gratuity is also not included — an additional cost not visible in the deal title or highlights."
+    ],
+    "recommendations": [
+      "Feature promo code RELAX: Laser Whitening $56.71 (was $199, 71% off), Whitening + Tooth Gem $74.10 (was $260, 71% off). Disclose $50 cancellation fee and consultation requirement in highlights."
+    ],
+    "proposed_price_framing": "Laser Whitening from $56.71 (code RELAX, was $199) | Whitening + Tooth Gem $74.10 (code RELAX, was $260) — save up to 71% | Note: $50 cancellation fee applies; gratuity not included"
+  },
+  "highlights_rewrite": {
+    "analysis": "Current highlights are just two option names with no service description. A 4.82-star, Best Rated deal with 839 reviews is severely underselling its quality. The tooth gem option is intriguing and visual but unexplained. The cancellation policy and consultation requirement are critical buyer disclosures missing entirely from highlights.",
+    "proposed_highlights": [
+      "Laser Teeth Whitening: professional-grade in-office laser session designed to whiten teeth multiple shades in a single visit — comfortable, serene treatment room at Stephanie's Bankers Hill studio",
+      "Whitening + Tooth Gem: full laser whitening session plus a decorative tooth gem applied by your technician — a fun, social-media-friendly add-on that lasts several weeks",
+      "4.82-star Groupon rating with 839 reviews — 'Best Rated' badge; 91% of reviews are 5 stars",
+      "Consultation required before your first session — Stephanie's team will confirm you're eligible before the treatment begins; refund provided if ineligible",
+      "Important: $50 cancellation fee applies if you cancel without adequate notice; gratuity not included in deal price",
+      "Book online at stephaniescavilipospa.com/services — appointment required (walk-ins welcome based on availability)",
+      "Use code RELAX at checkout — Laser Whitening from $56.71, Whitening + Gem from $74.10 (both were $199–$260 direct)"
+    ],
+    "reasoning": "Each bullet addresses a documented gap: (1) describes the laser whitening treatment with atmosphere cues; (2) explains the tooth gem for buyers unfamiliar with the concept; (3) leads with the exceptional rating and Best Rated badge; (4) discloses the consultation requirement so first-timers plan accordingly; (5) surfaces the $50 cancellation fee and gratuity omission; (6) provides booking instructions; (7) highlights the RELAX promo code."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: What is a tooth gem and how long does it last? A: A tooth gem is a small decorative crystal or gemstone that is temporarily bonded to the surface of a tooth. No drilling or permanent modification is involved. Gems typically last several weeks to a few months depending on placement and care. They can be removed by a professional.",
+      "data_source": "The deal title and highlights list 'Teeth Whitening with Tooth Gem' but provide no explanation of what a tooth gem is. This is an unfamiliar service for many buyers — without a description, curious buyers cannot decide whether to choose the combo option.",
+      "expected_impact": "Converts browsers who are intrigued but uninformed about tooth gems. A clear description with duration and removal info removes the uncertainty that prevents the upgrade purchase."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Is a consultation required before my appointment? A: Yes — a brief consultation is required before your first teeth whitening session to confirm you're eligible for the treatment. If you're found ineligible, a full refund is provided. Contact Stephanie's to coordinate your consultation and treatment appointment.",
+      "data_source": "Fine print: 'Consultation required before service. If you are ineligible, a refund will be provided.' First-time buyers may not realize they need a pre-service consultation and could arrive expecting treatment without completing this step first.",
+      "expected_impact": "Sets correct booking expectations for first-time buyers. Prevents confusion or wasted trips caused by the undisclosed consultation requirement."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: What is the cancellation policy? A: Stephanie's standard cancellation fee is $50 — please cancel with adequate advance notice to avoid the charge. Gratuity is not included in the Groupon price and is appreciated at the time of your visit.",
+      "data_source": "Fine print: 'Merchant's standard cancellation fee is $50.' and 'Gratuity not included.' A $50 cancellation fee on a $68 deal is steep. Both disclosures are in fine print only.",
+      "expected_impact": "Prevents surprise cancellation fee complaints and post-visit gratuity confusion. Buyers who are informed at purchase time are far less likely to dispute charges or leave a negative review."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "Deal has only 1 image. For a Best Rated 4.82-star spa with multiple services, this is critically underexposed.",
+    "recommendations": [
+      {
+        "image_type": "Before/after smile showing laser whitening results from a real client session",
+        "rationale": "Teeth whitening is a visual result category. A single before/after photo would be the most compelling trust signal on the page."
+      },
+      {
+        "image_type": "Close-up photo showing a tooth gem in place on a tooth",
+        "rationale": "The tooth gem option is completely unexplained visually. A close-up showing what a gem looks like would drive curiosity and upgrades to the combo option."
+      },
+      {
+        "image_type": "Photo of the Bankers Hill studio treatment room",
+        "rationale": "Reviews praise the serene, comfortable environment. A studio photo reinforces the 'relaxing experience' theme that reviewers consistently describe."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Stephanies Cavi Lipo Spa - From $68.05 - San Diego | Groupon",
+    "proposed_meta_title": "Laser Teeth Whitening or Whitening + Tooth Gem at Stephanie's Spa San Diego | From $56.71 | Groupon",
+    "current_meta_description": "Enhance Your Smile: One Laser Teeth Whitening Session or Teeth Whitening with Tooth Gem. Save Up to 66%",
+    "proposed_meta_description": "Laser teeth whitening or whitening + tooth gem at Stephanie's Cavi Lipo Spa, Bankers Hill, San Diego. 4.82 stars, 839 reviews, Best Rated. From $56.71 with RELAX.",
+    "schema_recommendations": "Dentist schema present per page_tech. Add 'aggregateRating' (4.82/839), 'hasOfferCatalog' with laser whitening and tooth gem combo, and 'priceRange' ($56–$89) to the existing schema.",
+    "heading_recommendations": []
+  },
+  "competitive_positioning": {
+    "analysis": "Stephanie's exceptional 4.82-star rating and 'Best Rated' Groupon badge are the deal's primary competitive advantages. In the San Diego teeth whitening market, a 91% 5-star rate is rare. The multi-service spa model (teeth whitening + body contouring + facials + more) means buyers who come for whitening often become repeat clients for other services.",
+    "key_claims_to_add": [
+      "4.82 stars across 839 reviews — 'Best Rated' badge and 91% 5-star rate in the San Diego teeth whitening category",
+      "Laser whitening from $56.71 with code RELAX (was $199 direct) — 71% off a professional-grade session",
+      "Tooth gem combo available — add a decorative tooth gem to your whitening session, a fun and photogenic upgrade",
+      "Stephanie's team praised by name for professional, warm, accommodating service at every visit"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Rewrite highlights: replace option-name-only bullets with full service descriptions, consultation disclosure, and $50 cancellation fee warning",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Current highlights contain only two option names — no service description, no result expectation, no booking or cancellation information. With a 4.82-star rating and Best Rated badge, this deal is significantly underselling its quality. Every piece of content buyers need to make a confident purchase decision is missing. A complete highlights rewrite with service descriptions, rating proof, and critical disclosures (consultation, cancellation fee, gratuity) is the highest-leverage single change."
+    },
+    {
+      "rank": 2,
+      "change": "Add FAQ: What is a tooth gem and how long does it last?",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The tooth gem combo is listed as a deal option but completely unexplained. Buyers who don't know what a tooth gem is cannot decide whether to upgrade. A clear FAQ describing the gem, its duration, and the removal process converts curious browsers into combo buyers — at $74.10 vs. $56.71 for whitening alone, this represents a meaningful per-buyer revenue increase."
+    },
+    {
+      "rank": 3,
+      "change": "Add FAQ: Consultation requirement and $50 cancellation policy",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The consultation requirement (a potential extra visit) and $50 cancellation fee (73% of deal price) are the two most likely sources of surprise negative experiences. Both are currently in fine print only. A FAQ making these visible before purchase prevents the frustration that generates 1-star reviews from otherwise satisfied clients."
+    },
+    {
+      "rank": 4,
+      "change": "Add studio photos and before/after whitening result to the deal's single image",
+      "expected_impact": "Medium",
+      "effort": "Medium",
+      "reasoning": "With only one deal image, Stephanie's is visually underexposed compared to competitors. The studio environment (praised in reviews as serene and comfortable) and whitening results are both highly visual selling points. A before/after whitening photo and studio shot would materially increase click-through from category browse pages."
+    },
+    {
+      "rank": 5,
+      "change": "Surface RELAX promo code in highlights — Laser Whitening drops to $56.71 (71% off)",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The RELAX promo code drops the laser whitening from $68.05 to $56.71 — a 71% discount vs. the $199 direct price that is more compelling than the headline '66% off.' This saving is invisible without clicking into each pricing option. Surfacing RELAX in highlights converts price-sensitive browsers who see only the base deal price."
+    }
+  ]
+}

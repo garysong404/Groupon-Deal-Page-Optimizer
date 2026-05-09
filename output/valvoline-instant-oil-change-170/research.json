@@ -1,0 +1,102 @@
+{
+  "deal_slug": "valvoline-instant-oil-change-170",
+  "researched_at": "2026-05-08T21:30:00Z",
+  "_groupon_price_used": 67.99,
+  "_limited_sale_price": null,
+  "_groupon_original_price": 83.99,
+  "direct_booking": {
+    "price_per_person": 83.99,
+    "source_url": "https://www.vioc.com/",
+    "notes": "Valvoline Instant Oil Change — 33 Chicagoland locations. Synthetic Blend ($67.99, was $83.99) and Full Synthetic ($89.49, was $105.99). No appointment required — drive-in service. 18-point maintenance check included. Up to 5 quarts oil included (extra quarts, specialty filters, European oils extra). Valid only at select locations (not all 33 may accept Groupon). Promo codes NOT applicable to this deal. 1 per year repurchase limit. Saturday hours: 8am–5pm; Sunday: 10am–4pm.",
+    "booking_friction": "No appointment required. Drive-in. Valid at select Chicagoland locations only. Not valid with same service offers/discounts or promo codes. Repurchase every 365 days. 90-day promotional value expiry. Extra quarts, European oils, and premium/canister filters cost extra."
+  },
+  "competitors": [
+    {
+      "name": "Jiffy Lube / Midas",
+      "city": "Chicagoland, IL",
+      "price_per_person": 85.0,
+      "price_notes": "Full synthetic oil change at competitors typically $85–$120 in Chicago area",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.groupon.com",
+      "distance_from_subject": "Varies",
+      "key_differentiator": "Valvoline is a national brand with no-appointment drive-in service. 33 Chicagoland locations provides coverage for most commuters."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": null,
+    "google_rating": 4.59,
+    "google_review_count": 4422,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Friendly, professional technicians",
+      "Fast service — quick in and out",
+      "Groupon works seamlessly at checkout",
+      "18-point inspection adds value beyond just an oil change"
+    ],
+    "negative_themes": [
+      "Wait times can be long during peak hours",
+      "Some locations may not accept Groupon (select locations only)"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "Groupon worked great. I was in and out of there fast. The workers at the Stoughton Rd location in Madison were thorough and professional. I got there around 6pm and there was no line which was a first. Go early or late if you don't want to wait."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Great customer service! The guys were so friendly and professional"
+      }
+    ],
+    "review_quotes_negative": []
+  },
+  "deal_value_assessment": {
+    "groupon_price": 67.99,
+    "direct_price": 83.99,
+    "actual_savings_dollars": 16.0,
+    "actual_savings_pct": 19.0,
+    "groupon_displayed_discount": "-19%",
+    "verdict": "good",
+    "verdict_reasoning": "Valvoline at 25,000+ sold and 4.6★ with Best Rated/Trending badges is a reliable, high-volume oil change deal. The 19% discount on Synthetic Blend ($67.99 vs. $83.99) is modest but represents genuine value for a trusted national brand with 33 convenient locations. The promo-code exclusion and one-per-year repurchase limit are notable restrictions. The 18-point maintenance check adds meaningful value beyond the oil change itself.",
+    "best_competitor_price": 85.0,
+    "groupon_vs_competitor": "Valvoline Synthetic Blend at $67.99 is competitive vs. area prices of $85–$100 for a synthetic blend change with filter at independent shops. The Full Synthetic at $89.49 is below typical full synthetic pricing of $100–$120."
+  },
+  "category_context": {
+    "category": "Oil Change — Synthetic Blend + Full Synthetic, Chicagoland IL",
+    "typical_price_range": "$75–$120 for synthetic oil change in Chicago suburbs",
+    "typical_groupon_discount": "30–50% off for oil change deals",
+    "market_position": "Valvoline is a national brand with 33 Chicagoland locations — the strongest location density in the category. The no-appointment drive-in model is a strong convenience differentiator. The 16–19% discount is well below category average, but the brand recognition and convenience offset this.",
+    "notes": "The deal highlights include FAQ content addressing common questions (oil type, quart count, wrong-type purchase). This is well-done but makes the highlights section very long and dense. Key practical tips: go early or late to avoid waits; check your owner's manual for oil type before visiting."
+  },
+  "content_gaps": [
+    {
+      "gap": "Promo code exclusion not visible in highlights — buyers who see other Valvoline deals with promo codes will be confused",
+      "evidence": "Fine print: 'Offer is not eligible for our promo codes or other discounts.' The highlights do mention this in the FAQ section, but it is easily missed in the dense highlight list.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Wait time tip from review not in highlights",
+      "evidence": "Reviewer: 'Go early or late if you don't want to wait.' This is actionable buyer advice that should be in highlights to set expectations and improve visit experience.",
+      "impact": "medium"
+    },
+    {
+      "gap": "'Select locations only' restriction not prominently disclosed — not all 33 locations accept Groupon",
+      "evidence": "Title says '33 Chicagoland Locations' but pricing shows 'Valid Only at Select Locations.' This discrepancy could lead buyers to choose a non-participating location.",
+      "impact": "high"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Valvoline Instant Oil Change — Groupon Deal",
+      "url": "https://www.groupon.com/deals/valvoline-instant-oil-change-170"
+    },
+    {
+      "title": "Valvoline Instant Oil Change — Official Website",
+      "url": "https://www.vioc.com/"
+    }
+  ]
+}

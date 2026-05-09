@@ -1,0 +1,117 @@
+{
+  "deal_slug": "american-beauty-institute-5-1",
+  "researched_at": "2026-05-09T03:10:00Z",
+  "_groupon_price_used": 10.5,
+  "_limited_sale_price": null,
+  "_groupon_original_price": 15.0,
+  "direct_booking": {
+    "price_per_person": 15.0,
+    "source_url": "https://www.americanbeautyinstitute.com/",
+    "notes": "American Beauty Institute is a cosmetology and esthetics school offering student-performed services at reduced prices. Services are supervised by licensed instructors. Hours are limited: Wednesday–Friday 6pm–10pm per Groupon fine print; web research shows Thu–Sun 10am–4pm at some periods. Same-day appointments only — no advance scheduling.",
+    "booking_friction": "Appointment required — call or text in advance, no walk-ins permitted. Same-day appointments only. Limited hours (Wed–Fri evenings). Phone access can be difficult — Yelp reviews mention unreachable phone lines."
+  },
+  "competitors": [
+    {
+      "name": "Local nail salons in Kearny Mesa / Convoy Street area",
+      "city": "San Diego, CA",
+      "price_per_person": 35.0,
+      "price_notes": "Standard manicure/pedicure combo at typical San Diego nail salons runs $35–$55. ABI's student pricing is significantly below market.",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.yelp.com/search?find_desc=nail+salon&find_loc=Convoy+St,+San+Diego,+CA",
+      "distance_from_subject": "varies",
+      "key_differentiator": "Professional licensed technicians, wider hours, no-wait booking. Higher price but consistent quality."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": 104,
+    "google_rating": 4.14,
+    "google_review_count": 657,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Students are earnest, careful, and take pride in their work",
+      "Instructors actively guide students — quality is supervised",
+      "Friendly atmosphere, clean facility",
+      "Exceptional value — prices far below professional salons"
+    ],
+    "negative_themes": [
+      "Very limited hours (Wed–Fri evenings, or similar) — hard to schedule",
+      "Phone access unreliable — customers report difficulty reaching the school",
+      "Services take longer than a professional salon — students work methodically",
+      "Polish not included — buyers must bring or purchase polish separately"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Yelp/Google review",
+        "quote": "Students were earnest, and instructors guided them throughout the service. Better pedicure than at pricier salons."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Excellent pedicure by Kayla."
+      }
+    ],
+    "review_quotes_negative": [
+      {
+        "source": "Yelp/Google review",
+        "quote": "Difficulty reaching the facility by phone to make appointments and were informed of closures on desired service dates."
+      }
+    ]
+  },
+  "deal_value_assessment": {
+    "groupon_price": 10.5,
+    "direct_price": 15.0,
+    "actual_savings_dollars": 4.5,
+    "actual_savings_pct": 30.0,
+    "groupon_displayed_discount": "-37%",
+    "verdict": "good",
+    "verdict_reasoning": "At $10.50–$13.30 for manicure or pedicure services performed by supervised students, ABI offers the lowest price point for nail care in San Diego. The value is exceptional vs. $35–$55 at professional salons. The Groupon price reflects student/training rates — buyers choosing this deal are trading time (longer appointments, limited scheduling) for significant savings.",
+    "best_competitor_price": 35.0,
+    "groupon_vs_competitor": "ABI at $10.50 is 70%+ cheaper than professional salon pricing in San Diego. This is the dominant value signal for this deal."
+  },
+  "category_context": {
+    "category": "Beauty School — Student-Performed Nail Services, San Diego CA",
+    "typical_price_range": "$10–$20 for beauty school nail services; $35–$55 for professional salons in San Diego",
+    "typical_groupon_discount": "30–50% off for beauty school deals",
+    "market_position": "ABI occupies the budget-end of the San Diego nail market. The appeal is price — a manicure for $10.50 vs. $35+ elsewhere. Buyers must accept limited hours, same-day booking only, and longer service times.",
+    "notes": "Polish is NOT included — both a highlight bullet and the fine print clarify this. Add-on polish costs $3 (hand), $3 (pedi), or $6 (gel). This is unusual and must be understood by buyers before arriving."
+  },
+  "content_gaps": [
+    {
+      "gap": "Limited and unusual hours (Wed–Fri evenings only) and same-day appointment restriction are in highlights but could be more prominent",
+      "evidence": "Highlights state 'Hours: Wednesday to Friday, 6:00 PM – 10:00 PM' and 'Same-day appointments only.' These are severe scheduling restrictions compared to any commercial nail salon. First-time buyers often overlook fine print.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Phone booking difficulty not disclosed — reviews cite unreachable phone lines",
+      "evidence": "Yelp/Google reviews mention 'difficulty reaching the facility by phone.' Yet booking requires calling or texting — no online booking available. Buyers who cannot reach ABI by phone may let their Groupon expire.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Services are performed by students — expectations for appointment duration should be set",
+      "evidence": "Student service implies longer appointment times vs. professional salons. Buyers who allocate 30 minutes (typical professional mani) may be surprised by a 60–90 minute student session.",
+      "impact": "low"
+    }
+  ],
+  "sources": [
+    {
+      "title": "American Beauty Institute — Yelp",
+      "url": "https://www.yelp.com/biz/american-beauty-institute-san-diego"
+    },
+    {
+      "title": "American Beauty Institute — Booksy",
+      "url": "https://booksy.com/en-us/1614622_american-beauty-institute_nail-salon_134656_san-diego"
+    },
+    {
+      "title": "American Beauty Institute — Beauty Schools Directory",
+      "url": "https://www.beautyschoolsdirectory.com/schools/american-beauty-institute/san-diego-ca"
+    },
+    {
+      "title": "American Beauty Institute — Groupon Deal",
+      "url": "https://www.groupon.com/deals/american-beauty-institute-5-1"
+    }
+  ]
+}

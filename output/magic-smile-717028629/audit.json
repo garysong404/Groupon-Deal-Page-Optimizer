@@ -1,0 +1,394 @@
+{
+  "url": "https://www.groupon.com/deals/magic-smile-717028629?redemptionLocationId=22b6fdfa-5d9d-b7b2-b25c-015cea6c2e22",
+  "final_url": "https://www.groupon.com/deals/magic-smile-717028629?redemptionLocationId=22b6fdfa-5d9d-b7b2-b25c-015cea6c2e22",
+  "slug": "magic-smile-717028629",
+  "scraped_at": "2026-05-08T19:54:38Z",
+  "title": "Dazzling Smile Awaits with Teeth Whitening at Magic Smile: Express Touch Up or Full-Service Session. Save Up to 61%",
+  "subtitle": "",
+  "seo_title": "Magic Smile - From $70.20 - New York | Groupon",
+  "deal_url": "https://www.groupon.com/deals/magic-smile-717028629",
+  "merchant_name": "Magic Smile",
+  "merchant_website": "http://www.nycteethwhiteningservice.com/index.php?cView=8",
+  "merchant_rating": 4.09,
+  "merchant_review_total": 959,
+  "category_path": [
+    "Local",
+    "Health And Fitness",
+    "Dental",
+    "Teeth Whitening",
+    "Beauty And Spas",
+    "Cosmetic Procedures",
+    "V Teeth Whitening"
+  ],
+  "breadcrumbs": [
+    "local",
+    "health-and-fitness",
+    "dental",
+    "teeth-whitening"
+  ],
+  "badges": [],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": false
+  },
+  "groupon_rating": "4.1",
+  "sold_quantity_message": "5,000+",
+  "pricing_options": [
+    {
+      "id": "726f387f-814f-4259-91ef-5d880ed15a9b",
+      "title": "30 Minute Express Teeth Whitening Touch Up Session",
+      "deal_price": 78.0,
+      "original_price": 199.0,
+      "discount_pct": 65.0,
+      "discount_label": "-65%",
+      "savings": 121.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "580+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $7.80 Off Ends 5/8",
+        "price": 70.2,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 63.18,
+      "promo_message": "Extra $7.02 off",
+      "address": "291 Broadway, New York, NY US",
+      "buy_url": "https://www.groupon.com/deals/magic-smile-717028629/confirmation?pledge_id=726f387f-814f-4259-91ef-5d880ed15a9b"
+    },
+    {
+      "id": "bf3bd411-c88b-4399-9f7f-df5aef3b12ed",
+      "title": "45 Minute Full-Service Teeth Whitening Session",
+      "deal_price": 147.0,
+      "original_price": 299.0,
+      "discount_pct": 56.0,
+      "discount_label": "-56%",
+      "savings": 152.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $14.70 Off Ends 5/8",
+        "price": 132.3,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 119.07,
+      "promo_message": "Extra $13.23 off",
+      "address": "291 Broadway, New York, NY US",
+      "buy_url": "https://www.groupon.com/deals/magic-smile-717028629/confirmation?pledge_id=bf3bd411-c88b-4399-9f7f-df5aef3b12ed"
+    },
+    {
+      "id": "a17d3817-3342-4492-8609-f43fb0c11dd3",
+      "title": "Family Plan: 45 Minute Full Service Teeth Whitening Session for Two People",
+      "deal_price": 269.0,
+      "original_price": 598.0,
+      "discount_pct": 60.0,
+      "discount_label": "-60%",
+      "savings": 329.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "590+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $26.90 Off Ends 5/8",
+        "price": 242.1,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "VIPMOM",
+      "promo_price": 201.75,
+      "promo_message": "Extra $40.35 off",
+      "address": "291 Broadway, New York, NY US",
+      "buy_url": "https://www.groupon.com/deals/magic-smile-717028629/confirmation?pledge_id=a17d3817-3342-4492-8609-f43fb0c11dd3"
+    }
+  ],
+  "highlights": [
+    "30-Minute Express Teeth Whitening Touch-Up Session The express touchup, an abbreviated version of the full magic smile treatment, helps keep teeth looking their best by removing fresh stains that occurred since the last full whitening treatment.",
+    "The express touchup, an abbreviated version of the full magic smile treatment, helps keep teeth looking their best by removing fresh stains that occurred since the last full whitening treatment.",
+    "45-Minute Full-Service Teeth Whitening Session",
+    "Family Plan: 45-Minute Full-Service Teeth Whitening Session for Two People The multi-strength, Magic Smile teeth whitening treatment helps lighten teeth 2 to 6 shades. The result lasts up to 2 years with proper care. Whitening formulas vary based on initial tooth sensitivity to make sure the clients feel as comfortable as possible.",
+    "The multi-strength, Magic Smile teeth whitening treatment helps lighten teeth 2 to 6 shades. The result lasts up to 2 years with proper care. Whitening formulas vary based on initial tooth sensitivity to make sure the clients feel as comfortable as possible."
+  ],
+  "fine_print": [
+    "Redemption & Booking 24-hour cancellation notice required.",
+    "24-hour cancellation notice required.",
+    "Eligibility & Restrictions New customers only.",
+    "New customers only.",
+    "Inclusions & Limitations Credit card required at booking.",
+    "Credit card required at booking.",
+    "Terms & Conditions Limit 1 per person. Valid only for option purchased.",
+    "Limit 1 per person.",
+    "Valid only for option purchased.",
+    "Legal Disclosures Promotional value expires 90 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+    "Promotional value expires 90 days after purchase. Amount paid never expires.",
+    "Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services.",
+    "Learn about Strike-Through Pricing and Savings"
+  ],
+  "fine_print_raw": "Redemption & Booking 24-hour cancellation notice required. Eligibility & Restrictions New customers only. Inclusions & Limitations Credit card required at booking. Terms & Conditions Limit 1 per person. Valid only for option purchased. Legal Disclosures Promotional value expires 90 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [],
+  "reviews": {
+    "total": 959,
+    "rating": "4.1",
+    "distribution": {
+      "_5": {
+        "count": 638,
+        "percentage": 67
+      },
+      "_4": {
+        "count": 95,
+        "percentage": 10
+      },
+      "_3": {
+        "count": 47,
+        "percentage": 5
+      },
+      "_2": {
+        "count": 32,
+        "percentage": 3
+      },
+      "_1": {
+        "count": 147,
+        "percentage": 15
+      }
+    },
+    "samples": [
+      {
+        "id": "48aaa348-e53a-11f0-9a79-42010ab7cae4",
+        "rating": 5,
+        "text": "I had an amazing experience today at Magic smile. The treatment was very easy and I did not experience any pain at all or sensitivity. My provider was very attentive and did a good job at explaining the process and setting expectations. I will be back in four weeks for a follow up treatment.",
+        "created_at": "2025-12-30T04:44:53.865Z",
+        "author": "Subrina",
+        "has_media": false
+      },
+      {
+        "id": "a98f04ae-6fc6-11f0-9da3-42010ab7ca86",
+        "rating": 5,
+        "text": "Great service, it was pain free and quick. Will be visiting again.",
+        "created_at": "2025-08-02T17:32:29.294Z",
+        "author": "Sonia",
+        "has_media": false
+      },
+      {
+        "id": "3c6205ac-244e-11f0-8e3d-42010ab7ca86",
+        "rating": 5,
+        "text": "Such a pleasant experience! Very happy with the results",
+        "created_at": "2025-04-28T16:31:29.229Z",
+        "author": "Olivia",
+        "has_media": false
+      },
+      {
+        "id": "0bf572e2-2169-11f0-937d-42010ab7ca86",
+        "rating": 5,
+        "text": "Friendly and fast service. Definitely going back.",
+        "created_at": "2025-04-25T00:05:50.487Z",
+        "author": "mary",
+        "has_media": false
+      },
+      {
+        "id": "0e0014ee-eafe-11ef-9ebb-42010ab7caa9",
+        "rating": 5,
+        "text": "Andrijana did a great job. Highly recommend",
+        "created_at": "2025-02-14T18:03:54.961Z",
+        "author": "Guest",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/2h9icPHuxChBZP386f6WSkxx264U/2h-1000x667/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/2h9icPHuxChBZP386f6WSkxx264U/2h-1000x667/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/2h9icPHuxChBZP386f6WSkxx264U/2h-1000x667/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/25Xo7TUX1417kWczVQXaiFtvwZfz/25-800x480/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/25Xo7TUX1417kWczVQXaiFtvwZfz/25-800x480/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/25Xo7TUX1417kWczVQXaiFtvwZfz/25-800x480/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [
+    {
+      "__typename": "DealVideo",
+      "youtubeId": "voGqMVvYJTs",
+      "thumbnailUrl": "https://img.youtube.com/vi/voGqMVvYJTs/hqdefault.jpg",
+      "url": "https://www.youtube.com/embed/voGqMVvYJTs"
+    }
+  ],
+  "location": {
+    "name": "New York",
+    "address": "291 Broadway, New York",
+    "street": "291 Broadway",
+    "city": "New York",
+    "state": "NY",
+    "country": "US",
+    "lat": 40.7149432,
+    "lng": -74.0060427,
+    "phone": "+16463405252",
+    "website": "http://www.nycteethwhiteningservice.com/index.php?cView=8",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=40.7149432,-74.0060427",
+    "distance": "710 mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "10:00 - 19:00",
+        "openNow": true,
+        "startTime": "2026-05-08T10:00:00-04:00",
+        "endTime": "2026-05-08T19:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 1,
+        "displayTime": "10:00 - 19:00",
+        "openNow": false,
+        "startTime": "2026-05-11T10:00:00-04:00",
+        "endTime": "2026-05-11T19:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 2,
+        "displayTime": "10:00 - 16:00",
+        "openNow": false,
+        "startTime": "2026-05-12T10:00:00-04:00",
+        "endTime": "2026-05-12T16:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 3,
+        "displayTime": "10:00 - 19:00",
+        "openNow": false,
+        "startTime": "2026-05-13T10:00:00-04:00",
+        "endTime": "2026-05-13T19:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 4,
+        "displayTime": "10:00 - 16:00",
+        "openNow": false,
+        "startTime": "2026-05-14T10:00:00-04:00",
+        "endTime": "2026-05-14T16:00:00-04:00"
+      }
+    ],
+    "amenities": [
+      {
+        "name": "Parking",
+        "available": true
+      },
+      {
+        "name": "Takes Reservations",
+        "available": true
+      }
+    ]
+  },
+  "urgency": {
+    "text": "60+ viewed today",
+    "count": 60,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [],
+  "ends_at": "2044-12-22T04:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": false,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Magic Smile - From $70.20 - New York | Groupon",
+    "meta_description": "Dazzling Smile Awaits with Teeth Whitening at Magic Smile: Express Touch Up or Full-Service Session. Save Up to 61%",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/metro_draft_service/2h9icPHuxChBZP386f6WSkxx264U/2h-1000x667/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/magic-smile-717028629",
+    "h1": [
+      "Dazzling Smile Awaits with Teeth Whitening at Magic Smile: Express Touch Up or Full-Service Session. Save Up to 61%"
+    ],
+    "h2": [
+      "What We Offer",
+      "Why You Should Grab The Offer",
+      "What We Offer",
+      "Why You Should Grab The Offer",
+      "Need To Know Info",
+      "About Magic Smile",
+      "Where To Redeem",
+      "Customer Reviews",
+      "Explore more",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "Redemption & Booking",
+      "Eligibility & Restrictions",
+      "Inclusions & Limitations",
+      "Terms & Conditions",
+      "Legal Disclosures",
+      "New York",
+      "Midtown",
+      "One or Two 60-Min In-Office Laser Teeth Whitening Sessions",
+      "Teeth Whitening at Ariava Brows And Beauty, up to 40% Off",
+      "30, 45, or 60-Minute Teeth Whitening at Viva La Med Spa",
+      "Teeth Whitening Treatment In-Office at Smiling Bright (Up to 74% Off)",
+      "Enjoy a Healthy Smile with Dental Exam, Cleaning, and X-ray!",
+      "Get a dental exam, panoramic x-rays and cleaning for a fresh smile",
+      "Sparkling 30 or 60-Minute Zoom Teeth Whitening Session Awaits",
+      "Up to 50% Off on Teeth Whitening at NV Beauty Bar",
+      "Dental checkup with cleaning, X-ray and whitening options",
+      "Up to 30% Off on Teeth Whitening - In-Office - Branded (Zoom, Brite Smile) at Refresh Mobile Teeth Whitening",
+      "Brighten Your Smile: One or Two Smyle XO Teeth Whitening Treatments",
+      "Up to 68% Off on Teeth Cleaning at Smile Obsession",
+      "Experience Total Colon Rejuvenation and Wellness with Hydro Therapy!",
+      "Revitalize Your Skin with IPL Therapy Sessions for Face and Body",
+      "Up to 56% Off on Spray Tanning at Celebrity Skin",
+      "Explore Non-Invasive Laser-Lipo Sculpting Treatments",
+      "Up to 86% Off Rx Laser-Lipo Treatments at LightRx",
+      "Smooth Out Spider Veins with Effective Precision Sclerotherapy",
+      "Advanced Tattoo Removal Sessions for Various Tattoo Sizes",
+      "Advanced Skin Imperfection Removal with One to Ten Treatments!",
+      "Radiant Skin Awaits: 1, 3 or 6 IPL Photofacials at Viva La Med Spa",
+      "Venus Legacy PEMF Skin Tightening Treatment at Fusion Medical Spa",
+      "One Colonic Hydrotherapy Treatment",
+      "Get a Sun-Kissed Look with Airbrush Spray Tanning Options"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Health & Fitness",
+      "Dental",
+      "Teeth Whitening"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1528437,
+    "script_count": 161,
+    "stylesheet_count": 3,
+    "image_tag_count": 37,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "Dentist",
+      "ProductGroup",
+      "BreadcrumbList"
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "title_rewrite": {
+    "current": "Nail Services at Hairsmystory (Up to 35% Off). Eight Options Available.",
+    "proposed": "Private Gel Manicure, Pedicure & Nail Extension Sessions at Hairsmystory Pasadena — Up to 44% Off",
+    "reasoning": "Current title is generic and hides the deal's strongest differentiator: it's a private, one-on-one nail session. Adding 'Private' and the specific services (gel manicure, pedicure, nail extensions) increases search relevance and immediately communicates the premium experience. '44% Off' reflects the RELAX promo price — a more compelling claim than 35%.",
+    "seo_keywords_added": [
+      "private nail session Pasadena",
+      "gel manicure Pasadena",
+      "nail extensions Pasadena CA",
+      "one on one nail salon Pasadena"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "Base discount is 30% (e.g. $35 vs. $50) but title claims 'Up to 35% Off.' With promo RELAX, the price drops to $28 (44% off) — a materially stronger claim than 35% and both accurate."
+    ],
+    "recommendations": [
+      "Feature promo code RELAX: options from $21.60 (with RELAX) — up to 46% off. This is the correct 'up to' figure with the promo applied."
+    ],
+    "proposed_price_framing": "From $21.60 (with code RELAX) | Base from $27 | Direct price from $40 — save up to 46% on a private one-on-one nail session"
+  },
+  "highlights_rewrite": {
+    "analysis": "The current page has a single highlight bullet: 'Valid with any technician.' This provides no service information, no experience description, and no reason to buy. With a 4.7-star rating and a genuinely differentiated private-session format, the page is severely underselling the deal. Eight options are available but none are described.",
+    "proposed_highlights": [
+      "Private one-on-one nail session — your appointment is yours alone, no waiting alongside other clients in a busy salon",
+      "Skilled, meticulous technician — Groupon reviewers specifically name Tecumsah for knowledgeable, careful nail work",
+      "8 service options available: gel manicure, spa pedicure, Après Gel-X extensions, combination packages, and more — select your option at checkout",
+      "Appointment required — book by phone or text at (626) 379-3691; quick and easy scheduling",
+      "4.7-star Groupon rating across 158 reviews — consistently praised for quality, personalized service",
+      "Note: limit 1 Groupon redemption per person per 365 days | Use code RELAX for up to 46% off",
+      "Located at 463 S Lake Ave, Pasadena — convenient South Lake Avenue location"
+    ],
+    "reasoning": "Each bullet addresses a documented gap: (1) private session format (the deal's #1 differentiator, mentioned zero times on current page); (2) named technician (documented trust driver from reviews); (3) clarifies the 8 options; (4) booking process; (5) social proof; (6) repurchase restriction + promo code; (7) location."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: What are the 8 service options? A: Options include gel manicure, spa pedicure, Après Gel-X nail extensions, gel manicure + pedicure combo, and additional packages. Select your preferred service when checking out on Groupon — each option is listed with its own price tier.",
+      "data_source": "Title says 'Eight Options Available' but zero options are described on the page. Buyers must click through multiple pricing tiers to understand the options — a conversion barrier.",
+      "expected_impact": "Directly converts browsers who don't know what the 8 options are. A FAQ listing the services removes the most common pre-purchase uncertainty."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Is this a private appointment or shared salon time? A: Every booking is a private, one-on-one session — your technician's full attention for the duration of your appointment. No waiting alongside other clients.",
+      "data_source": "Groupon reviewer: 'Was literally a private nail session.' This is the deal's strongest differentiator and is not mentioned anywhere on the current page.",
+      "expected_impact": "The private session format converts buyers who are frustrated with busy, impersonal nail salons. This single FAQ could be the tipping point for buyers comparing Hairsmystory to competitor deals."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "Unknown — limited image data in audit. The private studio setting and finished nail work are the key visual assets for this deal.",
+    "recommendations": [
+      {
+        "image_type": "Photo of the private studio/appointment setup showing the one-on-one environment",
+        "rationale": "The private session format is the deal's #1 differentiator. A photo showing a calm, individual workspace immediately communicates the premium experience."
+      },
+      {
+        "image_type": "Close-up of finished Gel-X extensions or gel manicure results",
+        "rationale": "Shows the quality of Tecumsah's work. Named technician + quality results is the strongest trust combination for a nail deal."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Hairsmystory - From $27 - Pasadena | Groupon",
+    "proposed_meta_title": "Private Gel Manicure & Nail Sessions at Hairsmystory Pasadena | From $21.60 | Groupon",
+    "current_meta_description": "Nail Services at Hairsmystory (Up to 35% Off). Eight Options Available.",
+    "proposed_meta_description": "Private one-on-one gel manicure, pedicure & nail extension sessions at Hairsmystory, Pasadena. 4.7 stars, 158 reviews. From $21.60 with code RELAX.",
+    "schema_recommendations": "Add NailSalon LocalBusiness schema with 'aggregateRating' (4.7/5, 158 reviews), 'address' (463 S Lake Ave, Pasadena), and 'hasOfferCatalog' listing gel manicure, spa pedicure, and Gel-X extensions as specific services.",
+    "heading_recommendations": []
+  },
+  "competitive_positioning": {
+    "analysis": "Hairsmystory's private session format is a genuine market differentiator in Pasadena. Most nail salons run open-floor operations with multiple clients simultaneously. The private, appointment-only model appeals to buyers who want focused attention and a luxury feel at below-market prices.",
+    "key_claims_to_add": [
+      "Private one-on-one session — your technician's full attention, no shared salon floor",
+      "4.7 stars across 158 Groupon reviews — one of Pasadena's highest-rated nail service deals",
+      "8 service options including Après Gel-X extensions, gel manicure, spa pedicure, and combo packages",
+      "From $21.60 with code RELAX — luxury private nail experience at below-market pricing"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Rewrite highlights: replace single generic bullet with 7 specific bullets covering private session format, technician, service options, booking, and promo code",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The current page has one bullet: 'Valid with any technician.' This provides zero buying signal. With a 4.7-star rating and a differentiated private-session format, the deal is converting at 170+ sold despite no content — a clear sign that proper highlights would significantly increase volume."
+    },
+    {
+      "rank": 2,
+      "change": "Add FAQ: 'Is this a private appointment?' — explicitly communicate the one-on-one session format",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Reviewers describe the private session format as a surprise benefit. Making it a stated expectation converts buyers who are specifically seeking individualized service — a valuable and underserved segment in the nail market."
+    },
+    {
+      "rank": 3,
+      "change": "Add FAQ: 'What are the 8 service options?' — list each option by name",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The title advertises 8 options but describes none. Buyers who don't know what they're selecting from cannot confidently purchase. A simple FAQ listing all options removes this uncertainty."
+    },
+    {
+      "rank": 4,
+      "change": "Update title: add 'Private' and specific service names; update discount to 44% (RELAX promo)",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Current title ('Nail Services at Hairsmystory') is the most generic possible nail deal title. 'Private Gel Manicure, Pedicure & Nail Extension Sessions' matches actual search intent and communicates the deal's premium positioning."
+    }
+  ]
+}

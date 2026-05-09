@@ -1,0 +1,142 @@
+{
+  "deal_slug": "the-spa-club-3",
+  "researched_at": "2026-05-09T02:30:00Z",
+  "_groupon_price_used": 63.0,
+  "_limited_sale_price": null,
+  "_groupon_original_price": 90.0,
+  "direct_booking": {
+    "price_per_person": 90.0,
+    "source_url": "https://thespaclub.com/collections/services",
+    "notes": "Merchant website lists general admission at $63–$90 per person (same as Groupon's current price/original price). Treatments are booked and priced separately: Korean body scrub, massage, facials, and targeted therapy all cost extra beyond admission. The website shows a '30% off' promotion active, suggesting the Groupon price matches or is close to the current direct web rate.",
+    "booking_friction": "No appointment required for general admission — walk in any time 8am–12am daily. Treatments require online booking via Setmore. Voucher excludes Federal Holidays."
+  },
+  "competitors": [
+    {
+      "name": "Juvenex Spa",
+      "city": "New York, NY",
+      "price_per_person": 140.0,
+      "price_notes": "60-minute massages start at $140; facials from $95. General admission pricing not confirmed but likely $40–$60 for access. Located at 25 W 32nd St — literally two doors from The SPA Club. Open 24/7; ladies-only during the day, coed in evenings.",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://juvenexspanyc.com/",
+      "distance_from_subject": "~50 feet (25 W 32nd St vs 22 W 32nd St)",
+      "key_differentiator": "24/7 operation, ladies-only daytime option, premium massage pricing. Smaller footprint than The SPA Club."
+    },
+    {
+      "name": "Spa 32",
+      "city": "New York, NY",
+      "price_per_person": null,
+      "price_notes": "Specializes in foot treatments and Korean massages on 32nd Street. Pricing not confirmed.",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.tripadvisor.com/Attraction_Review-g60763-d12334740-Reviews-Spa_32-New_York_City_New_York.html",
+      "distance_from_subject": "~1 block",
+      "key_differentiator": "Smaller, foot-treatment focused; lower price point."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": 149,
+    "google_rating": 4.53,
+    "google_review_count": 3965,
+    "tripadvisor_rating": 5.0,
+    "tripadvisor_review_count": 1,
+    "positive_themes": [
+      "Clean, welcoming, and well-maintained facility",
+      "Diverse sauna and spa rooms (red clay, salt cave, dry sauna, steam, bath)",
+      "Spa loungewear, towels, locker, Korean face mask all provided on arrival",
+      "Great value for NYC — especially for a full-day pass",
+      "Courteous, helpful staff"
+    ],
+    "negative_themes": [
+      "Can feel crowded on busy weekends",
+      "Treatments cost extra beyond general admission",
+      "Federal holiday blackout dates catch some buyers off guard"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "They provided you with the uniform you need to wear, washcloth and towels. There is a cafeteria, the facilities were clean, and the staff was very helpful."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Always have a great experience here. Courteous and helpful staff, clean surroundings and peaceful overall."
+      }
+    ],
+    "review_quotes_negative": [
+      {
+        "source": "Yelp (general)",
+        "quote": "Can get crowded on weekends — recommend going on a weekday."
+      }
+    ]
+  },
+  "deal_value_assessment": {
+    "groupon_price": 63.0,
+    "direct_price": 90.0,
+    "actual_savings_dollars": 27.0,
+    "actual_savings_pct": 30.0,
+    "groupon_displayed_discount": "-37%",
+    "verdict": "good",
+    "verdict_reasoning": "At $63 per person ($51.03 with promo RELAX), The SPA Club Groupon delivers a full-day Korean spa pass in Midtown Manhattan — one of the best value wellness options in NYC. With 25,000+ sold and a 4.5-star Groupon rating (3,965 reviews), this is a proven, high-converting deal. The direct site also shows 30% off, making the Groupon's discount versus the $90 rack rate real. Competitor Juvenex charges $140+ for just a 60-minute massage. The full-day pass format at $63 is an exceptionally strong value anchor.",
+    "best_competitor_price": 140.0,
+    "groupon_vs_competitor": "The SPA Club's $63 all-day pass vastly undercuts Juvenex's $140 starting massage rate two doors away. For first-time Korean spa visitors, The SPA Club's Groupon is the most accessible price point in NYC's Koreatown."
+  },
+  "category_context": {
+    "category": "Korean Jjimjilbang / Day Spa — Full-Day Pass, NYC Koreatown",
+    "typical_price_range": "$40–$120 for Korean spa day passes in NYC; luxury hotel spas $150–$300+",
+    "typical_groupon_discount": "25–45% off for NYC spa/sauna day passes",
+    "market_position": "The SPA Club is positioned as the largest Korean spa in Midtown NYC, offering jjimjilbang-style facilities at an accessible price. Its Koreatown location (W 32nd St), diverse sauna rooms, and full-day access model make it the most reviewed and most sold Korean spa deal on Groupon NYC.",
+    "notes": "The deal page already has extensive, detailed highlights covering all rooms and key policies. The primary content gaps are around first-timer onboarding (what to expect, what's provided on arrival) and clearer disclosure that treatments cost extra beyond admission."
+  },
+  "content_gaps": [
+    {
+      "gap": "Title does not include 'Korean spa,' 'jjimjilbang,' or 'sauna' — missing the primary search terms buyers use",
+      "evidence": "Current title: 'Up to 41% Off Spa Pass Admission for One or Two at The SPA Club.' Buyers searching 'Korean spa NYC,' 'jjimjilbang Manhattan,' or 'sauna pass NYC' will not find this deal by keyword match.",
+      "impact": "medium"
+    },
+    {
+      "gap": "What's included on arrival (loungewear, face mask, locker, towel) is mentioned in fine print but not surfaced in the top highlights",
+      "evidence": "Fine print states included items; Groupon review mentions 'They provided you with the uniform you need to wear, washcloth and towels.' First-time visitors don't know what to bring and often ask this before booking.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Cafeteria and food availability not mentioned on the deal page",
+      "evidence": "Groupon reviewer mentions 'There is a cafeteria.' Merchant website shows cafeteria hours (10am–9pm). Food being available on-site is a significant benefit for a full-day pass that buyers would value knowing about.",
+      "impact": "low"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The SPA Club — Official Website",
+      "url": "https://thespaclub.com/"
+    },
+    {
+      "title": "The SPA Club — Services & Pricing",
+      "url": "https://thespaclub.com/collections/services"
+    },
+    {
+      "title": "The SPA Club — Policy Page",
+      "url": "https://thespaclub.com/pages/policy"
+    },
+    {
+      "title": "The SPA Club — Yelp",
+      "url": "https://www.yelp.com/biz/the-spa-club-new-york"
+    },
+    {
+      "title": "The SPA Club — TripAdvisor",
+      "url": "https://www.tripadvisor.com/Attraction_Review-g60763-d28178509-Reviews-The_Spa_Club-New_York_City_New_York.html"
+    },
+    {
+      "title": "Juvenex Spa — Official Website",
+      "url": "https://juvenexspanyc.com/"
+    },
+    {
+      "title": "Korean Spas in NYC — TimeOut",
+      "url": "https://www.timeout.com/newyork/health-and-beauty/find-a-great-korean-spa-in-nyc"
+    }
+  ]
+}

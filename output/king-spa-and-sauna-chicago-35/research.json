@@ -1,0 +1,219 @@
+{
+  "deal_slug": "king-spa-and-sauna-chicago-35",
+  "researched_at": "2026-05-07T19:45:00Z",
+  "_groupon_price_used": 65.0,
+  "_limited_sale_price": 58.5,
+  "_groupon_original_price": 75.0,
+  "direct_booking": {
+    "price_per_person": 75.0,
+    "source_url": "https://kingspa.com/chicago/price",
+    "notes": "Walk-in general admission is $75/person as of 2025-2026. Admission does NOT include massage, facial, or body scrub services — those are add-ons. Bundle deal: 10 admissions for $350 via online store = $35/each (requires same-person use). No reservations required for general entry.",
+    "booking_friction": "Walk-in only (no reservations needed). Online ticket store at store.kingspa.com lets you buy ahead. Capacity-limited: weekends 11am-5pm often have lines or denial of entry. First-come, first-served — no guarantee of entry on peak hours."
+  },
+  "competitors": [
+    {
+      "name": "Island Spa & Sauna",
+      "city": "Edison, NJ",
+      "price_per_person": 55.0,
+      "price_notes": "$55 weekday / $65 weekends & holidays. 30,000 sq ft Korean day spa. Groupon deal: from $50.",
+      "yelp_rating": null,
+      "yelp_review_count": 1019,
+      "google_rating": null,
+      "tripadvisor_rating": 3.8,
+      "tripadvisor_review_count": 100,
+      "source_url": "https://www.islandspasauna.com/admissions-shop",
+      "distance_from_subject": "~750 miles (nearest large competitor outside Chicago metro)",
+      "key_differentiator": "Similar Korean jjimjilbang format. Cheaper at $55 weekday. Located in New Jersey — not a local Chicago alternative, included for national category pricing context."
+    },
+    {
+      "name": "Naver Korean Spa Chicago",
+      "city": "Chicago, IL",
+      "price_per_person": null,
+      "price_notes": "Membership/subscription model — pricing not publicly disclosed.",
+      "yelp_rating": null,
+      "google_rating": null,
+      "source_url": "https://www.naverspa.com/home-chicago",
+      "distance_from_subject": "~15 miles",
+      "key_differentiator": "Smaller boutique Korean spa in Chicago proper. Exclusive membership model vs. King Spa open walk-in. No public day-pass pricing available."
+    },
+    {
+      "name": "SpaSpace Chicago",
+      "city": "Chicago, IL",
+      "price_per_person": null,
+      "price_notes": "Treatment-based day spa — no all-day admission model. Individual services: massages from ~$80, facials from ~$90, full packages $200-400+. Operates in Chicago's Loop. Included for Chicago day spa pricing context.",
+      "yelp_rating": null,
+      "yelp_review_count": 431,
+      "google_rating": 4.6,
+      "google_review_count": 411,
+      "tripadvisor_rating": 4.3,
+      "tripadvisor_review_count": 32,
+      "source_url": "https://spaspacechicago.com/",
+      "distance_from_subject": "~17 miles (Chicago Loop)",
+      "key_differentiator": "Upscale treatment-focused day spa (massage, facial, pedicure). No jjimjilbang amenities, no all-day admission. Represents the Chicago premium day spa tier; pricing is per-treatment rather than per-visit."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": 4.2,
+    "yelp_review_count": 1396,
+    "google_rating": 4.4,
+    "google_review_count": null,
+    "tripadvisor_rating": 4.1,
+    "tripadvisor_review_count": 252,
+    "positive_themes": [
+      "Diverse sauna rooms — 9-10 themed rooms (crystal, salt, Himalayan, amethyst, charcoal)",
+      "Immaculate cleanliness and regular upkeep of facilities",
+      "Skilled massage therapists — identify issues quickly, adjust pressure on request",
+      "24-hour access enables full-day and overnight stays at low cost vs. hotels",
+      "Free parking and convenient location off highway",
+      "Full-service Korean restaurant on premises",
+      "Inclusive spa amenities: robes, lockers, Wi-Fi included in admission",
+      "Peaceful, quiet atmosphere with dedicated relaxation areas",
+      "Good value vs. comparable wellness experiences in Chicago",
+      "Popular for group outings, date nights, and birthday celebrations"
+    ],
+    "negative_themes": [
+      "Severe weekend overcrowding (11am-5pm) — possible wait or denial of entry",
+      "Sleeping areas (recliners) uncomfortable for actual overnight sleep; snoring from other guests",
+      "Food quality mediocre for Korean cuisine relative to price",
+      "Language barrier: some staff have limited English, making it hard to get help",
+      "Age and nudity rules not prominently communicated before arrival — surprise for first-timers",
+      "Movie theater audio quality poor (too quiet to hear dialogue)",
+      "Rule enforcement inconsistent (\"quiet please\" signs often ignored)",
+      "Capacity issues make peak visits stressful rather than relaxing"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Yelp",
+        "quote": "The space is exactly what you want from a spa... quiet and clean. The warmest staff, the cleanest space, and the best service."
+      },
+      {
+        "source": "TripAdvisor",
+        "quote": "Hot tubs are very nice and clean, saunas are great, and the oxygen room is a personal favorite. Body scrub services are fantastic — staff is very nice even on crowded days like Mother's Day."
+      },
+      {
+        "source": "Groupon",
+        "quote": "King Spa Chicago was a wonderful experience. The facility was immaculate. The staff was both friendly and professional. The food was absolutely delicious."
+      },
+      {
+        "source": "Groupon",
+        "quote": "Absolutely amazing. Worth the money. I got to relax and sleep a lot. Bring your own water bottle."
+      }
+    ],
+    "review_quotes_negative": [
+      {
+        "source": "TripAdvisor",
+        "quote": "King Spa has become too popular to be the relaxing place it aspires to be — the men's bath area often has no room in the pools or steam room even on weekdays."
+      },
+      {
+        "source": "TripAdvisor",
+        "quote": "Rules can be enforced but not put on their website or in the Groupon rules. Some employees didn't speak English and failed to inform visitors about the nudity requirement."
+      },
+      {
+        "source": "Groupon",
+        "quote": "The one complaint is that the sound in the movie theater wasn't loud enough to hear what was being said most of the time."
+      },
+      {
+        "source": "TripAdvisor",
+        "quote": "Age-related rules are written nowhere in the Groupon rules, no one on Yelp or TripAdvisor mentioned them, and it is nowhere in the rules on King Spa's website."
+      }
+    ]
+  },
+  "deal_value_assessment": {
+    "groupon_price": 65.0,
+    "direct_price": 75.0,
+    "actual_savings_dollars": 10.0,
+    "actual_savings_pct": 13.3,
+    "groupon_displayed_discount": "-22%",
+    "verdict": "Competitive during active sale periods",
+    "verdict_reasoning": "The base Groupon price of $65 saves $10 (13.3%) vs. the $75 walk-in rate — real but modest. The limited-time sale brings it to $58.50 (22% off); with promo code RELAX it drops to $52.65 (29.8% off). At either sale price, this compares favorably to the only identified Chicago-area Korean day spa alternatives (Naver: membership-only, no public day pass; standard Chicago day spas: $40-80 with far fewer amenities). The displayed -22% discount label is technically accurate only at the limited sale price, not at the base $65 price.",
+    "best_competitor_price": 55.0,
+    "groupon_vs_competitor": "The nearest identified comparable facility (Island Spa & Sauna, Edison NJ, ~750 miles) charges $55-$65/day for a 30,000 sq ft Korean day spa. At the limited-sale price of $58.50, this Groupon is price-competitive with that benchmark. No full-scale public Korean jjimjilbang with day-pass pricing was identified in the Chicago metro area based on available research."
+  },
+  "category_context": {
+    "category": "Korean Day Spa (Jjimjilbang)",
+    "typical_price_range": "$45-$80 per person for US-based Korean day spas",
+    "typical_groupon_discount": "15-35% off for day spa admission deals",
+    "market_position": "King Spa occupies a distinct position in the Chicago market: it is the only identified large-scale Korean jjimjilbang in the area with public day-pass access. At $65 base / $58.50 on sale, it prices at the mid-upper range nationally but offers amenities (9 themed sauna rooms, restaurant, movie theater, 24/7 access) not found in standard Chicago day spas. The Groupon deal is the primary channel for first-time visitors and discount-seeking regulars.",
+    "notes": "Korean day spas in the US are a niche but growing category. King Spa reports 100,000+ units sold on this Groupon alone — indicating extremely high Groupon dependency as an acquisition channel. The 100+ bought today urgency signal confirms this is an active, high-velocity deal. Bundle pricing ($350/10 admissions = $35 each) at King Spa's own store represents the real floor price for repeat visitors — but requires upfront commitment."
+  },
+  "content_gaps": [
+    {
+      "gap": "No mention of weekend capacity limits or potential denial of entry",
+      "evidence": "TripAdvisor reviews repeatedly warn: \"Admission is first-come, first-served... weekends/holidays 11am-5pm are busiest; waits or denial of entry may occur\" — this is buried in fine print on the Groupon page but not in the visible highlights or description. Customers frequently show up on weekends expecting immediate entry.",
+      "impact": "high"
+    },
+    {
+      "gap": "No mention of the on-site Korean restaurant or food options",
+      "evidence": "Positive reviews frequently cite the restaurant: \"The food was absolutely delicious.\" The restaurant, movie theater, and sleeping areas are major differentiators that turn a spa visit into a full-day event — none are mentioned in the deal highlights or the What To Expect section prominently.",
+      "impact": "high"
+    },
+    {
+      "gap": "Nudity requirement for wet areas not prominently disclosed upfront",
+      "evidence": "Multiple TripAdvisor and Yelp reviews cite surprise: \"Employees failed to inform visitors that you have to be naked to enjoy the hot tubs.\" The fine print mentions it, but this is a critical expectations-setter for first-time visitors who may not read fine print before purchasing.",
+      "impact": "high"
+    },
+    {
+      "gap": "No price comparison to direct booking to justify the deal value",
+      "evidence": "The Groupon FAQ (from the deal page) states \"General admission is $60/person\" — but the official kingspa.com price is $75. This discrepancy undermines trust and obscures the true savings. A clear \"Save vs. $75 walk-in\" statement would increase conversion by making savings concrete.",
+      "impact": "high"
+    },
+    {
+      "gap": "No mention of 24-hour access and overnight stay option ($20 fee)",
+      "evidence": "A blog review (heidirunsabroad.com) notes that Groupon + $20 overnight fee makes King Spa cheaper than a downtown Chicago hostel — this is a major value hook that is not present in the deal page highlights. The \"24/7 open\" feature is only implied, not called out explicitly.",
+      "impact": "medium"
+    },
+    {
+      "gap": "No English-language staff assurance for non-Korean-speaking visitors",
+      "evidence": "Multiple reviews mention language barriers: \"Spent majority of time trying to find someone who spoke English.\" This is a deterrent for potential buyers unfamiliar with Korean spas. A reassurance or guidance note would reduce abandonment.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Movie theater and sleeping rooms not mentioned in highlights",
+      "evidence": "These amenities are mentioned in the fine print FAQ but not in the featured highlights or in the Groupon deal title. Unique features like an on-site theater differentiate King Spa from any competitor but are invisible in the purchase decision funnel.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Promo code RELAX and limited sale end date not visible in deal highlights",
+      "evidence": "Groupon surfaces an active promo code (RELAX, saves ~$5.85) and a limited-time sale price of $58.50 ending 5/8. Neither is called out in the deal description — buyers who miss these leave money on the table and may perceive less value.",
+      "impact": "low"
+    }
+  ],
+  "sources": [
+    {
+      "title": "King Spa Chicago Official Price Page",
+      "url": "https://kingspa.com/chicago/price"
+    },
+    {
+      "title": "King Spa Online Store",
+      "url": "https://store.kingspa.com/chicago/admission-tickets.html"
+    },
+    {
+      "title": "Island Spa & Sauna Admissions",
+      "url": "https://www.islandspasauna.com/admissions-shop"
+    },
+    {
+      "title": "King Spa Yelp Listing (1,396 reviews)",
+      "url": "https://www.yelp.com/biz/king-spa-and-sauna-niles-2"
+    },
+    {
+      "title": "King Spa TripAdvisor (2026)",
+      "url": "https://www.tripadvisor.com/Attraction_Review-g36449-d2332328-Reviews-King_Spa_Sauna-Niles_Illinois.html"
+    },
+    {
+      "title": "King Spa Chicago Overnight Stay Blog Review",
+      "url": "https://heidirunsabroad.com/king-spa-chicago/"
+    },
+    {
+      "title": "Naver Korean Spa Chicago",
+      "url": "https://www.naverspa.com/home-chicago"
+    },
+    {
+      "title": "SpaSpace Chicago",
+      "url": "https://spaspacechicago.com/"
+    },
+    {
+      "title": "Island Spa & Sauna TripAdvisor",
+      "url": "https://www.tripadvisor.com/Attraction_Review-g46410-d8522723-Reviews-Island_Spa_Sauna-Edison_New_Jersey.html"
+    }
+  ]
+}

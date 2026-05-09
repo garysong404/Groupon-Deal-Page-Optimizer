@@ -1,0 +1,338 @@
+{
+  "url": "https://www.groupon.com/deals/new-looks-salon-2?redemptionLocationId=796f6ae2-e511-4dd4-9cb5-733fd73cef27",
+  "final_url": "https://www.groupon.com/deals/new-looks-salon-2?redemptionLocationId=796f6ae2-e511-4dd4-9cb5-733fd73cef27",
+  "slug": "new-looks-salon-2",
+  "scraped_at": "2026-05-08T19:53:25Z",
+  "title": "Pamper Your Nails with Luxury Pedicure at New Looks Salon Nail & Hair (Up To 51% Off)",
+  "subtitle": "",
+  "seo_title": "New Looks Salon Nail and Hair - From $36 - La Cañada Flintridge | Groupon",
+  "deal_url": "https://www.groupon.com/deals/new-looks-salon-2",
+  "merchant_name": "New Looks Salon Nail and Hair",
+  "merchant_website": "https://www.newlookssalon.com",
+  "merchant_rating": 2.38,
+  "merchant_review_total": 8,
+  "category_path": [
+    "Local",
+    "Beauty And Spas",
+    "Nail Salons",
+    "Mani Pedi",
+    "Salons",
+    "V Nail Salons"
+  ],
+  "breadcrumbs": [
+    "local",
+    "beauty-and-spas",
+    "nail-salons",
+    "mani-pedi"
+  ],
+  "badges": [],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": false
+  },
+  "groupon_rating": "2.4",
+  "sold_quantity_message": "30+",
+  "pricing_options": [
+    {
+      "id": "7063a60e-76ab-486d-86f7-404c745ce9fd",
+      "title": "Luxury Pedicure",
+      "deal_price": 40.0,
+      "original_price": 70.0,
+      "discount_pct": 49.0,
+      "discount_label": "-49%",
+      "savings": 30.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "20+",
+      "expires_at": "2026-11-04T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $4 Off Ends 5/8",
+        "price": 36.0,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 32.4,
+      "promo_message": "Extra $3.6 off",
+      "address": "840 Foothill Boulevard, La Cañada Flintridge, CA US",
+      "buy_url": "https://www.groupon.com/deals/new-looks-salon-2/confirmation?pledge_id=7063a60e-76ab-486d-86f7-404c745ce9fd"
+    },
+    {
+      "id": "42925e4e-9704-4269-9ccf-1dd97c4c017e",
+      "title": "Manicure With Luxury Pedicure",
+      "deal_price": 64.35,
+      "original_price": 117.0,
+      "discount_pct": 51.0,
+      "discount_label": "-51%",
+      "savings": 52.65,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "10+",
+      "expires_at": "2026-11-04T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $6.44 Off Ends 5/8",
+        "price": 57.91,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 52.12,
+      "promo_message": "Extra $5.79 off",
+      "address": "840 Foothill Boulevard, La Cañada Flintridge, CA US",
+      "buy_url": "https://www.groupon.com/deals/new-looks-salon-2/confirmation?pledge_id=42925e4e-9704-4269-9ccf-1dd97c4c017e"
+    }
+  ],
+  "highlights": [
+    "Luxury Pedicure: Builds on a classic pedicure with callus care, scrub, mask, lotion, a 10-minute foot massage, hot towels, and polish for a more intensive, spa-like treatment.",
+    "One or Two Gel Manicure with One Luxury Pedicure: Combines a gel manicure—featuring nail shaping, cuticle grooming, lotion, massage, and gel application—with the complete Luxury Pedicure experience for long-lasting shine and total pampering in one visit."
+  ],
+  "fine_print": [],
+  "fine_print_raw": "Promotional value expires 180 days after purchase. Amount paid never expires. Appointment/Reservation required. Merchant contact information will be available for you after purchase in your voucher Not valid with other offers or promotions. May be repurchased every 90 days. Limit 1 per person. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [],
+  "reviews": {
+    "total": 8,
+    "rating": "2.4",
+    "distribution": {
+      "_5": {
+        "count": 2,
+        "percentage": 24
+      },
+      "_4": {
+        "count": 0,
+        "percentage": 0
+      },
+      "_3": {
+        "count": 1,
+        "percentage": 13
+      },
+      "_2": {
+        "count": 1,
+        "percentage": 13
+      },
+      "_1": {
+        "count": 4,
+        "percentage": 50
+      }
+    },
+    "samples": [
+      {
+        "id": "8b67e72a-fda1-11f0-b076-42010ab7cae4",
+        "rating": 5,
+        "text": "Excellent service! I fully recommend this nail salon.",
+        "created_at": "2026-01-30T06:04:31.924Z",
+        "author": "Sussi",
+        "has_media": false
+      },
+      {
+        "id": "34551814-101f-11f1-af93-42010ab7caaf",
+        "rating": 3,
+        "text": "Tech was very nice,place was very clean .had no issues using Groupon voucher but she did no ask how long I wanted my nails and when I saw she started painting them I asked when she was going to cut them,she pause for a min and said “oh you don’t want this length ?I need to start all over again and with this nail color they look better long” I work at an office and can’t have long nails🥲",
+        "created_at": "2026-02-22T18:49:23.351Z",
+        "author": "Ceciimoon",
+        "has_media": true
+      },
+      {
+        "id": "14d43cfc-1986-11f1-9da6-42010ab7caaf",
+        "rating": 2,
+        "text": "Pedicure took 30 max. Not very thorough Massage lasted maybe two minutes. A lady was sitting in the next chair when I sat down and was still being worked on when I was finished. Owner was nice but the lady that worked on me was not very friendly. I was disappointed in the procedure.",
+        "created_at": "2026-03-06T17:58:50.417Z",
+        "author": "mary",
+        "has_media": false
+      },
+      {
+        "id": "886ac910-0879-11f1-9ba5-42010ab7caaf",
+        "rating": 1,
+        "text": "Horrible service I paid for the luxury manicure and pedicure totaled out to be $52 or so with the coupon they were offering. I got there and the lady did not want to accept Groupon offer clearly states it comes with gel manicure she did not provide gel, manicure refuse to provide the gel manicure refuse to provide gel pedicure refuse to provide the whole luxury everything it comes with.",
+        "created_at": "2026-02-13T01:15:49.824Z",
+        "author": "Jamilee",
+        "has_media": true
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/deal/PnwJNBoBEefUCqj8VRQzU8/3s-1019x611/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/PnwJNBoBEefUCqj8VRQzU8/3s-1019x611/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/PnwJNBoBEefUCqj8VRQzU8/3s-1019x611/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/D2CsjU5uAgrrv6rTJzVzHn/49-765x459/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/D2CsjU5uAgrrv6rTJzVzHn/49-765x459/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/D2CsjU5uAgrrv6rTJzVzHn/49-765x459/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/K57SEAZdacDoyNnFhteaRT/dH-1246x748/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/K57SEAZdacDoyNnFhteaRT/dH-1246x748/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/K57SEAZdacDoyNnFhteaRT/dH-1246x748/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/Xu6AkFUbMSqu57gSTV71Fg/3t-1338x803/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/Xu6AkFUbMSqu57gSTV71Fg/3t-1338x803/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/Xu6AkFUbMSqu57gSTV71Fg/3t-1338x803/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/MVcsrNVkkszsjevv1AQCZL/4E-1360x816/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/MVcsrNVkkszsjevv1AQCZL/4E-1360x816/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/MVcsrNVkkszsjevv1AQCZL/4E-1360x816/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/HNiL5x6MMtvM77wpp2TUWp/2a-765x459/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/HNiL5x6MMtvM77wpp2TUWp/2a-765x459/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/HNiL5x6MMtvM77wpp2TUWp/2a-765x459/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/9Vf5ewHmAZwjfVzWEbYWv/2V-912x548/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/9Vf5ewHmAZwjfVzWEbYWv/2V-912x548/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/9Vf5ewHmAZwjfVzWEbYWv/2V-912x548/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/8frE7LdSCwGTQ1s1EjVGv2/2T-1360x816/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/8frE7LdSCwGTQ1s1EjVGv2/2T-1360x816/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/8frE7LdSCwGTQ1s1EjVGv2/2T-1360x816/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/FcUeEzCi6s7wsTfBBXy7QE/2X-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/FcUeEzCi6s7wsTfBBXy7QE/2X-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/FcUeEzCi6s7wsTfBBXy7QE/2X-2048x1229/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [],
+  "location": {
+    "name": "La Cañada Flintridge",
+    "address": "840 Foothill Boulevard, La Cañada Flintridge",
+    "street": "840 Foothill Boulevard",
+    "city": "La Cañada Flintridge",
+    "state": "CA",
+    "country": "US",
+    "lat": 34.2029583,
+    "lng": -118.1973502,
+    "phone": "+16262806802",
+    "website": "https://www.newlookssalon.com",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=34.2029583,-118.1973502",
+    "distance": "1.7K mi",
+    "open_hours": [],
+    "amenities": []
+  },
+  "urgency": {
+    "text": "20+ viewed today",
+    "count": 20,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [],
+  "ends_at": "2050-05-21T06:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": false,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "New Looks Salon Nail and Hair - From $36 - La Cañada Flintridge | Groupon",
+    "meta_description": "Pamper Your Nails with Luxury Pedicure at New Looks Salon Nail & Hair (Up To 51% Off)",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/deal/PnwJNBoBEefUCqj8VRQzU8/3s-1019x611/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/new-looks-salon-2",
+    "h1": [
+      "Pamper Your Nails with Luxury Pedicure at New Looks Salon Nail & Hair (Up To 51% Off)"
+    ],
+    "h2": [
+      "Luxury Pedicure",
+      "Manicure With Luxury Pedicure",
+      "What We Offer",
+      "Why You Should Grab The Offer",
+      "What We Offer",
+      "Why You Should Grab The Offer",
+      "Need To Know Info",
+      "About New Looks Salon Nail and Hair",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "La Cañada Flintridge",
+      "Transform Your Look: Classic Blowout at New Looks Salon Nail and Hair",
+      "Get a Hair Gloss Treatment - Includes Wash, Condition & Hair Treatment",
+      "Martial Arts Classes & Private Lessons – La Canada",
+      "Up to 86% Off on Psychic/Astrology/Fortune Teller at La Cañada Psychic The Psychic Arts",
+      "Regal Movie Ticket Deals & Discounts on Premiere & Premium Format",
+      "5% Cash Back at Tortas Mexico",
+      "90-Minute Chicago Architecture Boat Tour in Chicago River",
+      "Three or Six B12 Injections w/w/o Lipotropic MIC Shots to Boost Energy",
+      "Transform Your Look: Classic Blowout at New Looks Salon Nail and Hair",
+      "Get a Hair Gloss Treatment - Includes Wash, Condition & Hair Treatment",
+      "90-Minute Chicago Architecture Boat Tour in Chicago River",
+      "Three or Six B12 Injections w/w/o Lipotropic MIC Shots to Boost Energy",
+      "1 30 Min or 3 60-Min Sauna Session or 5 or 10 Red Light Therapy",
+      "Healing Rituals offers a unique 30-Minute BioMat and Crystal Healing Pyramid Meditation experience, with up to 50% off.",
+      "Experience Nune Mavyan's haircuts with options like Balayage, Highlights, or Root Touch-Up and Blow Dry up to 50%",
+      "Transform Your Look with Women's Haircuts and Highlights",
+      "Refresh Your Style with No Chip Manicure and/or No Chip Pedicure",
+      "Nail Day at Heavenly Massage — Manicure, Pedicure & Aromatherapy",
+      "Up to 42% Off on Nail Salon - Mani-Pedi at Artis Nail and Spa Inc",
+      "Spa Pedicure, Gel X Manicure or Gel Mani & Spa Pedi Combo",
+      "Rejuvenate With a Manicure, Pedicure, Massage & Scrub",
+      "Get Nail Salon - Pedicure Service",
+      "Pedicure, No Chip Manicure, Gel X Manicure Extended Nails/Spa Pedicure",
+      "Treat Yourself to One Classic or Gel Manicure or/and Pedicure Sessions",
+      "Up to 47% Off on Mani-Pedi at The Nail House On Clybourn",
+      "No Chip and Classic Mani Pedi Services for First Time Guests",
+      "Up to 55% Off on Nail Salon - Mani-Pedi at Casa Glam Spa",
+      "Pamper Yourself with One Spa Manicure, Pedicure or Both",
+      "Full Spa Day at Heavenly Massage —Massage, Facial & Nail Care Packages",
+      "Couples Massage or Manicure & Pedicure, Facial, or More",
+      "Pamper Yourself with Massage, Facial & Manicure at Tamor Wellness Spa",
+      "Up to 56% Off on Spray Tanning at Celebrity Skin",
+      "Sparkle and Shine: One or Two No-Chip Manicures at Hollywood Nail Bar",
+      "Transform your Look with Eyebrow Lamination with Tint and Shaping",
+      "Get a Sun-Kissed Look with Airbrush Spray Tanning Options",
+      "Manicure and Pedicure Combo with Collagen Mask, Reflexology & More",
+      "Luxury Spa Day w/ Massage, Facial, Manicure or Pedicure & Champagne",
+      "Get a no-chip manicure and pedicure or deep tissue massage",
+      "Elevate Your Nails: Select Nail Spa & Boutique's Dip Powder and No-Chip Manicures or Gel Full Set- Up to 20% Off",
+      "Get a Customized Airbrush Spray Tan for a Radiant Glow"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Beauty & Spas",
+      "Nail Salons",
+      "Mani Pedis"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1767070,
+    "script_count": 159,
+    "stylesheet_count": 3,
+    "image_tag_count": 64,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "NailSalon",
+      "ProductGroup",
+      "BreadcrumbList"
+    ]
+  }
+}

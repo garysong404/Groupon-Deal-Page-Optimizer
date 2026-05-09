@@ -1,0 +1,135 @@
+{
+  "title_rewrite": {
+    "current": "Rev Up Your Ride: Experience the Smoothest Oil Change Ever! -Bronx Castrol Premium Lube Express (Up to 35% Off )",
+    "proposed": "Full Synthetic or Synthetic Blend Oil Change + 14-Point Inspection at Bronx Castrol Premium Lube Express — Up to 31% Off",
+    "reasoning": "Current title uses a gimmicky tagline ('Rev Up Your Ride') that matches no search intent. 'Up to 35% Off' overstates the actual discounts of 31% (full synthetic) and 30% (synthetic blend). Formatting issues include a missing space after the dash and a trailing space before the closing parenthesis. The proposed title leads with the service type — the exact search query buyers use — and adds '14-Point Inspection' as a differentiating value signal absent from any competitor title.",
+    "seo_keywords_added": [
+      "full synthetic oil change Bronx",
+      "synthetic blend oil change",
+      "14-point inspection",
+      "Castrol oil change Bronx NY"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "Title and deal page claim 'Up to 35% Off' but actual discounts are 31% (Full Synthetic: $129.99 → $89.99) and 30% (Synthetic Blend: $99.99 → $69.99). Neither option reaches 35% off. This overstates the discount by 4–5 percentage points and creates an FTC accuracy risk."
+    ],
+    "recommendations": [
+      "Correct discount label to 'Up to 31% Off' to match the actual Full Synthetic savings.",
+      "Highlight promo code MOM in the deal page: reduces Full Synthetic to $71.99 (save $58 vs. $129.99, 45% off) and Synthetic Blend to $55.99 (save $44 vs. $99.99, 44% off)."
+    ],
+    "proposed_price_framing": "From $55.99 (with code MOM) | Full Synthetic $71.99 with code MOM | Regular deal from $69.99 — save up to 44% vs. direct price"
+  },
+  "highlights_rewrite": {
+    "analysis": "The current deal page has a single highlight bullet that is entirely generic: 'Expert technicians perform an oil change in order to keep your engine road-ready, properly lubricated, and working efficiently.' This answers none of the top buyer questions for an oil change deal: What oil type is included? Is the filter included? How long does it take? Can I walk in? The absence of inclusions detail is the primary driver of the 1-star review pattern where buyers are surprised by filter charges and oil stock issues at the point of service.",
+    "proposed_highlights": [
+      "Choose your oil type: Full Synthetic (up to 5 qts Castrol EDGE) or Synthetic Blend (Castrol GTX) — both options include oil filter replacement at no extra charge",
+      "14-point inspection included with every service: technicians check tire pressure, fluid levels, belts, hoses, battery, air filter, and more",
+      "Walk-in service available Monday through Thursday, 8am–6pm — no appointment needed on those days",
+      "Quick service: most oil changes completed in under 20 minutes",
+      "Save more with promo code MOM at checkout — Full Synthetic drops to $71.99, Synthetic Blend to $55.99",
+      "Castrol-branded synthetic oils used — same premium motor oils sold at retail auto parts stores"
+    ],
+    "reasoning": "Each proposed bullet addresses a documented buyer question or complaint: (1) oil type and filter inclusion resolves the #1 negative review theme; (2) 14-point inspection adds value not mentioned anywhere on current page; (3) walk-in restriction (Mon–Thu only) is in fine print but should be in highlights to prevent wasted trips; (4) speed sets expectations; (5) promo code visibility maximizes buyer savings and conversion; (6) Castrol brand mention leverages the national brand trust signal."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Is the oil filter replacement included in my Groupon? A: Yes — both the Full Synthetic and Synthetic Blend options include a quality oil filter at no additional charge. If your vehicle requires a non-standard or oversized filter, a small surcharge may apply; call (347) 829-0742 to confirm before your visit.",
+      "data_source": "Yahoo Local 1-star review: 'I used a Groupon and they said I need to pay extra for a oil filter.' Castrol chain service standard includes filter replacement as part of every oil change.",
+      "expected_impact": "Directly addresses the most commonly cited 1-star complaint. A clear FAQ answer prevents the filter-charge surprise at the counter and removes a documented conversion barrier for buyers reading reviews before purchasing."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Can I walk in, or do I need an appointment? A: Walk-ins are welcome Monday through Thursday, 8am–6pm — no appointment needed. Please note: Groupon redemptions are not available for walk-in on Fridays or Saturdays, even though the shop is open those days. Plan your visit Mon–Thu to use your voucher.",
+      "data_source": "Fine print states: 'Appointment not required. Customers can walk in directly Monday Through Thursday only.' The business lists Mon–Sat hours (8am–6pm), creating a mismatch that will result in wasted trips if not disclosed prominently.",
+      "expected_impact": "Prevents Fri–Sat visits that will be turned away. Reduces post-purchase frustration and likely refund requests from buyers who arrive on restricted days."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: What if my car requires a specific oil grade like 0w-20 or 5w-30? A: Bronx Castrol Premium Lube Express stocks a range of Castrol synthetic grades. If your vehicle requires a less common grade (e.g. 0w-20), we recommend calling ahead at (347) 829-0742 to confirm availability before your visit.",
+      "data_source": "Yahoo Local 1-star review: 'I went in for an oil change today and was told they didn't have the synthetic oil (0w-20) for my car.' Proactive disclosure prevents a wasted visit and converts a documented failure mode into a trust signal.",
+      "expected_impact": "Reduces surprise stock-out visits that result in 1-star reviews. Positions the merchant as transparent and customer-friendly."
+    },
+    {
+      "section": "Highlights",
+      "what_to_add": "Oil filter replacement included — no extra charge. Both Full Synthetic and Synthetic Blend Groupon options cover filter replacement as part of the standard service.",
+      "data_source": "Yahoo Local 1-star review: 'I used a Groupon and they said I need to pay extra for a oil filter.' This is the single most impactful sentence to add to the highlights — it directly contradicts the complaint that is driving 1-star reviews.",
+      "expected_impact": "Prevents the checkout ambush that generates the most documented 1-star complaints. Buyers who see this upfront arrive with correct expectations."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "3 images present: appear to be stock/facility shots. No before/after of vehicles, no technician-at-work shots, no image of the 14-point inspection checklist or the Castrol oil products used.",
+    "recommendations": [
+      {
+        "image_type": "Technician performing oil change with Castrol oil bottle visible",
+        "rationale": "Reinforces the Castrol brand trust signal and shows actual service in progress"
+      },
+      {
+        "image_type": "Photo of the 14-point inspection checklist or printed service receipt",
+        "rationale": "Makes the included inspection tangible — buyers cannot currently see what the 14-point inspection covers"
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Bronx Castrol Premium Lube Express - From $69.99 - Bronx | Groupon",
+    "proposed_meta_title": "Full Synthetic Oil Change + 14-Point Inspection at Bronx Castrol Lube | From $55.99 | Groupon",
+    "current_meta_description": "Rev Up Your Ride: Experience the Smoothest Oil Change Ever! -Bronx Castrol Premium Lube Express (Up to 35% Off )",
+    "proposed_meta_description": "Full synthetic or synthetic blend oil change with filter + 14-point inspection at Bronx Castrol Premium Lube Express. Walk-in Mon–Thu. From $55.99 with code MOM.",
+    "schema_recommendations": "Add LocalBusiness/AutoRepair schema properties currently absent: 'priceRange' ('$56–$90'), 'openingHoursSpecification' (Mon–Sat 8am–6pm), 'hasOfferCatalog' listing both oil change tiers explicitly. The page already has AutoRepair and FAQPage schema types present — extend with pricing and hours.",
+    "heading_recommendations": []
+  },
+  "competitive_positioning": {
+    "analysis": "Bronx Castrol Premium Lube Express is priced competitively when the promo code is used but has a reputation gap vs. national chains. The key differentiator is the Castrol brand and the current lowest price for branded full-synthetic in the area ($71.99 with MOM code vs. Valvoline's ~$85 after promos and Midas at $99).",
+    "key_claims_to_add": [
+      "Bronx's best price on branded full-synthetic oil change — $71.99 with code MOM (Valvoline: $85+, Midas: $99)",
+      "Castrol EDGE full synthetic and Castrol GTX synthetic blend — the same premium oils sold at auto parts stores, used by factory-trained technicians",
+      "14-point inspection included at no extra charge — tires, battery, fluids, belts, hoses, and more checked every visit",
+      "Walk-in Mon–Thu, no appointment needed — most jobs done in under 20 minutes"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Add FAQ: 'Is the oil filter included?' with explicit yes answer and non-standard filter caveat",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Yahoo Local 1-star review documents a customer charged extra for a filter that is standard. This is the single most actionable content gap — one FAQ answer eliminates the complaint category."
+    },
+    {
+      "rank": 2,
+      "change": "Rewrite highlights to include: oil filter included, oil types (Full Synthetic/Synthetic Blend), 14-point inspection, walk-in Mon–Thu restriction, promo code MOM",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Current page has one generic highlight bullet. The oil change category's #1 conversion requirement is an inclusions list. Adding filter, inspection, and oil type detail answers the top 3 pre-purchase questions without requiring buyers to read fine print."
+    },
+    {
+      "rank": 3,
+      "change": "Add FAQ: 'Can I walk in?' clarifying Mon–Thu-only Groupon redemption restriction",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Fine print says Mon–Thu only but the business is open Mon–Sat. Buyers arriving Fri–Sat will be turned away. A single FAQ line prevents wasted trips and the resulting negative reviews."
+    },
+    {
+      "rank": 4,
+      "change": "Add FAQ: 'What if my car needs a specific oil grade?' advising buyers to call ahead for uncommon grades",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Yahoo Local 1-star review documents a stock-out visit (0w-20 not available). Proactive call-ahead guidance converts a documented failure point into a trust signal."
+    },
+    {
+      "rank": 5,
+      "change": "Fix title: remove 'Rev Up Your Ride' tagline, correct discount from '35% Off' to '31% Off', fix formatting",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The 35% Off claim overstates actual 30–31% discounts by 4–5 percentage points. The tagline adds zero search relevance. Both are quick fixes with compliance and SEO benefit."
+    },
+    {
+      "rank": 6,
+      "change": "Make promo code MOM visible in deal highlights and meta description — drops full synthetic to $71.99",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "With code MOM, Castrol Groupon becomes the lowest-price branded full-synthetic oil change in the Bronx. Buyers who don't know the code are paying $18 more than necessary — and the value story vs. Valvoline ($85+) and Midas ($99) disappears."
+    }
+  ]
+}

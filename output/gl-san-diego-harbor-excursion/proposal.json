@@ -1,0 +1,106 @@
+{
+  "title_rewrite": {
+    "current": "San Diego Harbor Tour Deals & Discounts - Two-Hour Cruise from Flagship Cruises (Up to 20% Off)",
+    "proposed": "2-Hour San Diego Harbor Tour: Coronado Bridge, Navy Ships & Bay Views from Flagship Cruises — From $26.88",
+    "reasoning": "Current title's '20% Off' is the weakest discount claim in the San Diego boat tour category. With promo code MOM, the price drops to $26.88 (36% off $42 direct) — a more competitive claim. Naming specific sights (Coronado Bridge, navy ships) gives buyers a reason to click over generic competitor titles. Flagship is one of San Diego's most recognized tour operators and should lead with the experience, not the modest base discount.",
+    "seo_keywords_added": [
+      "San Diego harbor cruise",
+      "Coronado Bridge boat tour",
+      "San Diego bay tour sightseeing",
+      "Flagship Cruises harbor tour"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "Base discount is only 20% ($33.60 vs. $42 direct) — well below the 40–52% typical for San Diego boat tour deals. With promo code MOM, price drops to $26.88 (36% off), which is more competitive but still modest. The deal expires Dec 31, 2026 — shorter than typical Groupon validity — creating mild urgency."
+    ],
+    "recommendations": [
+      "Feature promo code MOM: $26.88 (was $42 direct, 36% off). Emphasize the value: a 2-hour luxury yacht harbor tour for under $27 is the strongest price story available."
+    ],
+    "proposed_price_framing": "From $26.88 (code MOM) | Regular deal $33.60 | Direct $42 — 2-hour luxury yacht harbor tour with narrated commentary from San Diego's most-reviewed cruise operator"
+  },
+  "highlights_rewrite": {
+    "analysis": "Current highlights are well-structured: they name sights, mention the luxury yacht, list departure times, arrival instructions, and practical info. The main gaps are: phone reservation requirement (fine print only), no parking disclosure, and the MOM promo code. The highlight list is long (11 bullets) and could be tightened.",
+    "proposed_highlights": [
+      "2-hour professionally narrated harbor cruise: Coronado Bridge, active US Navy ships, San Diego waterfront landmarks, and marine life — aboard a luxury yacht with 360-degree panoramic views",
+      "Six daily departures: 10am, 11:15am, 12:30pm, 1:45pm, 3pm, 4:15pm — flexible scheduling for day visitors",
+      "Reservation required: call (619) 234-4111 ext. 0 after purchase to book your date and time",
+      "Kids under 3 ride free | Casual/comfortable clothing recommended | Camera welcome",
+      "Boarding 15–30 minutes before departure at 990 North Harbor Drive — note: no parking at venue; use nearby USS Midway or Seaport Village parking lots",
+      "4.8-star Groupon rating across 39,700+ reviews — 'Best Rated' badge; San Diego's most-reviewed harbor cruise operator",
+      "Not valid on federal holidays | Deal expires Dec 31, 2026 — book in advance",
+      "Use promo code MOM at checkout — price drops to $26.88 (was $42 direct)"
+    ],
+    "reasoning": "Each bullet addresses a gap: (1) names specific sights and confirms luxury yacht format; (2) lists all 6 departure times; (3) surfaces the phone reservation requirement from fine print; (4) retains kids-free and practical info; (5) adds parking disclosure from amenities data; (6) leads with the exceptional review count; (7) surfaces holiday exclusion and expiry date; (8) features the MOM promo code."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: How do I reserve my time slot after purchasing? A: After purchasing on Groupon, call Flagship Cruises at (619) 234-4111 ext. 0 to reserve your preferred departure time. You must call in advance — walk-ups without reservations cannot be guaranteed a spot. Six daily departures are available: 10am, 11:15am, 12:30pm, 1:45pm, 3pm, and 4:15pm.",
+      "data_source": "Fine print: 'Advanced reservations is required please us at 619-234-4111 ext. 0. Appointment required.' Phone reservation requirement for a high-traffic Groupon deal (500+ viewed daily) is unusual and operationally important. Buyers who don't read fine print will show up expecting walk-on access.",
+      "expected_impact": "Prevents the most common negative experience: buyers who arrive without a reservation and are turned away or must wait for a later departure. A FAQ with the phone number and available departure times converts the reservation step from a hidden friction point into a clear expectation."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Is there parking at the departure dock? A: There is no dedicated parking at 990 North Harbor Drive. The nearest parking options are the USS Midway Museum parking lots and Seaport Village parking, both within a short walk of the Flagship Cruises dock. Street parking is also available nearby.",
+      "data_source": "Amenities data: Parking = false. Several nearby deals in the page's h3 headings reference 'Hall of Justice Parking,' 'USS Midway Museum Parking Deals,' and 'Seaport Village Parking Deals' — confirming that parking is a known need at this location.",
+      "expected_impact": "Prevents frustrated buyers who drive to the dock and can't find parking. A simple FAQ noting the nearest lots converts a potential negative first impression into a smooth arrival experience."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "9 images present — strong visual coverage. The luxury yacht and bay views are likely well-represented.",
+    "recommendations": [
+      {
+        "image_type": "Photo with active US Navy ships in the background",
+        "rationale": "The naval vessels are a unique San Diego harbor sight that no other city offers. A photo with a carrier or warship in the background would be a compelling differentiator."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Flagship Cruises & Events - From $33.60 - San Diego | Groupon",
+    "proposed_meta_title": "2-Hour San Diego Harbor Tour: Coronado Bridge & Navy Ships | From $26.88 | Groupon",
+    "current_meta_description": "San Diego Harbor Tour Deals & Discounts - Two-Hour Cruise from Flagship Cruises (Up to 20% Off)",
+    "proposed_meta_description": "2-hr San Diego harbor tour: Coronado Bridge, US Navy ships, bay views on a luxury yacht. 4.8 stars, 39,700+ reviews. From $26.88 with code MOM. Flagship Cruises.",
+    "schema_recommendations": "TouristAttraction schema present. Add 'aggregateRating' (4.8/39,772) and 'openingHoursSpecification' for the 6 daily departure times to improve scheduling visibility in search results.",
+    "heading_recommendations": []
+  },
+  "competitive_positioning": {
+    "analysis": "Flagship Cruises' primary competitive advantage is review volume — 39,772 reviews at 4.8★ makes it the most-reviewed and most-trusted San Diego boat tour operator by a wide margin. The luxury yacht with 360-degree views and professional narration sets it apart from smaller, less polished competitors.",
+    "key_claims_to_add": [
+      "San Diego's most-reviewed harbor cruise — 39,700+ Groupon reviews at 4.8 stars",
+      "Luxury yacht with spacious indoor and outdoor seating and 360-degree panoramic views",
+      "See Coronado Bridge, active US Navy warships, and San Diego Bay from the water",
+      "From $26.88 with code MOM — 6 daily departures, flexible scheduling"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Surface phone reservation requirement in highlights and add FAQ — advance call to (619) 234-4111 ext. 0 required",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The phone reservation requirement is the most operationally critical undisclosed fact on this page. With 500+ daily viewers, many buyers will purchase this deal and attempt to show up without calling ahead — then either be turned away or forced to take a later departure. A single highlight bullet and FAQ with the phone number and available departure times directly prevents this friction and the negative reviews it generates."
+    },
+    {
+      "rank": 2,
+      "change": "Surface promo code MOM in highlights — drops price from $33.60 to $26.88 (36% off $42 direct)",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "The base deal at 20% off is the weakest discount in the San Diego boat tour category. Buyers comparing Flagship to competitors with 40–52% off deals may dismiss it without discovering the MOM promo. At $26.88, the deal becomes price-competitive. Making MOM visible in highlights is the single most effective way to improve the perceived value of this deal without changing the underlying pricing."
+    },
+    {
+      "rank": 3,
+      "change": "Name specific sights in title and highlights — Coronado Bridge, US Navy ships, Seaport Village",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Current highlights describe 'notable sights' including the Coronado Bridge and navy ships, but the title calls it generically 'San Diego Harbor Tour.' Adding specific sight names to the title and leading highlight bullet improves search match for buyers who are specifically looking for Coronado Bridge tours or navy ship sightseeing — two of San Diego's most distinctive and searched tourist sights."
+    },
+    {
+      "rank": 4,
+      "change": "Add parking disclosure to highlights — no parking at venue, with nearby lot alternatives",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The amenities data confirms no parking at 990 North Harbor Drive. Buyers who drive to the dock without knowing this will face a stressful search for parking, potentially causing late arrivals and missed departures. A single highlight bullet naming the nearest parking options (USS Midway, Seaport Village) converts this from a negative surprise to a manageable logistics note."
+    }
+  ]
+}

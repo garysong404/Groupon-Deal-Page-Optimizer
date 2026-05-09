@@ -1,0 +1,108 @@
+{
+  "deal_slug": "dragonfly-automotive-1",
+  "researched_at": "2026-05-08T21:30:00Z",
+  "_groupon_price_used": 91.0,
+  "_limited_sale_price": 81.9,
+  "_groupon_original_price": 140.0,
+  "direct_booking": {
+    "price_per_person": 140.0,
+    "source_url": "http://www.dragonflyauto.com/welcome.html",
+    "notes": "Dragonfly Automotive at 4055 Pacific Hwy, Middletown (San Diego), CA. Phone: (619) 704-2280. Full-Synthetic Oil Change ($91, limited sale $81.90, MOM: $73.71) includes oil + filter change, digital vehicle inspection, top-off all fluids, 24-point inspection. Bundle option: Oil Change + Tire Rotation + Brake Inspection + 40-Point Safety Inspection ($179, MOM: $143.20). Closed Sundays. Saturday closes at 4pm. Same-day appointments accepted. Not valid for European or exotic cars. Up to 5 quarts only; specialty oils (0W8, 0W16) not included.",
+    "booking_friction": "Appointment required but same-day accepted. Not valid for European or exotic cars. Specialty oil filters extra (shop-specific $8 limit). Tax and disposal fees not included. Promotional value expires 360 days after purchase. Repurchase every 365 days."
+  },
+  "competitors": [
+    {
+      "name": "Evans Tire & Service Center",
+      "city": "San Diego, CA",
+      "price_per_person": null,
+      "price_notes": "Groupon: 'Up to 53% Off Synthetic Oil Changes with Filter Replacement' — direct competitor in San Diego oil change category",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.groupon.com",
+      "distance_from_subject": "San Diego area",
+      "key_differentiator": "Evans Tire offers up to 53% off — stronger discount headline than Dragonfly's 42%. Dragonfly differentiates on digital inspection and 24-point check."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": null,
+    "google_rating": 4.77,
+    "google_review_count": 737,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Bill (staff member) praised by name for friendly, efficient check-in",
+      "Fast service with accurate time estimates",
+      "Friendly professional staff",
+      "Easy appointment booking process",
+      "Good price point vs. alternatives"
+    ],
+    "negative_themes": [
+      "Oil change can take 1.5 hours — longer than typical express service",
+      "Not valid for European or exotic vehicles",
+      "Specialty oil types not included"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "Everyone at Dragonfly are very helpful. Bill took care of me to check in and the service was fast! Great people, great deal! I will be back for future service for sure!"
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Excellent. Making an appointment was easy and customer service was great. The oil change took about 1 1/2 hours. Would recommend."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Friendly professional staff. Good price point. Finished the job within minutes of the estimated completion time."
+      }
+    ],
+    "review_quotes_negative": []
+  },
+  "deal_value_assessment": {
+    "groupon_price": 91.0,
+    "direct_price": 140.0,
+    "actual_savings_dollars": 49.0,
+    "actual_savings_pct": 35.0,
+    "groupon_displayed_discount": "-42%",
+    "verdict": "good",
+    "verdict_reasoning": "Dragonfly Automotive at 4.8★ with Best Rated badge and 88% 5-star reviews is one of San Diego's top-rated independent auto shops. The Full Synthetic at $73.71 with MOM promo (vs. $140 direct = 47% off) is excellent value including a digital inspection and 24-point check. The bundle option ($143.20 with MOM for oil + tires + brakes + 40-point safety) is a strong value for comprehensive vehicle maintenance. Service duration (~1.5 hours) is longer than quick-lube chains.",
+    "best_competitor_price": null,
+    "groupon_vs_competitor": "At $73.71 with MOM promo vs. $140 direct, Dragonfly offers significant savings on a full-service, inspection-included oil change. Quick-lube chain full synthetic prices are $75–$100 in San Diego without the comprehensive inspection."
+  },
+  "category_context": {
+    "category": "Oil Change — Full Synthetic, San Diego CA",
+    "typical_price_range": "$75–$120 for full synthetic oil change with filter in San Diego",
+    "typical_groupon_discount": "35–55% off for San Diego auto service deals",
+    "market_position": "Dragonfly occupies a premium independent shop position in San Diego's Middletown neighborhood. The digital vehicle inspection and comprehensive multi-point check differentiate it from quick-lube chains. The FAQs on the page address oil type, scheduling, and what to expect. Service takes 1.5 hours — buyers should plan accordingly.",
+    "notes": "Closed Sundays. Saturday hours end at 4pm. Near San Diego airport / Old Town. The bundle option (oil + tire rotation + brake + 40-point safety) is underexposed — not described in detail in highlights beyond a title line."
+  },
+  "content_gaps": [
+    {
+      "gap": "Service duration (~1.5 hours) not disclosed in highlights",
+      "evidence": "Review: 'The oil change took about 1 1/2 hours.' This is significantly longer than quick-lube chains (20–30 min). Buyers who arrive expecting a quick service may be frustrated without this expectation.",
+      "impact": "high"
+    },
+    {
+      "gap": "Bundle option not described — oil + tire rotation + brake inspection + 40-point safety not explained",
+      "evidence": "The bundle option title in the Groupon pricing is 'Oil Change with Tire Rotation, Break Inspection, and 40-Point Safety Inspection' but highlights don't describe what the 40-point inspection covers, what the brake inspection includes, or how to book.",
+      "impact": "medium"
+    },
+    {
+      "gap": "MOM promo code drops full synthetic to $73.71 — not visible in highlights",
+      "evidence": "Promo code MOM drops the oil change from $91 to $73.71 (47% off $140 direct). This is a significant additional saving not mentioned anywhere in highlights.",
+      "impact": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dragonfly Automotive — Groupon Deal",
+      "url": "https://www.groupon.com/deals/dragonfly-automotive-1"
+    },
+    {
+      "title": "Dragonfly Automotive — Official Website",
+      "url": "http://www.dragonflyauto.com/welcome.html"
+    }
+  ]
+}

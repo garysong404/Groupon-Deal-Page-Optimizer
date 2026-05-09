@@ -1,0 +1,381 @@
+{
+  "url": "https://www.groupon.com/deals/woodside-car-care-1?redemptionLocationId=6fb3c0fc-000a-b498-551d-01922ab11561",
+  "final_url": "https://www.groupon.com/deals/woodside-car-care-1?redemptionLocationId=6fb3c0fc-000a-b498-551d-01922ab11561",
+  "slug": "woodside-car-care-1",
+  "scraped_at": "2026-05-08T19:55:49Z",
+  "title": "Rev Up Your Ride: Experience the Smoothest Oil Change Ever! -Bronx Castrol Premium Lube Express (Up to 35% Off )",
+  "subtitle": "",
+  "seo_title": "Bronx Castrol Premium Lube Express - From $69.99 - Bronx | Groupon",
+  "deal_url": "https://www.groupon.com/deals/woodside-car-care-1",
+  "merchant_name": "Bronx Castrol Premium Lube Express",
+  "merchant_website": "https://bronxoilchange.com/",
+  "merchant_rating": 3.34,
+  "merchant_review_total": 38,
+  "category_path": [
+    "Local",
+    "Automotive",
+    "Auto Repair",
+    "Oil Change"
+  ],
+  "breadcrumbs": [
+    "local",
+    "automotive",
+    "auto-repair",
+    "oil-change"
+  ],
+  "badges": [
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": false
+  },
+  "groupon_rating": "3.3",
+  "sold_quantity_message": "750+",
+  "pricing_options": [
+    {
+      "id": "d69c8761-7856-40d9-a401-e29ecac3d8d0",
+      "title": "One Full Synthetic Oil Change",
+      "deal_price": 89.99,
+      "original_price": 129.99,
+      "discount_pct": 31.0,
+      "discount_label": "-31%",
+      "savings": 40.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "660+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "MOM",
+      "promo_price": 71.99,
+      "promo_message": "Extra $18 off",
+      "address": "99 East 149th Street, Bronx, NY US",
+      "buy_url": "https://www.groupon.com/deals/woodside-car-care-1/confirmation?pledge_id=d69c8761-7856-40d9-a401-e29ecac3d8d0"
+    },
+    {
+      "id": "747882f6-1834-44ed-815c-45a2a3a3145e",
+      "title": "One Synthetic Blend Oil Change",
+      "deal_price": 69.99,
+      "original_price": 99.99,
+      "discount_pct": 30.0,
+      "discount_label": "-30%",
+      "savings": 30.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "90+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "MOM",
+      "promo_price": 55.99,
+      "promo_message": "Extra $14 off",
+      "address": "99 East 149th Street, Bronx, NY US",
+      "buy_url": "https://www.groupon.com/deals/woodside-car-care-1/confirmation?pledge_id=747882f6-1834-44ed-815c-45a2a3a3145e"
+    }
+  ],
+  "highlights": [
+    "Expert technicians perform an oil change in order to keep your engine road-ready, properly lubricated, and working efficiently"
+  ],
+  "fine_print": [
+    "Additional Info Appointment not required. Customers can walk in directly Monday Through Thursday only .",
+    "Appointment not required. Customers can walk in directly Monday Through Thursday only .",
+    "Terms & Conditions May be repurchased every 30 days. Limit 3 per person. Merchant's standard cancellation policy applies (any fees not to exceed Groupon price).",
+    "May be repurchased every 30 days.",
+    "Limit 3 per person.",
+    "Merchant's standard cancellation policy applies (any fees not to exceed Groupon price).",
+    "Legal Disclosures Promotional value expires 90 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+    "Promotional value expires 90 days after purchase. Amount paid never expires.",
+    "Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services.",
+    "Learn about Strike-Through Pricing and Savings"
+  ],
+  "fine_print_raw": "Additional Info Appointment not required. Customers can walk in directly Monday Through Thursday only . Terms & Conditions May be repurchased every 30 days. Limit 3 per person. Merchant's standard cancellation policy applies (any fees not to exceed Groupon price). Legal Disclosures Promotional value expires 90 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "__ref": "FaqItem:fdb7e9e1-a974-4520-9083-0bcd9b4ca630"
+    },
+    {
+      "__ref": "FaqItem:7c1008b2-7386-42cb-9538-75d74e05f1a3"
+    },
+    {
+      "__ref": "FaqItem:632be240-6687-41e7-8186-a1f330ffef88"
+    }
+  ],
+  "reviews": {
+    "total": 38,
+    "rating": "3.3",
+    "distribution": {
+      "_5": {
+        "count": 21,
+        "percentage": 55
+      },
+      "_4": {
+        "count": 1,
+        "percentage": 3
+      },
+      "_3": {
+        "count": 1,
+        "percentage": 3
+      },
+      "_2": {
+        "count": 0,
+        "percentage": 0
+      },
+      "_1": {
+        "count": 15,
+        "percentage": 39
+      }
+    },
+    "samples": [
+      {
+        "id": "af24be0a-1b23-11f1-805f-42010ab7caaf",
+        "rating": 5,
+        "text": "Great service, very prompt",
+        "created_at": "2026-03-08T19:19:10.177Z",
+        "author": "Mansa",
+        "has_media": false
+      },
+      {
+        "id": "1f94cd6e-1977-11f1-b69e-42010ab7caaf",
+        "rating": 5,
+        "text": "Quick and efficient.",
+        "created_at": "2026-03-06T16:11:24.738Z",
+        "author": "Janel",
+        "has_media": false
+      },
+      {
+        "id": "7839a3ae-069e-11f1-99cf-42010ab7caaf",
+        "rating": 5,
+        "text": "Very good experience, will definitely go back. Went smoothly. They answered all my questions patiently and didn't push additional unnecessary services on me. Much appreciated.",
+        "created_at": "2026-02-10T16:35:11.716Z",
+        "author": "Phillipa",
+        "has_media": false
+      },
+      {
+        "id": "1ad89e78-e780-11f0-9db7-42010ab7cae4",
+        "rating": 5,
+        "text": "Excellent service. Worker was fast and very knowledgable.",
+        "created_at": "2026-01-02T02:09:44.102Z",
+        "author": "Jas",
+        "has_media": false
+      },
+      {
+        "id": "607181e6-bf64-11f0-95fc-42010ab7cae4",
+        "rating": 5,
+        "text": "FAST AND PROFESSIONAL",
+        "created_at": "2025-11-12T01:10:28.460Z",
+        "author": "NAVI",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/28yrKPtdXMMK6VmAj2Jn31Q7raPF/28-873x524/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/28yrKPtdXMMK6VmAj2Jn31Q7raPF/28-873x524/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/28yrKPtdXMMK6VmAj2Jn31Q7raPF/28-873x524/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/xAk2G7bkucffx1QqxZo3p762zJp/xA-1114x848/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/xAk2G7bkucffx1QqxZo3p762zJp/xA-1114x848/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/xAk2G7bkucffx1QqxZo3p762zJp/xA-1114x848/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/metro_draft_service/2UtMidHvzjhLPK1GW3NBVaJm98vy/2U-1094x514/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/metro_draft_service/2UtMidHvzjhLPK1GW3NBVaJm98vy/2U-1094x514/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/metro_draft_service/2UtMidHvzjhLPK1GW3NBVaJm98vy/2U-1094x514/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [],
+  "location": {
+    "name": "West Bronx",
+    "address": "99 East 149th Street, Bronx",
+    "street": "99 East 149th Street",
+    "city": "West Bronx",
+    "state": "NY",
+    "country": "US",
+    "lat": 40.8193461,
+    "lng": -73.9293998,
+    "phone": "+13478290742",
+    "website": "https://bronxoilchange.com/",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=40.8193461,-73.9293998",
+    "distance": "710 mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "08:00 - 18:00",
+        "openNow": true,
+        "startTime": "2026-05-08T08:00:00-04:00",
+        "endTime": "2026-05-08T18:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 6,
+        "displayTime": "08:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-09T08:00:00-04:00",
+        "endTime": "2026-05-09T18:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 1,
+        "displayTime": "08:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-11T08:00:00-04:00",
+        "endTime": "2026-05-11T18:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 2,
+        "displayTime": "08:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-12T08:00:00-04:00",
+        "endTime": "2026-05-12T18:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 3,
+        "displayTime": "08:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-13T08:00:00-04:00",
+        "endTime": "2026-05-13T18:00:00-04:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 4,
+        "displayTime": "08:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-14T08:00:00-04:00",
+        "endTime": "2026-05-14T18:00:00-04:00"
+      }
+    ],
+    "amenities": []
+  },
+  "urgency": {
+    "text": "20+ viewed today",
+    "count": 20,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [],
+  "ends_at": "2049-02-02T04:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": false,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Bronx Castrol Premium Lube Express - From $69.99 - Bronx | Groupon",
+    "meta_description": "Rev Up Your Ride: Experience the Smoothest Oil Change Ever! -Bronx Castrol Premium Lube Express (Up to 35% Off )",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/metro_draft_service/28yrKPtdXMMK6VmAj2Jn31Q7raPF/28-873x524/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/woodside-car-care-1",
+    "h1": [
+      "Rev Up Your Ride: Experience the Smoothest Oil Change Ever! -Bronx Castrol Premium Lube Express (Up to 35% Off )"
+    ],
+    "h2": [
+      "One Full Synthetic Oil Change",
+      "One Synthetic Blend Oil Change",
+      "Need To Know Info",
+      "Frequently Asked Questions",
+      "About Bronx Castrol Premium Lube Express",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "Additional Info",
+      "Terms & Conditions",
+      "Legal Disclosures",
+      "What oil change options are available through the Rev Up Your Ride deal at Bronx Castrol Premium Lube Express?",
+      "Where is Bronx Castrol Premium Lube Express located?",
+      "Have customers reported being charged amounts beyond the voucher at Bronx Castrol Premium Lube Express?",
+      "West Bronx",
+      "BJ’s Wholesale Club Membership Deal – Up to 80% Off 1-Year Memberships",
+      "Parking at MPG Parking - MP BTM LLC Garage",
+      "Parking at Nine Dragons Group - BPG Public Parking Garage",
+      "Chuck E. Cheese: Family Fun & Pizza Deals – Games for All Ages",
+      "Parking at MPG Parking - Bronx Terminal Market Garage",
+      "Parking at GC Parking -310 Grand Concourse Garage",
+      "Parking at 276 Grand Concourse Garage",
+      "Carvel: $25 Toward Classic Ice Cream, Sundaes & Cakes",
+      "Parking at MPG Parking - MP BTM LLC Garage",
+      "Parking at Nine Dragons Group - BPG Public Parking Garage",
+      "Parking at MPG Parking - Bronx Terminal Market Garage",
+      "Parking at GC Parking -310 Grand Concourse Garage",
+      "Parking at 276 Grand Concourse Garage",
+      "Parking at 747 Concourse Village W - Bludhaven Enterprises Inc.",
+      "Parking at Windgate Hotel Garage",
+      "Parking at Stable Car Parking - Park 139th LLC Garage",
+      "Up to 29% Off on Oil Change at Midwest Auto Care Inc",
+      "Professional Oil Change, Oil Filter Change and Tire Rotation Services",
+      "Valvoline Instant Oil Change (Up to 28% Off)",
+      "Valvoline Instant Oil Change (Up to 19% Off) - 33 Locations",
+      "Valvoline Instant Oil Change (Up to 19% Off)",
+      "Full Synthetic, Synthetic, Conventional Oil change & Oil Filter",
+      "Oil Change at Auto Plus Inc",
+      "Up to 63% Off on Oil Change at Pulse Auto Care",
+      "Oil Change at CCP Automotive",
+      "Explore Wilke Automotive And Marathon Gas for oil change options up to 45% off, featuring comprehensive inspections.",
+      "Synthetic Blend or Full Synthetic Oil Change &Complimenatry Inspection",
+      "Full Synthetic Oil Change with Filter Replacement, Maintenance",
+      "Up to 20% Off on Nano-Ceramic Technology at Tint City",
+      "Expert Wheel Alignment Services for Two or Four Wheels",
+      "Complete air-conditioning recharge service for your car",
+      "For Balanced Drives: 2-Wheel Alignment at Meineke",
+      "Front and/or Back Brake Pad Replacement",
+      "$39.50 For A Full Synthetic Oil Change (Reg. $79)",
+      "Up to 37% Off on Automotive Window Tinting at Car Guys Chicago",
+      "Professional 4-Wheel Alignment at Meineke - Bolingbrook!",
+      "Get Your Two Front Windows Tinted with Digital Precision Today",
+      "Tire Rotation, Balancing & Comprehensive Vehicle Safety Inspections",
+      "Window Tinting for Truck, Sedan, or SUV – Up to 5 Windows",
+      "Quick and Reliable Windshield Chip Repair Service Available"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Oil Change & Maintenance",
+      "Auto Repair & Maintenance",
+      "Oil Change"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1736726,
+    "script_count": 162,
+    "stylesheet_count": 3,
+    "image_tag_count": 53,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "AutoRepair",
+      "ProductGroup",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
+  }
+}

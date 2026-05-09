@@ -1,0 +1,503 @@
+{
+  "url": "https://www.groupon.com/deals/hairsmystory-3?redemptionLocationId=fe02be37-12b1-b099-c72b-0166c86a9a89",
+  "final_url": "https://www.groupon.com/deals/hairsmystory-3?redemptionLocationId=fe02be37-12b1-b099-c72b-0166c86a9a89",
+  "slug": "hairsmystory-3",
+  "scraped_at": "2026-05-08T19:53:40Z",
+  "title": "Nail Services at Hairsmystory (Up to 35% Off). Eight Options Available.",
+  "subtitle": "",
+  "seo_title": "Hairsmystory - From $27 - Pasadena | Groupon",
+  "deal_url": "https://www.groupon.com/deals/hairsmystory-3",
+  "merchant_name": "Hairsmystory",
+  "merchant_website": "https://www.styleseat.com/m/v/MoDeep?fbclid=IwAR3lLFo0eYqbzW958JsBV0OM40aVRbgaPTJYEdiCy7wFT4goTxnueY9saqc",
+  "merchant_rating": 4.65,
+  "merchant_review_total": 158,
+  "category_path": [
+    "Local",
+    "Beauty And Spas",
+    "Nail Salons",
+    "No Chip Manicure And Pedicure",
+    "Salons",
+    "V Nail Salons"
+  ],
+  "breadcrumbs": [
+    "local",
+    "beauty-and-spas",
+    "nail-salons",
+    "no-chip-manicure-and-pedicure"
+  ],
+  "badges": [
+    "Best Rated",
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": false
+  },
+  "groupon_rating": "4.7",
+  "sold_quantity_message": "170+",
+  "pricing_options": [
+    {
+      "id": "3a6c5893-6fbf-433c-b403-595adaecf390",
+      "title": "Gel Manicure",
+      "deal_price": 35.0,
+      "original_price": 50.0,
+      "discount_pct": 30.0,
+      "discount_label": "-30%",
+      "savings": 15.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "30+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "RELAX",
+      "promo_price": 28.0,
+      "promo_message": "Extra $7 off",
+      "address": "463 South Lake Avenue, Pasadena, CA US",
+      "buy_url": "https://www.groupon.com/deals/hairsmystory-3/confirmation?pledge_id=3a6c5893-6fbf-433c-b403-595adaecf390"
+    },
+    {
+      "id": "08b5c75c-c4a5-479d-b092-378320a72b25",
+      "title": "Regular French Manicure",
+      "deal_price": 27.0,
+      "original_price": 40.0,
+      "discount_pct": 33.0,
+      "discount_label": "-33%",
+      "savings": 13.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "10+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "RELAX",
+      "promo_price": 21.6,
+      "promo_message": "Extra $5.4 off",
+      "address": "463 South Lake Avenue, Pasadena, CA US",
+      "buy_url": "https://www.groupon.com/deals/hairsmystory-3/confirmation?pledge_id=08b5c75c-c4a5-479d-b092-378320a72b25"
+    },
+    {
+      "id": "bcd7ef91-a1f1-4937-89d1-11bb5ca956df",
+      "title": "Spa Pedicure",
+      "deal_price": 45.0,
+      "original_price": 65.0,
+      "discount_pct": 31.0,
+      "discount_label": "-31%",
+      "savings": 20.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "40+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "RELAX",
+      "promo_price": 36.0,
+      "promo_message": "Extra $9 off",
+      "address": "463 South Lake Avenue, Pasadena, CA US",
+      "buy_url": "https://www.groupon.com/deals/hairsmystory-3/confirmation?pledge_id=bcd7ef91-a1f1-4937-89d1-11bb5ca956df"
+    },
+    {
+      "id": "03726c25-573e-44de-895e-0ead496d7e58",
+      "title": "Gel Manicure with Spa Pedicure",
+      "deal_price": 75.0,
+      "original_price": 115.0,
+      "discount_pct": 35.0,
+      "discount_label": "-35%",
+      "savings": 40.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "50+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "RELAX",
+      "promo_price": 60.0,
+      "promo_message": "Extra $15 off",
+      "address": "463 South Lake Avenue, Pasadena, CA US",
+      "buy_url": "https://www.groupon.com/deals/hairsmystory-3/confirmation?pledge_id=03726c25-573e-44de-895e-0ead496d7e58"
+    },
+    {
+      "id": "0a5b0f6e-cecd-43c9-a19f-1f60e0131a33",
+      "title": "Regular French Manicure with Pedicure",
+      "deal_price": 79.0,
+      "original_price": 120.0,
+      "discount_pct": 34.0,
+      "discount_label": "-34%",
+      "savings": 41.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "10+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "RELAX",
+      "promo_price": 63.2,
+      "promo_message": "Extra $15.8 off",
+      "address": "463 South Lake Avenue, Pasadena, CA US",
+      "buy_url": "https://www.groupon.com/deals/hairsmystory-3/confirmation?pledge_id=0a5b0f6e-cecd-43c9-a19f-1f60e0131a33"
+    },
+    {
+      "id": "0000b602-a02c-4324-9eff-2517fda85daa",
+      "title": "Gel Manicure with Two Nail Designs",
+      "deal_price": 55.0,
+      "original_price": 80.0,
+      "discount_pct": 31.0,
+      "discount_label": "-31%",
+      "savings": 25.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "RELAX",
+      "promo_price": 44.0,
+      "promo_message": "Extra $11 off",
+      "address": "463 South Lake Avenue, Pasadena, CA US",
+      "buy_url": "https://www.groupon.com/deals/hairsmystory-3/confirmation?pledge_id=0000b602-a02c-4324-9eff-2517fda85daa"
+    },
+    {
+      "id": "a0a2acd7-36ff-41d1-b067-c6d4579b259e",
+      "title": "One Après Gel-X Extensions Manicure",
+      "deal_price": 65.0,
+      "original_price": 85.0,
+      "discount_pct": 24.0,
+      "discount_label": "-24%",
+      "savings": 20.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "9",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "RELAX",
+      "promo_price": 52.0,
+      "promo_message": "Extra $13 off",
+      "address": "463 South Lake Avenue, Pasadena, CA US",
+      "buy_url": "https://www.groupon.com/deals/hairsmystory-3/confirmation?pledge_id=a0a2acd7-36ff-41d1-b067-c6d4579b259e"
+    },
+    {
+      "id": "f8cae4a9-7d64-48fb-9c63-6fef75238488",
+      "title": "One Après Gel-X Extensions Manicure and Pedicure",
+      "deal_price": 115.0,
+      "original_price": 150.0,
+      "discount_pct": 23.0,
+      "discount_label": "-23%",
+      "savings": 35.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "6",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "RELAX",
+      "promo_price": 92.0,
+      "promo_message": "Extra $23 off",
+      "address": "463 South Lake Avenue, Pasadena, CA US",
+      "buy_url": "https://www.groupon.com/deals/hairsmystory-3/confirmation?pledge_id=f8cae4a9-7d64-48fb-9c63-6fef75238488"
+    }
+  ],
+  "highlights": [
+    "Valid with any technician"
+  ],
+  "fine_print": [
+    "Redemption & Booking Appointment required.",
+    "Appointment required.",
+    "Terms & Conditions Limit 24 per person. May be repurchased every 365 days.",
+    "Limit 24 per person.",
+    "May be repurchased every 365 days.",
+    "Legal Disclosures Promotional value expires 120 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+    "Promotional value expires 120 days after purchase. Amount paid never expires.",
+    "Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services.",
+    "Learn about Strike-Through Pricing and Savings"
+  ],
+  "fine_print_raw": "Redemption & Booking Appointment required. Terms & Conditions Limit 24 per person. May be repurchased every 365 days. Legal Disclosures Promotional value expires 120 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "__ref": "FaqItem:cade6ede-2629-4d2b-9721-337254414a01"
+    },
+    {
+      "__ref": "FaqItem:74d4d40e-94ec-442b-9d75-9f1b9b589924"
+    },
+    {
+      "__ref": "FaqItem:2c6b0e73-5f10-4376-b1c1-609670b4d6e0"
+    }
+  ],
+  "reviews": {
+    "total": 158,
+    "rating": "4.7",
+    "distribution": {
+      "_5": {
+        "count": 129,
+        "percentage": 81
+      },
+      "_4": {
+        "count": 14,
+        "percentage": 9
+      },
+      "_3": {
+        "count": 6,
+        "percentage": 4
+      },
+      "_2": {
+        "count": 6,
+        "percentage": 4
+      },
+      "_1": {
+        "count": 3,
+        "percentage": 2
+      }
+    },
+    "samples": [
+      {
+        "id": "2ed03436-09e0-11f1-b1fc-42010ab7caaf",
+        "rating": 5,
+        "text": "Great experience! Tecumsah is meticulous and knowledgeable. I'm very happy with how she did my nails. I recommend!",
+        "created_at": "2026-02-14T20:03:08.830Z",
+        "author": "Natali",
+        "has_media": false
+      },
+      {
+        "id": "48c13964-bbb4-11f0-b3c9-42010ab7ca0e",
+        "rating": 5,
+        "text": "Was literally a private nail session",
+        "created_at": "2025-11-07T08:32:23.792Z",
+        "author": "Devon",
+        "has_media": false
+      },
+      {
+        "id": "9664e36a-b0dc-11f0-865c-42010ab7ca0e",
+        "rating": 5,
+        "text": "It was awesome. Loved it",
+        "created_at": "2025-10-24T13:23:11.130Z",
+        "author": "Ada",
+        "has_media": false
+      },
+      {
+        "id": "66c85d30-77e8-11f0-9b03-42010ab7ca86",
+        "rating": 5,
+        "text": "2nd time. Very satisfied. Thanks T!",
+        "created_at": "2025-08-13T01:54:08.913Z",
+        "author": "Laura",
+        "has_media": true
+      },
+      {
+        "id": "457866e0-5edc-11f0-8734-42010ab7ca86",
+        "rating": 5,
+        "text": "Had a great time getting my nails done. Fun conversations and my husband enjoyed his pedicure service, too!",
+        "created_at": "2025-07-12T04:54:20.020Z",
+        "author": "Valerie",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/iam/3YVZWrxQUX2pYcw8iandAphb4FAV/3Y-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/iam/3YVZWrxQUX2pYcw8iandAphb4FAV/3Y-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/iam/3YVZWrxQUX2pYcw8iandAphb4FAV/3Y-2048x1229/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [],
+  "location": {
+    "name": "Pasadena",
+    "address": "463 South Lake Avenue, Pasadena",
+    "street": "463 South Lake Avenue",
+    "city": "Pasadena",
+    "state": "CA",
+    "country": "US",
+    "lat": 34.1377091,
+    "lng": -118.1326973,
+    "phone": null,
+    "website": "https://www.styleseat.com/m/v/MoDeep?fbclid=IwAR3lLFo0eYqbzW958JsBV0OM40aVRbgaPTJYEdiCy7wFT4goTxnueY9saqc",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=34.1377091,-118.1326973",
+    "distance": "1.7K mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "07:00 - 10:00",
+        "openNow": false,
+        "startTime": "2026-05-08T07:00:00-07:00",
+        "endTime": "2026-05-08T10:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 6,
+        "displayTime": "07:00 - 10:00",
+        "openNow": false,
+        "startTime": "2026-05-09T07:00:00-07:00",
+        "endTime": "2026-05-09T10:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 7,
+        "displayTime": "03:00 - 08:00",
+        "openNow": false,
+        "startTime": "2026-05-10T03:00:00-07:00",
+        "endTime": "2026-05-10T08:00:00-07:00"
+      }
+    ],
+    "amenities": [
+      {
+        "name": "Good for Groups",
+        "available": true
+      },
+      {
+        "name": "Parking",
+        "available": true
+      },
+      {
+        "name": "Cash Only Payment",
+        "available": false
+      },
+      {
+        "name": "Takes Reservations",
+        "available": true
+      }
+    ]
+  },
+  "urgency": {
+    "text": "80+ viewed today",
+    "count": 80,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [
+    {
+      "name": "Good for Groups",
+      "available": true
+    },
+    {
+      "name": "Parking",
+      "available": true
+    },
+    {
+      "name": "Cash Only Payment",
+      "available": false
+    },
+    {
+      "name": "Takes Reservations",
+      "available": true
+    }
+  ],
+  "ends_at": "2044-11-11T07:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": false,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Hairsmystory - From $27 - Pasadena | Groupon",
+    "meta_description": "Nail Services at Hairsmystory (Up to 35% Off). Eight Options Available.",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/iam/3YVZWrxQUX2pYcw8iandAphb4FAV/3Y-2048x1229/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/hairsmystory-3",
+    "h1": [
+      "Nail Services at Hairsmystory (Up to 35% Off). Eight Options Available."
+    ],
+    "h2": [
+      "Gel Manicure",
+      "Regular French Manicure",
+      "Spa Pedicure",
+      "Gel Manicure with Spa Pedicure",
+      "Regular French Manicure with Pedicure",
+      "Gel Manicure with Two Nail Designs",
+      "One Après Gel-X Extensions Manicure",
+      "Amenities",
+      "Need To Know Info",
+      "Frequently Asked Questions",
+      "About Hairsmystory",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "Redemption & Booking",
+      "Terms & Conditions",
+      "Legal Disclosures",
+      "What nail service options are available through this Hairsmystory deal?",
+      "Where is Hairsmystory located for redeeming Nail Services?",
+      "What is Après Gel-X Extensions, and does Hairsmystory offer it as a standalone or combined service?",
+      "Pasadena",
+      "Laser Hair Removal on Small, Medium, Large or Extra Large Area",
+      "Explore Various Waxing Options in Old Town Pasadena",
+      "Academic assessment and tutoring sessions for one student",
+      "Relax and Unwind with Soundbath Sessions for Total Mindfulness",
+      "Up to 50% Off on Salon - Women's Haircut at Brenton Lee Salon",
+      "Up to 62% Off on Facial at Dioo Anti Aging Medical Center",
+      "Lymph Drainage Therapy Sessions for Skin and Body Benefits",
+      "Try Mental Clarity and Weight Buster IV Hydration Drips",
+      "Laser Hair Removal on Small, Medium, Large or Extra Large Area",
+      "Explore Various Waxing Options in Old Town Pasadena",
+      "Up to 50% Off on Salon - Women's Haircut at Brenton Lee Salon",
+      "Up to 62% Off on Facial at Dioo Anti Aging Medical Center",
+      "Lymph Drainage Therapy Sessions for Skin and Body Benefits",
+      "Eyelash Extensions or One Lash Lift (Up To 31% Off)",
+      "Calming, Luxurious Massage: Release Tension & Restore Harmony",
+      "Up to 57% Off on Microblading at Lashes Brows Skin Clinic",
+      "Get Manicure or Pedicure with Gel/No-Chip or Classic Polish + Paraffin",
+      "Nail Day at Heavenly Massage — Manicure, Pedicure & Aromatherapy",
+      "Refresh Your Style with No Chip Manicure and/or No Chip Pedicure",
+      "Get your nails done with a no-chip or regular mani-pedi",
+      "Up to 42% Off on Nail Salon - Mani-Pedi at Artis Nail and Spa Inc",
+      "Spa Pedicure, Gel X Manicure or Gel Mani & Spa Pedi Combo",
+      "Get Nail Salon - Pedicure Service",
+      "Treat Yourself to One Classic or Gel Manicure or/and Pedicure Sessions",
+      "Sparkle and Shine: One or Two No-Chip Manicures at Hollywood Nail Bar",
+      "Full Spa Day at Heavenly Massage —Massage, Facial & Nail Care Packages",
+      "Rejuvenate With a Manicure, Pedicure, Massage & Scrub",
+      "No Chip and Classic Mani Pedi Services for First Time Guests",
+      "Couples Massage or Manicure & Pedicure, Facial, or More",
+      "Pamper Yourself with Massage, Facial & Manicure at Tamor Wellness Spa",
+      "Women's Haircut and Blowdry with Shampoo and Style",
+      "Get a Fresh Look with Haircut and Conditioning Services",
+      "Up to 56% Off on Spray Tanning at Celebrity Skin",
+      "Fresh Look with Women's Haircut, Wash, Highlights, Balayage or Style",
+      "Get Smooth, Hairless Skin with One or Two Brazilian Wax at Bella Pelle Salon & Spa ( Up to 30% Off )",
+      "Up to 46% Off on Salon - Women's Haircut",
+      "Up to 57% Off on Salon - Women's Haircut at XEX Hair Gallery",
+      "Haircut + Condition & Blowdry plus Single Process Option",
+      "Women's Haircut + Wash & Blow-Dry | Gel-X Nails | Pedicure | Styling",
+      "Transform your Look with Eyebrow Lamination with Tint and Shaping"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Beauty & Spas",
+      "Nail Salons",
+      "No-Chip Mani & Reg Pedi"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1827284,
+    "script_count": 159,
+    "stylesheet_count": 3,
+    "image_tag_count": 63,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "NailSalon",
+      "ProductGroup",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
+  }
+}

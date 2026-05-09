@@ -1,0 +1,119 @@
+{
+  "deal_slug": "stephanies-cavi-lipo-spa-82",
+  "researched_at": "2026-05-08T20:30:00Z",
+  "_groupon_price_used": 68.05,
+  "_limited_sale_price": null,
+  "_groupon_original_price": 199.0,
+  "direct_booking": {
+    "price_per_person": 199.0,
+    "source_url": "https://stephaniescavilipospa.com/services",
+    "notes": "Stephanie's Cavi Lipo Spa at 2560 First Avenue, Bankers Hill, San Diego CA. Multi-service aesthetic spa: teeth whitening, laser hair removal, cavitation body contouring, facials, microdermabrasion, microneedling, HIFU, cryotherapy. Two teeth whitening options: Laser Whitening ($68.05, RELAX: $56.71) and Whitening + Tooth Gem ($88.92, RELAX: $74.10). Operator: Stephanie (owner/lead tech), Angela mentioned in reviews. Booking via website. $50 cancellation fee. Consultation required before service. Waiver required. Gratuity not included.",
+    "booking_friction": "Appointment required — book at stephaniescavilipospa.com/services. $50 cancellation fee. Consultation required (may require extra visit). Waiver must be signed. Gratuity not included. 90-day promotional value expiry (short window)."
+  },
+  "competitors": [
+    {
+      "name": "Smiles NYC / Magic Smile (NYC market)",
+      "city": "New York, NY",
+      "price_per_person": 69.0,
+      "price_notes": "NYC teeth whitening market — not direct San Diego competitors",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.groupon.com",
+      "distance_from_subject": "Different market (NYC vs San Diego)",
+      "key_differentiator": "Stephanie's operates in San Diego where fewer teeth whitening boutiques compete. The combo with tooth gem is unique among Groupon deals."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": null,
+    "google_rating": 4.82,
+    "google_review_count": 839,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Stephanie and Angela praised by name — warm, professional, accommodating",
+      "Comfortable, serene treatment environment",
+      "Quick and painless procedure",
+      "Strong visible whitening results",
+      "Repeat clients — reviewers return for multiple services"
+    ],
+    "negative_themes": [
+      "Very few negative reviews — only 2% 1-star rate",
+      "Consultation requirement may add an extra visit for first-timers",
+      "$50 cancellation fee is steep relative to deal price",
+      "Gratuity not included — add-on cost not visible in title or highlights"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "Very nice studio and stuff. Stephany is very nice, professional and accommodating person. Will continue to go to her studio."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Angela did a fabulous job. What a relaxing experience. Highly recommend!"
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Friendly staff, and the treatment room felt comfortable and serene."
+      }
+    ],
+    "review_quotes_negative": []
+  },
+  "deal_value_assessment": {
+    "groupon_price": 68.05,
+    "direct_price": 199.0,
+    "actual_savings_dollars": 130.95,
+    "actual_savings_pct": 65.8,
+    "groupon_displayed_discount": "-66%",
+    "verdict": "good",
+    "verdict_reasoning": "Stephanie's Cavi Lipo Spa earns a 4.82★ Groupon rating with 839 reviews and a 'Best Rated' badge — one of the highest-performing aesthetic spa deals in the San Diego market. At $68.05 (RELAX: $56.71) for laser whitening vs. $199 direct, the deal is genuinely strong. The tooth gem combo ($88.92) is an unusual and fun differentiator. The main friction points are the $50 cancellation fee and consultation requirement, both buried in fine print.",
+    "best_competitor_price": null,
+    "groupon_vs_competitor": "No direct San Diego teeth whitening competitors confirmed. At $56.71 with RELAX, this is a highly competitive price for laser whitening with a 4.8-star provider."
+  },
+  "category_context": {
+    "category": "Teeth Whitening — In-Office Laser, San Diego CA (Bankers Hill)",
+    "typical_price_range": "$100–$250 for in-office professional whitening San Diego",
+    "typical_groupon_discount": "50–70% off for teeth whitening deals",
+    "market_position": "Stephanie's occupies a premium boutique position in Bankers Hill. The multi-service spa model (whitening + body contouring + facials) differentiates it from single-service whitening studios. The 4.82-star rating is exceptional and should be the lead trust signal on the page.",
+    "notes": "Tooth gem option is highly visual and social-media-friendly — an underexplored differentiator for the deal page. The spa also has separate Groupon deals for cavitation, microneedling, HIFU, and facials — suggesting a loyal repeat-client base."
+  },
+  "content_gaps": [
+    {
+      "gap": "Highlights contain only option names — no description of what laser teeth whitening includes or expected results",
+      "evidence": "Current highlights: 'One Laser Teeth Whitening Session' and 'Teeth Whitening with Tooth Gem' — zero service description, no results expectation, no session duration.",
+      "impact": "high"
+    },
+    {
+      "gap": "$50 cancellation fee buried in fine print — unusually steep for a $68 deal",
+      "evidence": "Fine print: 'Merchant's standard cancellation fee is $50.' At 73% of the deal price, this is a significant risk buyers should see before purchasing.",
+      "impact": "high"
+    },
+    {
+      "gap": "Consultation requirement not in highlights — may require two visits before service",
+      "evidence": "Fine print: 'Consultation required before service. If you are ineligible, a refund will be provided.' First-time buyers may not realize they need a pre-service consultation.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Tooth gem option not described — buyers don't know what a tooth gem is",
+      "evidence": "Title mentions 'Tooth Gem' and highlights list it as an option, but no description of what a tooth gem is, how it's applied, or how long it lasts. This is an unfamiliar service for many buyers.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Gratuity not included — not disclosed in highlights",
+      "evidence": "Fine print: 'Gratuity not included.' Add-on cost at the point of service should be disclosed upfront.",
+      "impact": "low"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stephanie's Cavi Lipo Spa — Groupon Deal",
+      "url": "https://www.groupon.com/deals/stephanies-cavi-lipo-spa-82"
+    },
+    {
+      "title": "Stephanie's Cavi Lipo Spa — Official Website",
+      "url": "https://stephaniescavilipospa.com/services"
+    }
+  ]
+}

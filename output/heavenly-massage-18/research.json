@@ -1,0 +1,116 @@
+{
+  "deal_slug": "heavenly-massage-18",
+  "researched_at": "2026-05-09T03:00:00Z",
+  "_groupon_price_used": 54.99,
+  "_limited_sale_price": null,
+  "_groupon_original_price": 60.0,
+  "direct_booking": {
+    "price_per_person": 60.0,
+    "source_url": "https://heavenlymassage.com/",
+    "notes": "Merchant website offers manicure and pedicure services including classic, French, paraffin, spa, and non-chip (gel) options. Direct booking available via Booksy. 5 Chicago-area locations: Morton Grove, Mount Prospect, Chicago (State Pkwy), Schaumburg, Orland Park. The $60 original price matches the Groupon listed rack rate.",
+    "booking_friction": "Walk-in or appointment — no explicit appointment requirement stated in fine print. Online booking available via Booksy. Hours vary by location (Morton Grove open latest: Mon-Sat 9am-10:30pm)."
+  },
+  "competitors": [
+    {
+      "name": "Heavenly Nails & Spa (Lincoln Ave)",
+      "city": "Chicago, IL",
+      "price_per_person": null,
+      "price_notes": "Separate business at 2523 N Lincoln Ave, Chicago. Direct competitor in nail category. Pricing not confirmed.",
+      "yelp_rating": null,
+      "yelp_review_count": 38,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.yelp.com/biz/heavenly-nails-and-spa-chicago-2",
+      "distance_from_subject": "~2 miles",
+      "key_differentiator": "Standalone nail salon vs. Heavenly Massage's full-service spa. Likely lower price point."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": 298,
+    "google_rating": 4.63,
+    "google_review_count": 19404,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Consistently excellent nail and massage service across all locations",
+      "Named technicians (Kelly, Raminta) praised for skill and care",
+      "Clean, professional environment",
+      "Great value — buyers return repeatedly"
+    ],
+    "negative_themes": [
+      "Deal highlights list massage services, not nail inclusions — wrong content for this deal",
+      "Polish type (standard vs. gel) not specified in deal",
+      "Multi-location deal: which location the voucher applies to is unclear"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "Excellent service by Kelly and Raminta. Exceeded my expectations."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Always a great experience! I refuse to go anywhere else."
+      }
+    ],
+    "review_quotes_negative": []
+  },
+  "deal_value_assessment": {
+    "groupon_price": 54.99,
+    "direct_price": 60.0,
+    "actual_savings_dollars": 5.01,
+    "actual_savings_pct": 8.35,
+    "groupon_displayed_discount": "-18%",
+    "verdict": "fair",
+    "verdict_reasoning": "At $54.99 vs. $60 direct, the savings are modest (under $6, only 8% off). With promo code RELAX the price drops to $44.54 — a more meaningful 26% off. The deal's primary value is access to a highly rated multi-location spa (4.6/5, 19,404 reviews) at a slight discount. The narrow base discount likely limits conversion for deal-seekers but the strong brand reputation sustains volume.",
+    "best_competitor_price": null,
+    "groupon_vs_competitor": "No direct price comparison available. Heavenly Massage's reputation (19,404 Groupon reviews, 4.6 stars) is the primary differentiator over competing nail salons in the Chicago area."
+  },
+  "category_context": {
+    "category": "Nail Salon — Manicure + Pedicure + Aromatherapy, Multi-Location Chicago",
+    "typical_price_range": "$45–$80 for a manicure + pedicure combo in Chicago",
+    "typical_groupon_discount": "30–50% off for Chicago nail salon deals",
+    "market_position": "Heavenly Massage is a premium multi-location nail and massage brand in the Chicago suburbs with one of the highest review volumes on Groupon nationally. The 18% base discount is below the category average, but the brand's reputation compensates for the modest savings.",
+    "notes": "The deal title says 'Nail Day' but the highlights exclusively list massage services and other deal categories — a content error that creates buyer confusion about what this specific deal includes."
+  },
+  "content_gaps": [
+    {
+      "gap": "Highlights list massage services, not nail inclusions — wrong content for this nail day deal",
+      "evidence": "All 11 highlight bullets reference massage types (60/90-min massage, CBD oil massage, mud wrap, etc.) or hours by location. Zero bullets describe the manicure, pedicure, or aromatherapy treatment that this deal actually covers. Buyers reading the highlights will not understand what they are purchasing.",
+      "impact": "high"
+    },
+    {
+      "gap": "Polish type not specified — standard polish vs. gel is the most common pre-purchase nail question",
+      "evidence": "Nail salon category research: 'Exact services included (gel? acrylic? polish change only?)' is the #1 buyer question. The Groupon highlights do not state whether the included manicure uses standard or gel polish, or if gel is an upgrade.",
+      "impact": "high"
+    },
+    {
+      "gap": "Which of the 5 locations this deal applies to is not clear from the highlights",
+      "evidence": "Highlights list 5 locations with different hours. The deal URL and address show 1221 N State Pkwy, Chicago — but buyers seeing 5 locations listed may assume the deal is valid at any location.",
+      "impact": "medium"
+    },
+    {
+      "gap": "Discount is only 18% base — promo code RELAX bringing it to $44.54 (26% off) should be featured",
+      "evidence": "At $54.99, the deal saves only $5 vs. direct booking. Promo code RELAX drops the price to $44.54 — saving $15.46 (26% off) — which is a more compelling value proposition and should be surfaced in highlights.",
+      "impact": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Heavenly Massage — Official Website",
+      "url": "https://heavenlymassage.com/"
+    },
+    {
+      "title": "Heavenly Massage — Yelp (Chicago State Pkwy)",
+      "url": "https://www.yelp.com/biz/heavenly-massage-chicago-2"
+    },
+    {
+      "title": "Heavenly Massage — Booksy Booking",
+      "url": "https://booksy.com/en-us/180748_heavenly-massage_wellness-day-spa_7_usa"
+    },
+    {
+      "title": "Heavenly Massage — Groupon Deal",
+      "url": "https://www.groupon.com/deals/heavenly-massage-18"
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "url": "https://www.groupon.com/deals/beach-beauty-health-spa-35?redemptionLocationId=8df95542-2f48-ba14-57ce-016209fe4c4a",
+  "final_url": "https://www.groupon.com/deals/beach-beauty-health-spa-35?redemptionLocationId=8df95542-2f48-ba14-57ce-016209fe4c4a",
+  "slug": "beach-beauty-health-spa-35",
+  "scraped_at": "2026-05-08T19:52:56Z",
+  "title": "Champagne, Massage & Miami Beach Vibes – The Ultimate Escape at Beach Beauty Health Spa (Up to 52% Off)",
+  "subtitle": "",
+  "seo_title": "Beach Beauty Health Spa - From $85.50 - Miami Beach | Groupon",
+  "deal_url": "https://www.groupon.com/deals/beach-beauty-health-spa-35",
+  "merchant_name": "Beach Beauty Health Spa",
+  "merchant_website": "https://www.beachbeautymiami.com",
+  "merchant_rating": 4.29,
+  "merchant_review_total": 1045,
+  "category_path": [
+    "Local",
+    "Beauty And Spas",
+    "Spa",
+    "Day Spa"
+  ],
+  "breadcrumbs": [
+    "local",
+    "beauty-and-spas",
+    "spa",
+    "day-spa"
+  ],
+  "badges": [
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": false,
+    "isGlive": false,
+    "is3Pip": true,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": false
+  },
+  "groupon_rating": "4.3",
+  "sold_quantity_message": "650+",
+  "pricing_options": [
+    {
+      "id": "5eaed0c7-991c-4d2a-82d0-ea946f1ce72e",
+      "title": "50 Min Full Body Massage for One Person with a Glass of Champagne",
+      "deal_price": 85.5,
+      "original_price": 155.0,
+      "discount_pct": 45.0,
+      "discount_label": "-45%",
+      "savings": 69.5,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "650+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": null,
+      "promo_code": "RELAX",
+      "promo_price": 71.25,
+      "promo_message": "Extra $14.25 off",
+      "address": "6565 Collins Avenue, Miami Beach, FL US",
+      "buy_url": "https://www.groupon.com/deals/beach-beauty-health-spa-35/confirmation?pledge_id=5eaed0c7-991c-4d2a-82d0-ea946f1ce72e"
+    },
+    {
+      "id": "d03b4b67-bb04-4e1f-a4fc-d1aca6ca155d",
+      "title": "50 Min Full Body Couples Massage with One Glass of Champagne Per Person",
+      "deal_price": 165.0,
+      "original_price": 310.0,
+      "discount_pct": 52.0,
+      "discount_label": "-52%",
+      "savings": 145.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "20+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $16.50 Off Ends 5/8",
+        "price": 148.5,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 133.65,
+      "promo_message": "Extra $14.85 off",
+      "address": "6565 Collins Avenue, Miami Beach, FL US",
+      "buy_url": "https://www.groupon.com/deals/beach-beauty-health-spa-35/confirmation?pledge_id=d03b4b67-bb04-4e1f-a4fc-d1aca6ca155d"
+    }
+  ],
+  "highlights": [
+    "Escape to relaxation: a full-body massage, a glass of champagne, and a beachfront oasis are waiting for you!"
+  ],
+  "fine_print": [
+    "Redemption & Booking Groupon vouchers are ONLY valid on: Thursday, Friday, and Saturday. Blackout Dates - Vouchers are NOT valid on: Holiday weekends, Memorial Day, July 4th, Labor Day. Not valid on Federal Holidays. Not valid on Mother's Day. Subject to weather. Appointment required. Subject to availability.",
+    "Groupon vouchers are ONLY valid on: Thursday, Friday, and Saturday. Blackout Dates - Vouchers are NOT valid on: Holiday weekends, Memorial Day, July 4th, Labor Day.",
+    "Not valid on Federal Holidays.",
+    "Not valid on Mother's Day.",
+    "Subject to weather.",
+    "Appointment required.",
+    "Subject to availability.",
+    "Additional Info Additional Fees: A service charge based on the original price will be added and must be paid directly to the spa: $31.00 per person.",
+    "Additional Fees: A service charge based on the original price will be added and must be paid directly to the spa: $31.00 per person.",
+    "Terms & Conditions By booking, you agree to all terms and conditions listed above. Please review all policies before scheduling your appointment to ensure a smooth experience. May be repurchased every 30 days. Limit 2 per booking. Limit 2 per person. All goods or services must be used by the same person. Not valid with insurance.",
+    "By booking, you agree to all terms and conditions listed above. Please review all policies before scheduling your appointment to ensure a smooth experience.",
+    "May be repurchased every 30 days.",
+    "Limit 2 per booking.",
+    "Limit 2 per person.",
+    "All goods or services must be used by the same person.",
+    "Not valid with insurance.",
+    "Legal Disclosures Promotional value expires 120 days after purchase. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+    "Promotional value expires 120 days after purchase.",
+    "Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services.",
+    "Learn about Strike-Through Pricing and Savings"
+  ],
+  "fine_print_raw": "Redemption & Booking Groupon vouchers are ONLY valid on: Thursday, Friday, and Saturday. Blackout Dates - Vouchers are NOT valid on: Holiday weekends, Memorial Day, July 4th, Labor Day. Not valid on Federal Holidays. Not valid on Mother's Day. Subject to weather. Appointment required. Subject to availability. Additional Info Additional Fees: A service charge based on the original price will be added and must be paid directly to the spa: $31.00 per person. Terms & Conditions By booking, you agree to all terms and conditions listed above. Please review all policies before scheduling your appointment to ensure a smooth experience. May be repurchased every 30 days. Limit 2 per booking. Limit 2 per person. All goods or services must be used by the same person. Not valid with insurance. Legal Disclosures Promotional value expires 120 days after purchase. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "__ref": "FaqItem:2963cf71-ce6b-4700-b5d3-17c7546c3d1c"
+    },
+    {
+      "__ref": "FaqItem:6aed01d9-f380-42e0-8875-1033d6639580"
+    },
+    {
+      "__ref": "FaqItem:27036737-7c1f-4020-a116-e7f1ad2bbe97"
+    },
+    {
+      "__ref": "FaqItem:3d39fd9e-77c9-4a87-91e3-77e404d2b875"
+    }
+  ],
+  "reviews": {
+    "total": 1044,
+    "rating": "4.3",
+    "distribution": {
+      "_5": {
+        "count": 735,
+        "percentage": 70
+      },
+      "_4": {
+        "count": 101,
+        "percentage": 10
+      },
+      "_3": {
+        "count": 71,
+        "percentage": 7
+      },
+      "_2": {
+        "count": 46,
+        "percentage": 4
+      },
+      "_1": {
+        "count": 91,
+        "percentage": 9
+      }
+    },
+    "samples": [
+      {
+        "id": "ab0fef7c-3466-11f1-962e-42010ab7caaf",
+        "rating": 5,
+        "text": "Very professional!Well worth it.",
+        "created_at": "2026-04-09T22:51:38.709Z",
+        "author": "Guest",
+        "has_media": false
+      },
+      {
+        "id": "caaf44dc-1fbb-11f1-96dd-42010ab7caaf",
+        "rating": 5,
+        "text": "The ladies were so nice and had some of the softest had. It was a lovely couples experience.",
+        "created_at": "2026-03-14T15:38:13.346Z",
+        "author": "Tyasha",
+        "has_media": false
+      },
+      {
+        "id": "98098f7e-12a5-11f1-8c34-42010ab7caaf",
+        "rating": 5,
+        "text": "It was an amazing experience. I was so relaxed. I kept falling asleep. They help me celebrated my best friend’s birthday. They made it really special.",
+        "created_at": "2026-02-25T23:56:26.249Z",
+        "author": "Michelle",
+        "has_media": false
+      },
+      {
+        "id": "f3baa3f4-f643-11f0-9bda-42010ab7cae4",
+        "rating": 5,
+        "text": "Lovely staff and relaxing experience. Took my daughter for her birthday and we had a great time.",
+        "created_at": "2026-01-20T21:06:56.107Z",
+        "author": "becky",
+        "has_media": false
+      },
+      {
+        "id": "c34034c4-e8a0-11f0-87d9-42010ab7cae4",
+        "rating": 5,
+        "text": "We had the best time!!! The experience was so very peaceful and relaxing. I will definitely do this again.",
+        "created_at": "2026-01-03T12:36:01.699Z",
+        "author": "Janet",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/iam_raw/eR5fLdsfzCMZBQnso7qe/EG-3844x2593/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/iam_raw/eR5fLdsfzCMZBQnso7qe/EG-3844x2593/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/iam_raw/eR5fLdsfzCMZBQnso7qe/EG-3844x2593/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [
+    {
+      "__typename": "DealVideo",
+      "youtubeId": "ZpZNPPUqB18",
+      "thumbnailUrl": "https://img.youtube.com/vi/ZpZNPPUqB18/hqdefault.jpg",
+      "url": "https://www.youtube.com/embed/ZpZNPPUqB18"
+    }
+  ],
+  "location": {
+    "name": "SHERRY FRONTENAC HOTEL LOWER LOBBY",
+    "address": "6565 Collins Avenue, Miami Beach",
+    "street": "6565 Collins Avenue",
+    "city": "SHERRY FRONTENAC HOTEL LOWER LOBBY",
+    "state": "FL",
+    "country": "US",
+    "lat": 25.8492946,
+    "lng": -80.1200915,
+    "phone": null,
+    "website": "https://www.beachbeautymiami.com",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=25.8492946,-80.1200915",
+    "distance": "1.2K mi",
+    "open_hours": [],
+    "amenities": []
+  },
+  "urgency": {
+    "text": "250+ viewed today",
+    "count": 250,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [],
+  "ends_at": "2047-05-19T03:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": false,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Beach Beauty Health Spa - From $85.50 - Miami Beach | Groupon",
+    "meta_description": "Champagne, Massage & Miami Beach Vibes – The Ultimate Escape at Beach Beauty Health Spa (Up to 52% Off)",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/iam_raw/eR5fLdsfzCMZBQnso7qe/EG-3844x2593/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/beach-beauty-health-spa-35",
+    "h1": [
+      "Champagne, Massage & Miami Beach Vibes – The Ultimate Escape at Beach Beauty Health Spa (Up to 52% Off)"
+    ],
+    "h2": [
+      "50 Min Full Body Massage for One Person with a Glass of Champagne",
+      "50 Min Full Body Couples Massage with One Glass of Champagne Per Person",
+      "What We Offer",
+      "Why You Should Grab The Offer",
+      "What We Offer",
+      "Why You Should Grab The Offer",
+      "Need To Know Info",
+      "Frequently Asked Questions",
+      "About Beach Beauty Health Spa",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "Redemption & Booking",
+      "Additional Info",
+      "Terms & Conditions",
+      "Legal Disclosures",
+      "What does the Champagne, Massage & Miami Beach Vibes – The Ultimate Escape deal include?",
+      "Where is Beach Beauty Health Spa located in Miami Beach?",
+      "What type of facility can guests expect when visiting for the Champagne, Massage & Miami Beach Vibes – The Ultimate Escape experience?",
+      "What category of spa service does Beach Beauty Health Spa offer with this deal?",
+      "SHERRY FRONTENAC HOTEL LOWER LOBBY",
+      "Coastal Escape for 1 or 2: Massage, Facial & More",
+      "Try Out Infrared Therapy with 3 Or 10 Red Light Sessions",
+      "Experience a Cocktail Tan with Spray and UV Session(s)",
+      "Quick Teeth Whitening in 20 Minutes at Miami's Premier Spa",
+      "Experience High-Intensity Fitness Classes for All Levels",
+      "American Breakfast or Lunch Available for Dine-In and Takeout",
+      "Parking at 6750 Harding Ave. Lot",
+      "Rejuvenate with One Regular Weekday or Weekend Spa Day Pass",
+      "Coastal Escape for 1 or 2: Massage, Facial & More",
+      "Rejuvenate with One Regular Weekday or Weekend Spa Day Pass",
+      "Discover Holistic Healing with Relaxing Spa Day & Biowell Energy scan!",
+      "Experience High-Intensity Fitness Classes for All Levels",
+      "Up to 66% Off on Hotel Spa at Best Life-ing",
+      "Experience a Cocktail Tan with Spray and UV Session(s)",
+      "Escape to Tranquility w/ Massage or Facial with Spa Access",
+      "Pamper Yourself with a Luxurious Couples Massage",
+      "King Spa Chicago: All-Day Relaxation with Authentic Korean Wellness",
+      "LondonHouse Chicago: Luxurious Facial, Massage & Manicure Combos",
+      "Full Spa Day at Heavenly Massage —Massage, Facial & Nail Care Packages",
+      "Luxury Spa Day w/ Massage, Facial, Manicure or Pedicure & Champagne",
+      "Massage + Facial Package at Heavenly Massage Solo or Couples",
+      "Pamper Yourself with Massage, Facial & Manicure at Tamor Wellness Spa",
+      "Couples Massage or Manicure & Pedicure, Facial, or More",
+      "Enjoy 60-Minute Choice of Facial Options with 30-60 Min Back Massage",
+      "Indulge in Royal Treatment Packages or Swedish/Deep Tissue Massage",
+      "One or Three Sauna, Cold Plunge Sessions in Community or Private Room",
+      "60 or 90-Minute Reflexology and Upper Back Deep-Tissue Massage",
+      "Experience Weightless Relaxation with 60-Minute Float Therapy Session",
+      "Experience Instant Stress Relief with Aromatherapy & Massage Sessions!",
+      "Solo or Couples Deep-Tissue or Swedish Massage with Hot Stones & More",
+      "Ultimate Spa Experience! 50-Minute Massage, Facial or Couples Massage at Leaf Spa | Fairmont Chicago!",
+      "Nail Day at Heavenly Massage — Manicure, Pedicure & Aromatherapy",
+      "The LondonHouse Chicago up to 33% Off on Massage and Facial Treatments",
+      "Relaxing Reflexology Sessions for Individuals or Couples",
+      "Experience Total Colon Rejuvenation and Wellness with Hydro Therapy!",
+      "Holistic Healing & Personalized Care Await with Shiatsu Massages",
+      "Up to 46% Off on Full Body Massage at Spa Paris",
+      "One or Two 60 OR 90-Minute Swedish Massage with Aromatherapy",
+      "Up to 42% Off on Nail Salon - Mani-Pedi at Artis Nail and Spa Inc",
+      "Enjoy a Relaxing 60-Minute Traditional Thai Massage Experience"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Beauty & Spas",
+      "Spas",
+      "Day Spas"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1802317,
+    "script_count": 159,
+    "stylesheet_count": 3,
+    "image_tag_count": 60,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "DaySpa",
+      "ProductGroup",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
+  }
+}

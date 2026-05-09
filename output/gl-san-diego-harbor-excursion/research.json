@@ -1,0 +1,123 @@
+{
+  "deal_slug": "gl-san-diego-harbor-excursion",
+  "researched_at": "2026-05-08T21:00:00Z",
+  "_groupon_price_used": 33.6,
+  "_limited_sale_price": null,
+  "_groupon_original_price": 42.0,
+  "direct_booking": {
+    "price_per_person": 42.0,
+    "source_url": "http://www.flagshipsd.com/",
+    "notes": "Flagship Cruises & Events at 990 North Harbor Drive, San Diego (downtown waterfront, near USS Midway Museum). 2-hour professionally narrated harbor tour on luxury yacht. Sights: Coronado Bridge, US Navy ships, waterfront landmarks, marine life. Six departure times daily: 10am, 11:15am, 12:30pm, 1:45pm, 3pm, 4:15pm. Indoor and outdoor seating. 360-degree panoramic views. Kids under 3 free. Not valid on federal holidays. Advance reservation required by phone: (619) 234-4111 ext. 0. No parking at venue.",
+    "booking_friction": "Advance reservation required — must call (619) 234-4111 ext. 0 after purchase. Not valid on federal holidays. Promotional value expires Dec 31, 2026. No parking at 990 N Harbor Drive. Limit 4 per person. Subject to weather."
+  },
+  "competitors": [
+    {
+      "name": "Legacy Whale Watch",
+      "city": "San Diego, CA",
+      "price_per_person": 42.99,
+      "price_notes": "Whale watching tour, 3 hours, different experience category",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": 4.8,
+      "google_review_count": 2109,
+      "source_url": "https://www.groupon.com/deals/legacy-whale-watch",
+      "distance_from_subject": "~8 miles north (Mission Bay)",
+      "key_differentiator": "Legacy is whale watching; Flagship is harbor sightseeing — complementary rather than competing."
+    },
+    {
+      "name": "City Experiences / Hornblower",
+      "city": "San Diego, CA",
+      "price_per_person": null,
+      "price_notes": "San Diego whale and dolphin watching — visible in nearby deals on Flagship page",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.groupon.com",
+      "distance_from_subject": "Same harbor area",
+      "key_differentiator": "City Experiences offers whale watching from the same area. Flagship differentiates with the harbor sightseeing focus and luxury yacht."
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": null,
+    "google_rating": 4.75,
+    "google_review_count": 39772,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Simple, hassle-free boarding process",
+      "Great scenic views of San Diego bay and naval vessels",
+      "Smooth narrated tour with engaging commentary",
+      "Good for families and groups",
+      "Competitive price for San Diego waterfront experience"
+    ],
+    "negative_themes": [
+      "Only 20% base discount — one of the lowest in the boat tour category",
+      "No parking at venue — must plan transportation",
+      "Federal holiday exclusions not prominently disclosed",
+      "Advance phone reservation required (not online booking) — unusual friction point"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "Great time and SUPER simple process!! Pretty good day for a trip and so many other options with the company."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Goooood time. Great price."
+      }
+    ],
+    "review_quotes_negative": []
+  },
+  "deal_value_assessment": {
+    "groupon_price": 33.6,
+    "direct_price": 42.0,
+    "actual_savings_dollars": 8.4,
+    "actual_savings_pct": 20.0,
+    "groupon_displayed_discount": "-20%",
+    "verdict": "good",
+    "verdict_reasoning": "Flagship Cruises at 39,772 reviews and 4.8★ is San Diego's most-reviewed boat tour operator by a wide margin. The 20% base discount is modest, but the MOM promo drops the price to $26.88 (36% off $42 direct) — a meaningfully better offer. The 'luxury yacht' positioning, 360-degree views, and 9 deal images reflect a premium product. The advance phone reservation requirement is an unusual friction point worth addressing in FAQs.",
+    "best_competitor_price": null,
+    "groupon_vs_competitor": "At $26.88 with promo MOM vs. $42 direct, the saving is $15.12 per person (36% off). Direct competitors in San Diego harbor tours are similarly priced."
+  },
+  "category_context": {
+    "category": "Boat Tours — Harbor Sightseeing, San Diego CA",
+    "typical_price_range": "$35–$55 per person for San Diego harbor/bay tours",
+    "typical_groupon_discount": "30–50% off for harbor tour deals",
+    "market_position": "Flagship is the dominant San Diego harbor cruise operator by review volume (39,772 reviews). The 'luxury yacht' with indoor/outdoor seating and 360° views is a genuine premium differentiator. However, the 20% base discount significantly undercuts typical category expectations — the MOM promo should be the featured price. The advance phone reservation requirement is unusual for a deal with this traffic volume.",
+    "notes": "The deal expires Dec 31, 2026 — shorter than typical Groupon validity. The federal holiday exclusion is important for buyers planning around holidays. No parking at 990 N Harbor Drive — nearest parking is around Seaport Village or USS Midway Museum lots."
+  },
+  "content_gaps": [
+    {
+      "gap": "Advance phone reservation requirement buried in fine print — not in highlights",
+      "evidence": "Fine print: 'Advanced reservations is required please us at 619-234-4111 ext. 0.' A phone call requirement for a Groupon deal is unusual and operationally important. Buyers who don't read fine print will try to show up without a reservation.",
+      "impact": "high"
+    },
+    {
+      "gap": "Federal holiday exclusion not in highlights",
+      "evidence": "Fine print and highlights both mention it — highlights include 'Not valid on federal holidays' which is good. But the Dec 31, 2026 expiry is shorter than the typical deal and not noted in highlights.",
+      "impact": "medium"
+    },
+    {
+      "gap": "MOM promo code ($26.88 = 36% off) not surfaced in highlights",
+      "evidence": "Base deal is only 20% off, which is weak for a boat tour. Promo code MOM drops to $26.88 (36% off $42 direct) — a much more compelling offer that should be the featured price.",
+      "impact": "medium"
+    },
+    {
+      "gap": "No parking available at venue — important logistics disclosure missing from highlights",
+      "evidence": "Amenities data: Parking = false. Buyers planning to drive need to know they'll need to find street parking or paid lots nearby. The h3 headings reference nearby parking at USS Midway and Seaport Village.",
+      "impact": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Flagship Cruises & Events — Groupon Deal",
+      "url": "https://www.groupon.com/deals/gl-san-diego-harbor-excursion"
+    },
+    {
+      "title": "Flagship Cruises & Events — Official Website",
+      "url": "http://www.flagshipsd.com/"
+    }
+  ]
+}

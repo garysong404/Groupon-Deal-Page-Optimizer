@@ -1,0 +1,382 @@
+{
+  "url": "https://www.groupon.com/deals/dr-jacquie-smiles-2-6?redemptionLocationId=52b081f8-0008-b7e6-724b-0182d558ae5c",
+  "final_url": "https://www.groupon.com/deals/dr-jacquie-smiles-2-6?redemptionLocationId=52b081f8-0008-b7e6-724b-0182d558ae5c",
+  "slug": "dr-jacquie-smiles-2-6",
+  "scraped_at": "2026-05-08T19:54:24Z",
+  "title": "Achieve a Healthier, Whiter Smile: Express, Zoom! or Dr. Smiles Teeth Whitening at Smiles NYC - Up to 78% Off",
+  "subtitle": "",
+  "seo_title": "Smiles NYC - From $62.10 - New York | Groupon",
+  "deal_url": "https://www.groupon.com/deals/dr-jacquie-smiles-2-6",
+  "merchant_name": "Smiles NYC",
+  "merchant_website": "https://teethwhiteningnyc.com/",
+  "merchant_rating": 4.32,
+  "merchant_review_total": 2935,
+  "category_path": [
+    "Local",
+    "Health And Fitness",
+    "Dental",
+    "Teeth Whitening",
+    "Beauty And Spas",
+    "Cosmetic Procedures",
+    "V Teeth Whitening"
+  ],
+  "breadcrumbs": [
+    "local",
+    "health-and-fitness",
+    "dental",
+    "teeth-whitening"
+  ],
+  "badges": [],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": false
+  },
+  "groupon_rating": "4.3",
+  "sold_quantity_message": "5,000+",
+  "pricing_options": [
+    {
+      "id": "1f178f71-b18c-49b3-ab49-0daf39983da2",
+      "title": "One Express Teeth Whitening Treatment",
+      "deal_price": 69.0,
+      "original_price": 120.0,
+      "discount_pct": 48.0,
+      "discount_label": "-48%",
+      "savings": 51.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $6.90 Off Ends 5/8",
+        "price": 62.1,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "",
+      "promo_price": null,
+      "promo_message": "",
+      "address": "30 East 39th Street, New York, NY US",
+      "buy_url": "https://www.groupon.com/deals/dr-jacquie-smiles-2-6/confirmation?pledge_id=1f178f71-b18c-49b3-ab49-0daf39983da2"
+    },
+    {
+      "id": "e9188766-7e70-46f1-98d1-242577f3fd67",
+      "title": "One Zoom! Teeth Whitening Treatment",
+      "deal_price": 149.0,
+      "original_price": 600.0,
+      "discount_pct": 78.0,
+      "discount_label": "-78%",
+      "savings": 451.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $14.90 Off Ends 5/8",
+        "price": 134.1,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "",
+      "promo_price": null,
+      "promo_message": "",
+      "address": "30 East 39th Street, New York, NY US",
+      "buy_url": "https://www.groupon.com/deals/dr-jacquie-smiles-2-6/confirmation?pledge_id=e9188766-7e70-46f1-98d1-242577f3fd67"
+    },
+    {
+      "id": "3c4703d2-a84f-4fc2-a2fb-15ef9b9020d2",
+      "title": "Dr. Smiles Teeth Whitening Treatment for One Person with 20% Off a Take-Home Dr. Smiles Whitening Pen",
+      "deal_price": 169.0,
+      "original_price": 699.0,
+      "discount_pct": 78.0,
+      "discount_label": "-78%",
+      "savings": 530.0,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "380+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $16.90 Off Ends 5/8",
+        "price": 152.1,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "",
+      "promo_price": null,
+      "promo_message": "",
+      "address": "30 East 39th Street, New York, NY US",
+      "buy_url": "https://www.groupon.com/deals/dr-jacquie-smiles-2-6/confirmation?pledge_id=3c4703d2-a84f-4fc2-a2fb-15ef9b9020d2"
+    }
+  ],
+  "highlights": [
+    "Treatments brighten teeth up to eight shades at Smiles NYC's spa-like office with TVs, blankets, and neck rolls for ultimate patient comfort"
+  ],
+  "fine_print": [
+    "Redemption & Booking Appointment required.",
+    "Appointment required.",
+    "Inclusions & Limitations Not valid toward taxes. Credit card required at booking.",
+    "Not valid toward taxes.",
+    "Credit card required at booking.",
+    "Additional Info 24-hour cancellation notice required or a $75 fee may apply . For the express whitening option, professional whitening within the last 30 days is recommended for best results. Receive 20% off the purchase of a take home Dr. Smiles Whitening Pen if purchased on the day of redemption. Credit card required at time of appointment. Valid only for those who have not received services from Smiles NYC in the past 24 months.",
+    "24-hour cancellation notice required or a $75 fee may apply . For the express whitening option, professional whitening within the last 30 days is recommended for best results. Receive 20% off the purchase of a take home Dr. Smiles Whitening Pen if purchased on the day of redemption. Credit card required at time of appointment. Valid only for those who have not received services from Smiles NYC in the past 24 months.",
+    "Terms & Conditions Limit 1 per person. Valid only for option purchased.",
+    "Limit 1 per person.",
+    "Valid only for option purchased.",
+    "Legal Disclosures Promotional value expires 120 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+    "Promotional value expires 120 days after purchase. Amount paid never expires.",
+    "Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services.",
+    "Learn about Strike-Through Pricing and Savings"
+  ],
+  "fine_print_raw": "Redemption & Booking Appointment required. Inclusions & Limitations Not valid toward taxes. Credit card required at booking. Additional Info 24-hour cancellation notice required or a $75 fee may apply . For the express whitening option, professional whitening within the last 30 days is recommended for best results. Receive 20% off the purchase of a take home Dr. Smiles Whitening Pen if purchased on the day of redemption. Credit card required at time of appointment. Valid only for those who have not received services from Smiles NYC in the past 24 months. Terms & Conditions Limit 1 per person. Valid only for option purchased. Legal Disclosures Promotional value expires 120 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [],
+  "reviews": {
+    "total": 2935,
+    "rating": "4.3",
+    "distribution": {
+      "_5": {
+        "count": 2201,
+        "percentage": 75
+      },
+      "_4": {
+        "count": 200,
+        "percentage": 7
+      },
+      "_3": {
+        "count": 126,
+        "percentage": 4
+      },
+      "_2": {
+        "count": 86,
+        "percentage": 3
+      },
+      "_1": {
+        "count": 322,
+        "percentage": 11
+      }
+    },
+    "samples": [
+      {
+        "id": "c06c70c2-0e94-11f1-95e0-42010ab7caaf",
+        "rating": 5,
+        "text": "Wonderful staff, easy accommodations, and simply a breeze of a process!",
+        "created_at": "2026-02-20T19:45:47.175Z",
+        "author": "samantha",
+        "has_media": false
+      },
+      {
+        "id": "21257bc4-f57d-11f0-b5c1-42010ab7cae4",
+        "rating": 5,
+        "text": "Really sweet staff, calm atmosphere and my teeth look great. Definitely recommend",
+        "created_at": "2026-01-19T21:23:43.593Z",
+        "author": "Shannon",
+        "has_media": false
+      },
+      {
+        "id": "5600b428-edb0-11f0-8bda-42010ab7cae4",
+        "rating": 5,
+        "text": "Good experience. Keep in mind that if you get the express treatment, it’s only 20 mins, so please manage your expectations. But for the time and $, really good value and I did see a difference in my smile.",
+        "created_at": "2026-01-09T23:10:06.179Z",
+        "author": "Norrisa",
+        "has_media": false
+      },
+      {
+        "id": "aa56d59a-be7e-11f0-9854-42010ab7ca0e",
+        "rating": 5,
+        "text": "Goog",
+        "created_at": "2025-11-10T21:46:08.192Z",
+        "author": "Carolina",
+        "has_media": false
+      },
+      {
+        "id": "ed42a24c-b908-11f0-812b-42010ab7ca0e",
+        "rating": 5,
+        "text": "Great experience, thank you! My teeth are now a couple of shades whiter. More effective than using whitening strips.",
+        "created_at": "2025-11-03T23:00:44.916Z",
+        "author": "Olga",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/iam/RjoG79wN8pUq4FZSsNC3mMGh4gA/Rj-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/iam/RjoG79wN8pUq4FZSsNC3mMGh4gA/Rj-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/iam/RjoG79wN8pUq4FZSsNC3mMGh4gA/Rj-2048x1229/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/3vvp3dbmWKxnsoKXvCViPNybUDRc/3v-1438x806/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/3vvp3dbmWKxnsoKXvCViPNybUDRc/3v-1438x806/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/3vvp3dbmWKxnsoKXvCViPNybUDRc/3v-1438x806/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2vy4cauvK7YZ25sBmXgSipSoJ5M7/2v-1478x774/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2vy4cauvK7YZ25sBmXgSipSoJ5M7/2v-1478x774/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2vy4cauvK7YZ25sBmXgSipSoJ5M7/2v-1478x774/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2qWqGDhCe1mTQ6BRsrR5nxPv1yzt/2q-702x835/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2qWqGDhCe1mTQ6BRsrR5nxPv1yzt/2q-702x835/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2qWqGDhCe1mTQ6BRsrR5nxPv1yzt/2q-702x835/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/3i9CyF8kAZCoHCiUE4TgigYRHFmF/3i-700x420/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/3i9CyF8kAZCoHCiUE4TgigYRHFmF/3i-700x420/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/3i9CyF8kAZCoHCiUE4TgigYRHFmF/3i-700x420/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2htrjBhQahTNeVpTodtf2U1Kkkj6/2h-1367x737/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2htrjBhQahTNeVpTodtf2U1Kkkj6/2h-1367x737/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2htrjBhQahTNeVpTodtf2U1Kkkj6/2h-1367x737/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [
+    {
+      "__typename": "DealVideo",
+      "youtubeId": "ffbMOsb12EQ",
+      "thumbnailUrl": "https://img.youtube.com/vi/ffbMOsb12EQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/embed/ffbMOsb12EQ"
+    }
+  ],
+  "location": {
+    "name": "Manhattan",
+    "address": "30 East 39th Street, New York",
+    "street": "30 East 39th Street",
+    "city": "Manhattan",
+    "state": "NY",
+    "country": "US",
+    "lat": 40.7504104,
+    "lng": -73.9800603,
+    "phone": null,
+    "website": "https://teethwhiteningnyc.com/",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=40.7504104,-73.9800603",
+    "distance": "710 mi",
+    "open_hours": [],
+    "amenities": []
+  },
+  "urgency": {
+    "text": "70+ viewed today",
+    "count": 70,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [],
+  "ends_at": "2044-10-06T03:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": false,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Smiles NYC - From $62.10 - New York | Groupon",
+    "meta_description": "Achieve a Healthier, Whiter Smile: Express, Zoom! or Dr. Smiles Teeth Whitening at Smiles NYC - Up to 78% Off",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/iam/RjoG79wN8pUq4FZSsNC3mMGh4gA/Rj-2048x1229/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/dr-jacquie-smiles-2-6",
+    "h1": [
+      "Achieve a Healthier, Whiter Smile: Express, Zoom! or Dr. Smiles Teeth Whitening at Smiles NYC - Up to 78% Off"
+    ],
+    "h2": [
+      "One Express Teeth Whitening Treatment",
+      "One Zoom! Teeth Whitening Treatment",
+      "Dr. Smiles Teeth Whitening Treatment for One Person with 20% Off a Take-Home Dr. Smiles Whitening Pen",
+      "What We Offer",
+      "Why You Should Grab This Offer",
+      "What We Offer",
+      "Why You Should Grab This Offer",
+      "Need To Know Info",
+      "About Smiles NYC",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "Redemption & Booking",
+      "Inclusions & Limitations",
+      "Additional Info",
+      "Terms & Conditions",
+      "Legal Disclosures",
+      "Manhattan",
+      "Bryant Park Parking Deals",
+      "Parking at Dock Parking - Ninety Park Garage LLC",
+      "Smooth, Hair-Free Skin with Laser Hair Removal at Bared Monkey",
+      "Up to 82% Off on HVAC Cleaning at NY Cleaners",
+      "Get Straight Teeth with Full Invisalign or Fast Braces Treatment",
+      "Up to 37% Off on Eyelash Extensions at My Lash Girl Beauty Studio",
+      "Basic Life Support w/ Optional Advanced Cardiovascular Life Support",
+      "Revitalize with 1, 2, or 3 Micro Needling Treatments (For 1 Person)",
+      "Brighten Your Smile and Boost Your Confidence With Teeth Whitening",
+      "Night Guard, Cleaning, X-Rays, Exam Session",
+      "Benefit from Laser Toenail Fungus Removal for 1 Toe/Foot or Both Feet",
+      "Endermologie and Sudatonic Body Slimming Treatment Combo",
+      "Up to 57% Off on Acupuncture at Enjoy Acupuncture Wellness",
+      "Unwind and Heal! Chiropractic Complete Wellness Packages & Adjustments",
+      "Up to 89% Off on Cavitation at Love You Laser",
+      "Up to 84% Off on Electrical Muscle Stimulation",
+      "Teeth Whitening Treatment In-Office at Smiling Bright (Up to 74% Off)",
+      "30, 45, or 60-Minute Teeth Whitening at Viva La Med Spa",
+      "Up to 30% Off on Teeth Whitening - In-Office - Branded (Zoom, Brite Smile) at Refresh Mobile Teeth Whitening",
+      "One or Two 60-Min In-Office Laser Teeth Whitening Sessions",
+      "Zoom Teeth Whitening at Artistic Dentistry for a Brighter Smile",
+      "Enjoy a Healthy Smile with Dental Exam, Cleaning, and X-ray!",
+      "Get a dental exam, panoramic x-rays and cleaning for a fresh smile",
+      "Sparkling 30 or 60-Minute Zoom Teeth Whitening Session Awaits",
+      "Up to 50% Off on Teeth Whitening at NV Beauty Bar",
+      "Teeth Whitening at Ariava Brows And Beauty, up to 40% Off",
+      "Dental checkup with cleaning, X-ray and whitening options",
+      "Brighten Your Smile: One or Two Smyle XO Teeth Whitening Treatments",
+      "Experience Total Colon Rejuvenation and Wellness with Hydro Therapy!",
+      "Revitalize Your Skin with IPL Therapy Sessions for Face and Body",
+      "Up to 56% Off on Spray Tanning at Celebrity Skin",
+      "Explore Non-Invasive Laser-Lipo Sculpting Treatments",
+      "Up to 86% Off Rx Laser-Lipo Treatments at LightRx",
+      "Smooth Out Spider Veins with Effective Precision Sclerotherapy",
+      "Advanced Tattoo Removal Sessions for Various Tattoo Sizes",
+      "Radiant Skin Awaits: 1, 3 or 6 IPL Photofacials at Viva La Med Spa",
+      "Advanced Skin Imperfection Removal with One to Ten Treatments!",
+      "Venus Legacy PEMF Skin Tightening Treatment at Fusion Medical Spa",
+      "One Colonic Hydrotherapy Treatment",
+      "Get a Sun-Kissed Look with Airbrush Spray Tanning Options"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Health & Fitness",
+      "Dental",
+      "Teeth Whitening"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1791124,
+    "script_count": 159,
+    "stylesheet_count": 3,
+    "image_tag_count": 61,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "Dentist",
+      "BreadcrumbList",
+      "ProductGroup"
+    ]
+  }
+}

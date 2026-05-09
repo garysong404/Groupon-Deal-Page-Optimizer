@@ -1,0 +1,523 @@
+{
+  "url": "https://www.groupon.com/deals/legacy-whale-watch?redemptionLocationId=9851a2ff-200d-b099-c72b-016e7ff6d807",
+  "final_url": "https://www.groupon.com/deals/legacy-whale-watch?redemptionLocationId=9851a2ff-200d-b099-c72b-016e7ff6d807",
+  "slug": "legacy-whale-watch",
+  "scraped_at": "2026-05-08T19:55:20Z",
+  "title": "Whale Watching Deals & Discounts at Legacy Whale Watch - Up to 52% Off",
+  "subtitle": "",
+  "seo_title": "Legacy Whale Watch - From $38.69 - San Diego | Groupon",
+  "deal_url": "https://www.groupon.com/deals/legacy-whale-watch",
+  "merchant_name": "Legacy Whale Watch",
+  "merchant_website": "http://www.sdwhale.com/",
+  "merchant_rating": 4.8,
+  "merchant_review_total": 2109,
+  "category_path": [
+    "Local",
+    "Things To Do",
+    "Sightseeing And Tours",
+    "Outdoor Adventures Tours",
+    "V Whale Watching",
+    "Boat Tours",
+    "Kids Activities",
+    "Museums Attractions",
+    "Fun And Leisure Activities",
+    "Whale Watching"
+  ],
+  "breadcrumbs": [
+    "local",
+    "things-to-do",
+    "sightseeing-and-tours",
+    "outdoor-adventures-tours"
+  ],
+  "badges": [
+    "Best Rated",
+    "Trending",
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": true
+  },
+  "groupon_rating": "4.8",
+  "sold_quantity_message": "25,000+",
+  "pricing_options": [
+    {
+      "id": "5d9784e0-fa24-4e7b-9dfe-266b78f73b96",
+      "title": "3-Hour Whale Watching Tour for One Person",
+      "deal_price": 42.99,
+      "original_price": 68.0,
+      "discount_pct": 43.0,
+      "discount_label": "-43%",
+      "savings": 25.01,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $4.30 Off Ends 5/8",
+        "price": 38.69,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 34.82,
+      "promo_message": "Extra $3.87 off",
+      "address": "1717 Quivira Road, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/legacy-whale-watch/confirmation?pledge_id=5d9784e0-fa24-4e7b-9dfe-266b78f73b96"
+    },
+    {
+      "id": "6ddd97b0-3824-4f76-a240-d53fd1dd4409",
+      "title": "3-Hour Whale Watching Tour for Two People",
+      "deal_price": 81.99,
+      "original_price": 136.0,
+      "discount_pct": 46.0,
+      "discount_label": "-46%",
+      "savings": 54.01,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "5,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $8.20 Off Ends 5/8",
+        "price": 73.79,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 66.41,
+      "promo_message": "Extra $7.38 off",
+      "address": "1717 Quivira Road, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/legacy-whale-watch/confirmation?pledge_id=6ddd97b0-3824-4f76-a240-d53fd1dd4409"
+    },
+    {
+      "id": "a9534dbe-04a4-4dab-bfdc-853a67aeca02",
+      "title": "3-Hour Whale Watching Tour for Three People",
+      "deal_price": 117.99,
+      "original_price": 204.0,
+      "discount_pct": 48.0,
+      "discount_label": "-48%",
+      "savings": 86.01,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $11.80 Off Ends 5/8",
+        "price": 106.19,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 95.57,
+      "promo_message": "Extra $10.62 off",
+      "address": "1717 Quivira Road, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/legacy-whale-watch/confirmation?pledge_id=a9534dbe-04a4-4dab-bfdc-853a67aeca02"
+    },
+    {
+      "id": "c12686d2-8440-40ca-afe0-3fb1c3956820",
+      "title": "3-Hour Whale Watching Tour for Four People",
+      "deal_price": 151.99,
+      "original_price": 272.0,
+      "discount_pct": 50.0,
+      "discount_label": "-50%",
+      "savings": 120.01,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $15.20 Off Ends 5/8",
+        "price": 136.79,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 123.11,
+      "promo_message": "Extra $13.68 off",
+      "address": "1717 Quivira Road, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/legacy-whale-watch/confirmation?pledge_id=c12686d2-8440-40ca-afe0-3fb1c3956820"
+    },
+    {
+      "id": "46bcd5bb-9c50-4785-a22f-99d764a0ba66",
+      "title": "3-Hour Whale Watching Tour for Five People",
+      "deal_price": 183.99,
+      "original_price": 340.0,
+      "discount_pct": 51.0,
+      "discount_label": "-51%",
+      "savings": 156.01,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $18.40 Off Ends 5/8",
+        "price": 165.59,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 149.03,
+      "promo_message": "Extra $16.56 off",
+      "address": "1717 Quivira Road, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/legacy-whale-watch/confirmation?pledge_id=46bcd5bb-9c50-4785-a22f-99d764a0ba66"
+    },
+    {
+      "id": "ff533a0f-5e59-420e-a7ac-ab482a0410f9",
+      "title": "3-Hour Whale Watching Tour for Six People",
+      "deal_price": 216.99,
+      "original_price": 408.0,
+      "discount_pct": 52.0,
+      "discount_label": "-52%",
+      "savings": 191.01,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "1,000+",
+      "expires_at": "2026-09-05T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $21.70 Off Ends 5/8",
+        "price": 195.29,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "MOM",
+      "promo_price": 175.76,
+      "promo_message": "Extra $19.53 off",
+      "address": "1717 Quivira Road, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/legacy-whale-watch/confirmation?pledge_id=ff533a0f-5e59-420e-a7ac-ab482a0410f9"
+    }
+  ],
+  "highlights": [
+    "Departure time: By appointment",
+    "Departure location: 1717 Quivira Road, San Diego, CA, 92109",
+    "Duration of tour: Three hours",
+    "What to bring: Extra layers of clothing for both sun and temperature. Sun protection (hats, long sleeves, sunscreen) Camera and/or binoculars Extra cash for the snack bar on board that is cash only.",
+    "Extra layers of clothing for both sun and temperature.",
+    "Sun protection (hats, long sleeves, sunscreen)",
+    "Camera and/or binoculars",
+    "Extra cash for the snack bar on board that is cash only."
+  ],
+  "fine_print": [],
+  "fine_print_raw": "Promotional value expires 120 days after purchase. Amount paid never expires. ❕ Purchase: Limit 6 per person. ☎️ Booking: Online registration required. Visit https://www.sdwhale.com/reserve . ✘ Cancellation: All sales final after voucher is viewed. Merchant's standard cancellation policy applies (any fees not to exceed Groupon price). ⛔️ Restrictions: Subject to weather. Subject to availability. Valid only for option purchased. Must use promotional value in 1 visit. All sales final after voucher is viewed. All sales final. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [],
+  "reviews": {
+    "total": 2109,
+    "rating": "4.8",
+    "distribution": {
+      "_5": {
+        "count": 1866,
+        "percentage": 88
+      },
+      "_4": {
+        "count": 143,
+        "percentage": 7
+      },
+      "_3": {
+        "count": 51,
+        "percentage": 2
+      },
+      "_2": {
+        "count": 10,
+        "percentage": 0
+      },
+      "_1": {
+        "count": 39,
+        "percentage": 2
+      }
+    },
+    "samples": [
+      {
+        "id": "06ea4570-42bf-11f1-a9fe-42010ab7caaf",
+        "rating": 5,
+        "text": "The crew and the operation was top notch. They were very professional, friendly, on time, and provided interesting information throughout the tour. Our particular day head very rough water and we did not see Wales, but neither of those things were the fault of the tour operator.",
+        "created_at": "2026-04-28T04:59:24.773Z",
+        "author": "Rich",
+        "has_media": false
+      },
+      {
+        "id": "06105438-3e86-11f1-b2b9-42010ab7caaf",
+        "rating": 5,
+        "text": "Great experience all around! Learned a lot!",
+        "created_at": "2026-04-22T20:01:17.375Z",
+        "author": "Aidan",
+        "has_media": false
+      },
+      {
+        "id": "aa02664a-3bf6-11f1-8273-42010ab7caaf",
+        "rating": 5,
+        "text": "Great experience everyone was so nice.",
+        "created_at": "2026-04-19T13:50:02.590Z",
+        "author": "Denise",
+        "has_media": false
+      },
+      {
+        "id": "06db1cea-34ef-11f1-a503-42010ab7caaf",
+        "rating": 5,
+        "text": "We had a great experience. Our kids got to sit near the captain and interact with the tour guide/naturalist which was really engaging. We had two separate whale sightings which was awesome. The boat was comfortable and we were able to move around the boat including the front, top, and back decks which was really nice. Overall, we had a great time.",
+        "created_at": "2026-04-10T15:07:44.235Z",
+        "author": "Pete",
+        "has_media": false
+      },
+      {
+        "id": "bb154594-329e-11f1-b750-42010ab7caaf",
+        "rating": 5,
+        "text": "I enjoyed being able to ride at the helm the entire time",
+        "created_at": "2026-04-07T16:29:31.476Z",
+        "author": "Ariel",
+        "has_media": true
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/bynder/2ditWYnFpt1NbpP2bfbNfZ9aoDEb/2d-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/bynder/2ditWYnFpt1NbpP2bfbNfZ9aoDEb/2d-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/bynder/2ditWYnFpt1NbpP2bfbNfZ9aoDEb/2d-2048x1229/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [
+    {
+      "__typename": "DealVideo",
+      "youtubeId": "ZpZNPPUqB18",
+      "thumbnailUrl": "https://img.youtube.com/vi/ZpZNPPUqB18/hqdefault.jpg",
+      "url": "https://www.youtube.com/embed/ZpZNPPUqB18"
+    }
+  ],
+  "location": {
+    "name": "San Diego",
+    "address": "1717 Quivira Road, San Diego",
+    "street": "1717 Quivira Road",
+    "city": "San Diego",
+    "state": "CA",
+    "country": "US",
+    "lat": 32.7630644,
+    "lng": -117.2355292,
+    "phone": "+16193091680",
+    "website": "http://www.sdwhale.com/",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=32.7630644,-117.2355292",
+    "distance": "1.7K mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "05:00 - 18:00",
+        "openNow": true,
+        "startTime": "2026-05-08T05:00:00-07:00",
+        "endTime": "2026-05-08T18:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 6,
+        "displayTime": "05:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-09T05:00:00-07:00",
+        "endTime": "2026-05-09T18:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 7,
+        "displayTime": "05:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-10T05:00:00-07:00",
+        "endTime": "2026-05-10T18:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 1,
+        "displayTime": "05:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-11T05:00:00-07:00",
+        "endTime": "2026-05-11T18:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 2,
+        "displayTime": "05:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-12T05:00:00-07:00",
+        "endTime": "2026-05-12T18:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 3,
+        "displayTime": "05:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-13T05:00:00-07:00",
+        "endTime": "2026-05-13T18:00:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 4,
+        "displayTime": "05:00 - 18:00",
+        "openNow": false,
+        "startTime": "2026-05-14T05:00:00-07:00",
+        "endTime": "2026-05-14T18:00:00-07:00"
+      }
+    ],
+    "amenities": [
+      {
+        "name": "Good for Groups",
+        "available": true
+      },
+      {
+        "name": "Parking",
+        "available": true
+      },
+      {
+        "name": "Good for Kids",
+        "available": true
+      },
+      {
+        "name": "Takes Reservations",
+        "available": true
+      },
+      {
+        "name": "Walk-ins Welcome",
+        "available": true
+      }
+    ]
+  },
+  "urgency": {
+    "text": "Selling fast!",
+    "count": null,
+    "type": "SELLING_FAST"
+  },
+  "amenities": [
+    {
+      "name": "Good for Groups",
+      "available": true
+    },
+    {
+      "name": "Parking",
+      "available": true
+    },
+    {
+      "name": "Good for Kids",
+      "available": true
+    },
+    {
+      "name": "Takes Reservations",
+      "available": true
+    },
+    {
+      "name": "Walk-ins Welcome",
+      "available": true
+    }
+  ],
+  "ends_at": "2044-04-08T06:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": true,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Legacy Whale Watch - From $38.69 - San Diego | Groupon",
+    "meta_description": "Whale Watching Deals & Discounts at Legacy Whale Watch - Up to 52% Off",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/bynder/2ditWYnFpt1NbpP2bfbNfZ9aoDEb/2d-2048x1229/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/legacy-whale-watch",
+    "h1": [
+      "Whale Watching Deals & Discounts at Legacy Whale Watch - Up to 52% Off"
+    ],
+    "h2": [
+      "3-Hour Whale Watching Tour for One Person",
+      "3-Hour Whale Watching Tour for Two People",
+      "3-Hour Whale Watching Tour for Three People",
+      "3-Hour Whale Watching Tour for Four People",
+      "3-Hour Whale Watching Tour for Five People",
+      "3-Hour Whale Watching Tour for Six People",
+      "Amenities",
+      "What's Included in This Deal",
+      "Why This Whale Watching Deal Is Unbeatable",
+      "What's Included in This Deal",
+      "Why This Whale Watching Deal Is Unbeatable",
+      "Need To Know Info",
+      "About Legacy Whale Watch",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "San Diego",
+      "San Diego: 3 Hour Whale Watch Cruise with Legacy Whale Watch",
+      "Sunset Cruise San Diego Deals—Save Up to 39% on 75-Minute Tickets",
+      "Float in Luxury: Hot Tub Cruisin Boat Rentals on Beautiful Mission Bay",
+      "Deluxe Party Pontoon Boat Rentals with OverWater on Mission Bay",
+      "OverWater Stand Up Paddle Board -SUP Rentals on Mission Bay",
+      "Relax and Party on Mission Bay with a BYOB Paddle",
+      "OverWater Kayak Rentals on Mission Bay",
+      "OverWater Pedal Boat Rentals on Mission Bay",
+      "Sunset Cruise San Diego Deals—Save Up to 39% on 75-Minute Tickets",
+      "Relax and Party on Mission Bay with a BYOB Paddle",
+      "Float in Luxury: Hot Tub Cruisin Boat Rentals on Beautiful Mission Bay",
+      "San Diego CityPASS Discount Tickets - LEGOLAND, SeaWorld & More - Save Up to 48%",
+      "FLASH SALE! San Diego Attraction Deals",
+      "FLASH SALE! San Diego Explorer Pass Deals & Discounts",
+      "OverWater Pedal Boat Rentals on Mission Bay",
+      "Deluxe Party Speed Boat Rentals with OverWater on Mission Bay",
+      "Dolphin Experience Deals: Up to 42% Off at Dolphin Discovery",
+      "90-Minute Chicago Architecture Boat Tour in Chicago River",
+      "Chicago Boat Tour Deals & Special Offers",
+      "General Admission to 360 Chicago Observation Deck",
+      "Immersive Art Experience at Color Factory Chicago",
+      "Chicago Seadog River and Lake Architectural Tour at City Experiences",
+      "Shoreline Sightseeing - Architecture Boat Tour and Skyline Lake Cruise",
+      "Admission to the Iconic Skydeck and The Ledge at Willis Tower",
+      "Lake Michigan Signature Dining Cruises with City Cruises",
+      "Early Access or General-Admission to The Field Museum",
+      "Admission or 10 Visits to Interactive Play Exploritorium",
+      "Summer Kickoff & Mother's Day Luxury Cruises - 15% Off)",
+      "Sunset or Firework Cruises at Chicago Cruise Events",
+      "Up to 55% Off Boat Tours out of Navy Pier with Tall Ship Windy",
+      "Experience Chicago's Essence with Wateriders’ Kayak Tours & Rentals!",
+      "Sightseeing River & Lake Cruise in Chicago",
+      "Timeless Journey Awaits: Admission Tickets to Chicago History Museum",
+      "Memorial Day Weekend Sunset, Evening, and Fireworks Cruises - Up to 53% Off!",
+      "Enjoy Family-Friendly Green Meadows Petting Farm in Milwaukee Area",
+      "Private Boat Charters 2, 3, or 4 Hours for Up to 13 People",
+      "Forge Adventure Park: All-Day Zipline, Climbing & Outdoor Adventures",
+      "Explore vineyard tours and wine tasting appreciation seminars",
+      "Explore the Medieval Torture Museum with the Admission Tickets",
+      "Open Air Party Boat Cruise with Live DJ – Chicago"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Things To Do",
+      "Sightseeing & Tours",
+      "Outdoor Adventures & Tours"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1836111,
+    "script_count": 158,
+    "stylesheet_count": 3,
+    "image_tag_count": 62,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "TouristAttraction",
+      "ProductGroup",
+      "BreadcrumbList"
+    ]
+  }
+}

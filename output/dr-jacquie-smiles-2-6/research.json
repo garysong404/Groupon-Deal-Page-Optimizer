@@ -1,0 +1,126 @@
+{
+  "deal_slug": "dr-jacquie-smiles-2-6",
+  "researched_at": "2026-05-08T20:30:00Z",
+  "_groupon_price_used": 69.0,
+  "_limited_sale_price": 62.1,
+  "_groupon_original_price": 120.0,
+  "direct_booking": {
+    "price_per_person": 120.0,
+    "source_url": "https://teethwhiteningnyc.com/",
+    "notes": "Smiles NYC at 30 East 39th Street, Midtown Manhattan. Three treatment tiers: Express ($69, was $120, -48%), Zoom! Whitening ($149, was $600, -75%), Dr. Smiles proprietary treatment ($169, was $699, -76%). Spa-like environment with TVs, blankets, neck rolls. Express treatment requires prior professional whitening within 30 days for best results — disclosed in fine print only. 24-hour cancellation or $75 fee applies. Credit card required at booking.",
+    "booking_friction": "Appointment required. 24-hour cancellation notice or $75 fee. Not valid for clients who received Smiles NYC services in past 24 months. Express option requires prior professional whitening within last 30 days for best results — a significant hidden prerequisite not disclosed in highlights."
+  },
+  "competitors": [
+    {
+      "name": "Smiling Bright",
+      "city": "New York, NY",
+      "price_per_person": null,
+      "price_notes": "Groupon competitor in same teeth whitening category, up to 74% off",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.groupon.com",
+      "distance_from_subject": "NYC market",
+      "key_differentiator": "In-office laser whitening — direct competitor on Groupon NYC"
+    },
+    {
+      "name": "Viva La Med Spa",
+      "city": "New York, NY",
+      "price_per_person": null,
+      "price_notes": "30, 45, or 60-minute teeth whitening sessions listed nearby",
+      "yelp_rating": null,
+      "yelp_review_count": null,
+      "google_rating": null,
+      "google_review_count": null,
+      "source_url": "https://www.groupon.com",
+      "distance_from_subject": "NYC market",
+      "key_differentiator": "Multiple session lengths available"
+    }
+  ],
+  "merchant_reputation": {
+    "yelp_rating": null,
+    "yelp_review_count": null,
+    "google_rating": 4.32,
+    "google_review_count": 2935,
+    "tripadvisor_rating": null,
+    "tripadvisor_review_count": null,
+    "positive_themes": [
+      "Wonderful, sweet staff and easy accommodations",
+      "Spa-like, calm, welcoming atmosphere",
+      "Good visible whitening results (2+ shades)",
+      "Express treatment better value than whitening strips",
+      "Pain-free process with professional guidance"
+    ],
+    "negative_themes": [
+      "Express treatment only 20 minutes — some buyers expect longer sessions",
+      "Express option requires prior professional whitening in last 30 days for best results (fine print only)",
+      "24-month new-customer restriction — returning clients ineligible"
+    ],
+    "review_quotes_positive": [
+      {
+        "source": "Groupon review",
+        "quote": "Good experience. Keep in mind that if you get the express treatment, it's only 20 mins, so please manage your expectations. But for the time and $, really good value and I did see a difference in my smile."
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Really sweet staff, calm atmosphere and my teeth look great. Definitely recommend"
+      },
+      {
+        "source": "Groupon review",
+        "quote": "Great experience, thank you! My teeth are now a couple of shades whiter. More effective than using whitening strips."
+      }
+    ],
+    "review_quotes_negative": []
+  },
+  "deal_value_assessment": {
+    "groupon_price": 69.0,
+    "direct_price": 120.0,
+    "actual_savings_dollars": 51.0,
+    "actual_savings_pct": 42.5,
+    "groupon_displayed_discount": "-48%",
+    "verdict": "good",
+    "verdict_reasoning": "Smiles NYC at 5,000+ sold and 4.3 stars is a well-established Groupon performer. The Zoom! option ($149 vs $600 direct, -75%) is the strongest value claim. The Express option is limited — only 20 minutes, and requires prior professional whitening within 30 days for best results. The Dr. Smiles option ($169) uses a proprietary organic formula. The 24-month new-customer restriction significantly limits repeat purchases.",
+    "best_competitor_price": null,
+    "groupon_vs_competitor": "Zoom! at $149 (was $600) is a particularly strong claim. Direct Zoom! whitening at NYC dental offices typically runs $500-700."
+  },
+  "category_context": {
+    "category": "Teeth Whitening — In-Office, Midtown Manhattan NYC",
+    "typical_price_range": "$150–$700 for in-office professional whitening NYC",
+    "typical_groupon_discount": "40–78% off for teeth whitening deals",
+    "market_position": "Smiles NYC occupies a mid-to-premium position with three distinct tiers. The Zoom! option is the most compelling value play at $149 vs. $600 direct. The Express option risks disappointing buyers expecting a full-service session — it's only 20 minutes and works best for maintenance, not first-time whitening.",
+    "notes": "Key hidden constraint: Express treatment best results require prior professional whitening within 30 days. This is buried in fine print and not disclosed in highlights. Buyers selecting the Express option expecting first-time whitening results may be disappointed."
+  },
+  "content_gaps": [
+    {
+      "gap": "Express treatment duration (20 minutes) and prerequisite (prior professional whitening within 30 days) not disclosed in highlights",
+      "evidence": "Review: 'Keep in mind that if you get the express treatment, it's only 20 mins, so please manage your expectations.' Fine print: 'For the express whitening option, professional whitening within the last 30 days is recommended for best results.' Neither fact appears in highlights.",
+      "impact": "high"
+    },
+    {
+      "gap": "No differentiation between Express, Zoom!, and Dr. Smiles treatments — buyers don't know what each tier does",
+      "evidence": "Single highlight bullet mentions only 'up to eight shades' and spa comfort. Nothing explains what Zoom! whitening is vs. Express vs. proprietary Dr. Smiles formula. Buyers cannot make an informed tier selection.",
+      "impact": "high"
+    },
+    {
+      "gap": "24-month new-customer restriction buried in fine print",
+      "evidence": "Fine print: 'Valid only for those who have not received services from Smiles NYC in the past 24 months.' A 2-year lookback period is highly restrictive for repeat buyers and should be prominent.",
+      "impact": "medium"
+    },
+    {
+      "gap": "No post-whitening care instructions or expected results duration",
+      "evidence": "No mention of how long whitening results last, sensitivity precautions, or post-treatment diet restrictions (common for in-office whitening). This information is standard for the category.",
+      "impact": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Smiles NYC — Groupon Deal",
+      "url": "https://www.groupon.com/deals/dr-jacquie-smiles-2-6"
+    },
+    {
+      "title": "Smiles NYC — Official Website",
+      "url": "https://teethwhiteningnyc.com/"
+    }
+  ]
+}

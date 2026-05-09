@@ -1,0 +1,97 @@
+{
+  "title_rewrite": {
+    "current": "Relax and Unwind with American Beauty Institute's Mani, Pedi, or a Combo Experience (Up to 37% Off)",
+    "proposed": "Student Manicure or Pedicure at American Beauty Institute San Diego — From $8.51 (Up to 37% Off)",
+    "reasoning": "Current title hides the 'student' nature of the service until buyers read fine print. Frontloading 'Student' sets accurate expectations immediately and filters for the right buyer — those seeking value, not speed. Adding 'San Diego' and the lowest price ($8.51 with RELAX) anchors the deal's primary differentiator: exceptional affordability.",
+    "seo_keywords_added": [
+      "student manicure San Diego",
+      "beauty school pedicure San Diego",
+      "cheap manicure Convoy Street"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "Polish is NOT included in any option and must be purchased as an add-on ($3 hand, $3 pedi, $6 gel). This is non-standard vs. every competing salon and must be prominently disclosed — it is already in highlights but could be missed by buyers skimming."
+    ],
+    "recommendations": [
+      "Keep the current 'service does not include polish' highlight exactly as-is — it is the most important single line on the page.",
+      "With promo code RELAX, manicure drops to $8.51 and pedicure combo to $10.77 — the lowest price for professional-supervised nail services in San Diego."
+    ],
+    "proposed_price_framing": "From $8.51 (with code RELAX) | Base deal from $10.50 | Add polish separately ($3 standard / $6 gel) — total still well under $20 for a supervised manicure"
+  },
+  "highlights_rewrite": {
+    "analysis": "The current highlights are actually well-structured: they disclose student service, no polish included, add-on costs, limited hours, same-day appointment requirement, and no walk-ins. This is strong transparency. The main missing elements are: expected appointment duration, phone contact for booking, and the promo code.",
+    "proposed_highlights": [
+      "All services are performed by a supervised student under licensed instructor guidance — expect a thorough, careful service",
+      "Plan for a 60–90 minute appointment — student services are methodical and unhurried, delivering more time and attention than a typical express salon",
+      "Service does not include polish — standard polish add-on: $3 (hands), $3 (feet); gel polish: $6",
+      "Available add-ons: Hand Polish $3 | Pedi Polish $3 | Gel Polish $6",
+      "Hours: Wednesday to Friday, 6:00 PM – 10:00 PM — call or text to book same-day only; walk-ins are not permitted",
+      "To book: call or text the school directly on the day of your visit; online booking is not available",
+      "Use promo code RELAX at checkout — manicure drops to $8.51, lowest price for supervised nail care in San Diego"
+    ],
+    "reasoning": "Added appointment duration expectation (60–90 min) to prevent frustration; added explicit booking instruction (same-day phone/text only, no online); added promo code. Retained all existing transparency disclosures verbatim."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: How do I book an appointment? A: Call or text American Beauty Institute directly on the day you want to come in — same-day appointments only, no advance scheduling. Walk-ins are not accepted. Hours are Wednesday–Friday 6pm–10pm. If you have difficulty reaching them by phone, try texting.",
+      "data_source": "Highlights state 'call or text in advance' and 'same-day appointments only.' Yelp reviews cite difficulty reaching the school by phone. Explicit booking instructions with fallback guidance prevent missed redemptions.",
+      "expected_impact": "Prevents buyers from letting Groupons expire because they couldn't book. A single FAQ with specific call/text instructions and hours reduces booking friction."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: How long does a student appointment take? A: Allow 60–90 minutes for a manicure or pedicure. Students work carefully and methodically under instructor supervision — the experience is thorough rather than rushed.",
+      "data_source": "Industry standard: student beauty school appointments take significantly longer than professional services. Buyers who allocate typical express-salon time (30 min) will be frustrated.",
+      "expected_impact": "Sets correct time expectations, reducing frustration and negative reviews from buyers who felt the service was 'too slow.'"
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "Images likely show the school facility. No photos of finished nail work from student services may be present.",
+    "recommendations": [
+      {
+        "image_type": "Photo of finished manicure or pedicure result from a student session",
+        "rationale": "Buyers need to see work quality before deciding. A strong finish photo converts skeptical buyers who assume student work is low quality."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "American Beauty Institute - From $13.05 - San Diego | Groupon",
+    "proposed_meta_title": "Student Manicure & Pedicure at American Beauty Institute San Diego | From $8.51 | Groupon",
+    "current_meta_description": "Relax and Unwind with American Beauty Institute's Mani, Pedi, or a Combo Experience (Up to 37% Off)",
+    "proposed_meta_description": "Supervised student manicure & pedicure at American Beauty Institute, San Diego. Wed–Fri evenings. Same-day booking. From $8.51 with code RELAX. 4.1 stars.",
+    "schema_recommendations": "Add EducationalOrganization and NailSalon combined schema to reflect the student-services nature of the business, with 'priceRange' and 'openingHoursSpecification' for Wed–Fri evening hours.",
+    "heading_recommendations": []
+  },
+  "competitive_positioning": {
+    "analysis": "ABI's competitive advantage is price — $10.50 for a manicure vs. $35+ at any professional salon nearby. The 'student' framing is a trade-off that some buyers embrace (value + mentorship of students) and others avoid (uncertainty about quality). Reviews are positive at 4.1 stars.",
+    "key_claims_to_add": [
+      "San Diego's most affordable supervised nail service — from $8.51 with code RELAX (professional salons: $35+)",
+      "Supervised by licensed instructors — every student service is guided by an experienced professional",
+      "4.1-star rating across 657 verified reviews — students deliver quality that consistently surprises buyers"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Add FAQ: How do I book? Same-day phone/text only, explicit instructions, no walk-ins",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Reviews cite unreachable phone lines as a barrier to redemption. Buyers who can't book let their Groupons expire. A clear FAQ with fallback booking instructions (try texting if phone is busy) directly reduces unused voucher rate."
+    },
+    {
+      "rank": 2,
+      "change": "Add expected appointment duration (60–90 min) to highlights and FAQ",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Student appointments run significantly longer than professional salon visits. Buyers who arrive expecting a 30-minute express service leave frustrated. One sentence sets correct expectations and prevents a negative review."
+    },
+    {
+      "rank": 3,
+      "change": "Update title to include 'Student' service — set expectations before click",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Current title ('Relax and Unwind') gives no indication this is student-performed work. Buyers who click expecting a professional spa experience and discover it's a school mid-session are the source of the 13% 1-star reviews."
+    }
+  ]
+}

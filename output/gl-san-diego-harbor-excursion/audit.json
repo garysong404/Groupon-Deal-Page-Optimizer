@@ -1,0 +1,441 @@
+{
+  "url": "https://www.groupon.com/deals/gl-san-diego-harbor-excursion?redemptionLocationId=8bbbc4fc-7746-b06a-9299-014c57feaa70",
+  "final_url": "https://www.groupon.com/deals/gl-san-diego-harbor-excursion?redemptionLocationId=8bbbc4fc-7746-b06a-9299-014c57feaa70",
+  "slug": "gl-san-diego-harbor-excursion",
+  "scraped_at": "2026-05-08T19:55:34Z",
+  "title": "San Diego Harbor Tour Deals & Discounts - Two-Hour Cruise from Flagship Cruises (Up to 20% Off)",
+  "subtitle": "",
+  "seo_title": "Flagship Cruises & Events - From $33.60 - San Diego | Groupon",
+  "deal_url": "https://www.groupon.com/deals/gl-san-diego-harbor-excursion",
+  "merchant_name": "Flagship Cruises & Events",
+  "merchant_website": "http://www.flagshipsd.com/",
+  "merchant_rating": 4.75,
+  "merchant_review_total": 39772,
+  "category_path": [
+    "Local",
+    "Things To Do",
+    "Sightseeing And Tours",
+    "Boat Tours"
+  ],
+  "breadcrumbs": [
+    "local",
+    "things-to-do",
+    "sightseeing-and-tours",
+    "boat-tours"
+  ],
+  "badges": [
+    "Best Rated",
+    "Book Online",
+    "Trending",
+    "Popular Gift"
+  ],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": false,
+    "isGlive": false,
+    "is3Pip": true,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": true,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": true
+  },
+  "groupon_rating": "4.8",
+  "sold_quantity_message": "5,000+",
+  "pricing_options": [
+    {
+      "id": "107bcae6-e19a-4eb8-8b26-bbdce0aa2e93",
+      "title": "2-Hr Harbor Tour",
+      "deal_price": 33.6,
+      "original_price": 42.0,
+      "discount_pct": 20.0,
+      "discount_label": "-20%",
+      "savings": 8.4,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "5,000+",
+      "expires_at": "2027-01-01T07:59:59Z",
+      "limited_sale": null,
+      "promo_code": "MOM",
+      "promo_price": 26.88,
+      "promo_message": "Extra $6.72 off",
+      "address": "990 North Harbor Drive, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/gl-san-diego-harbor-excursion/confirmation?pledge_id=107bcae6-e19a-4eb8-8b26-bbdce0aa2e93"
+    }
+  ],
+  "highlights": [
+    "Two-hour professionally narrated sightseeing cruise with discounted admission around San Diego Bay",
+    "Notable sights: Coronado Bridge, navy ships, waterfront historic landmarks, and marine life",
+    "Expert guide and entertaining commentary",
+    "Luxury yacht with spacious indoor and outdoor seating areas and 360-degree panoramic views",
+    "Departure times: 10 a.m., 11:15 a.m., 12:30 p.m., 1:45 p.m., 3 p.m, or 4:15 p.m.",
+    "Boarding 15–30 minutes prior to departure",
+    "Departure location: 990 North Harbor Drive",
+    "What to bring: casual/comfortable clothes, camera",
+    "See parking info",
+    "See FAQs",
+    "Kids are free from ages 3 and under.",
+    "Smoking not allowed",
+    "Not valid on federal holidays"
+  ],
+  "fine_print": [
+    "Booking : Limit 4 per person.",
+    "Validity : Expiration varies. Must use promotional value in 1 visit. Not valid on Federal Holidays. Subject to weather.",
+    "Redemption : Advanced reservations is required please us at 619-234-4111 ext. 0. Appointment required. Merchant contact information will be available for you after purchase in My Stuff."
+  ],
+  "fine_print_raw": "Promotional value expires Dec 31, 2026. Booking : Limit 4 per person. Validity : Expiration varies. Must use promotional value in 1 visit. Not valid on Federal Holidays. Subject to weather. Redemption : Advanced reservations is required please us at 619-234-4111 ext. 0. Appointment required. Merchant contact information will be available for you after purchase in My Stuff. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [],
+  "reviews": {
+    "total": 39772,
+    "rating": "4.8",
+    "distribution": {
+      "_5": {
+        "count": 33481,
+        "percentage": 83
+      },
+      "_4": {
+        "count": 4341,
+        "percentage": 11
+      },
+      "_3": {
+        "count": 1006,
+        "percentage": 3
+      },
+      "_2": {
+        "count": 304,
+        "percentage": 1
+      },
+      "_1": {
+        "count": 640,
+        "percentage": 2
+      }
+    },
+    "samples": [
+      {
+        "id": "714590c0-48e9-11f1-8ba9-42010ab7ca22",
+        "rating": 5,
+        "text": "Great time and SUPER simple process!! Pretty good day for a trip and so many other options with the company. Looking forward to Whale Watching!!",
+        "created_at": "2026-05-06T02:08:02.644Z",
+        "author": "Buster",
+        "has_media": false
+      },
+      {
+        "id": "998db920-474c-11f1-ba95-42010ab7ca22",
+        "rating": 5,
+        "text": "Overall great experience, definitely recommend!",
+        "created_at": "2026-05-04T00:02:54.476Z",
+        "author": "Guest",
+        "has_media": false
+      },
+      {
+        "id": "4b1681f8-4406-11f1-9124-42010ab7ca22",
+        "rating": 5,
+        "text": "Great time had by all",
+        "created_at": "2026-04-29T20:03:36.044Z",
+        "author": "JAMES",
+        "has_media": false
+      },
+      {
+        "id": "4f18b7ae-4248-11f1-810c-42010ab7caaf",
+        "rating": 5,
+        "text": "Goooood time .💲💲great price.",
+        "created_at": "2026-04-27T14:49:35.809Z",
+        "author": "leo",
+        "has_media": false
+      },
+      {
+        "id": "a9e98526-40d3-11f1-9388-42010ab7caaf",
+        "rating": 5,
+        "text": "Maravilloso",
+        "created_at": "2026-04-25T18:22:25.332Z",
+        "author": "Maria",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/deal/46tDrmKJBY7AFg7CH3rdui9znhNS/46-750x450/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/46tDrmKJBY7AFg7CH3rdui9znhNS/46-750x450/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/46tDrmKJBY7AFg7CH3rdui9znhNS/46-750x450/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/3Zi1RD1UY3W4CYb9WxE4qpK7XMBv/3Z-750x450/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/3Zi1RD1UY3W4CYb9WxE4qpK7XMBv/3Z-750x450/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/3Zi1RD1UY3W4CYb9WxE4qpK7XMBv/3Z-750x450/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/jB43sAh91CPjsCwskS4Jw3/IMAGE_flagship-cruises-events_02-700x420/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/jB43sAh91CPjsCwskS4Jw3/IMAGE_flagship-cruises-events_02-700x420/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/jB43sAh91CPjsCwskS4Jw3/IMAGE_flagship-cruises-events_02-700x420/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2gMBaoS2WjDim99tnUmVQw8anFL9/2g-750x450/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2gMBaoS2WjDim99tnUmVQw8anFL9/2g-750x450/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2gMBaoS2WjDim99tnUmVQw8anFL9/2g-750x450/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/pKLL1uXsi27iy6TJpLnkrB/IMAGE_flagship-cruises-events_05-700x420/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/pKLL1uXsi27iy6TJpLnkrB/IMAGE_flagship-cruises-events_05-700x420/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/pKLL1uXsi27iy6TJpLnkrB/IMAGE_flagship-cruises-events_05-700x420/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/zY8B6MqJUKVEen4LzrWeMtqA3iD/zY-720x432/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/zY8B6MqJUKVEen4LzrWeMtqA3iD/zY-720x432/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/zY8B6MqJUKVEen4LzrWeMtqA3iD/zY-720x432/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/65KQXyosuTaakbAFeKhjPs/IMAGE_flagship-cruises-events_06-700x420/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/65KQXyosuTaakbAFeKhjPs/IMAGE_flagship-cruises-events_06-700x420/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/65KQXyosuTaakbAFeKhjPs/IMAGE_flagship-cruises-events_06-700x420/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/afke5ZpzJre8ewY8dCvJt6/IMAGE_flagship-cruises-events_04-700x420/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/afke5ZpzJre8ewY8dCvJt6/IMAGE_flagship-cruises-events_04-700x420/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/afke5ZpzJre8ewY8dCvJt6/IMAGE_flagship-cruises-events_04-700x420/v1/sc100x100.webp"
+    },
+    {
+      "url": "https://img.grouponcdn.com/deal/2Y2LbRheJCpfZ9juHbnfA98MyKDD/2Y-750x450/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/2Y2LbRheJCpfZ9juHbnfA98MyKDD/2Y-750x450/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/2Y2LbRheJCpfZ9juHbnfA98MyKDD/2Y-750x450/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [
+    {
+      "__typename": "DealVideo",
+      "youtubeId": "ZpZNPPUqB18",
+      "thumbnailUrl": "https://img.youtube.com/vi/ZpZNPPUqB18/hqdefault.jpg",
+      "url": "https://www.youtube.com/embed/ZpZNPPUqB18"
+    }
+  ],
+  "location": {
+    "name": "Flagship Cruises & Events",
+    "address": "990 North Harbor Drive, San Diego",
+    "street": "990 North Harbor Drive",
+    "city": "Flagship Cruises & Events",
+    "state": "CA",
+    "country": "US",
+    "lat": 32.7151808,
+    "lng": -117.1733382,
+    "phone": null,
+    "website": "http://www.flagshipsd.com/",
+    "google_place_id": "GOChIJv8QU70xT2YAR9xRYSisvRao",
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=32.7151808,-117.1733382",
+    "distance": "1.7K mi",
+    "open_hours": [
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 5,
+        "displayTime": "08:00 - 18:30",
+        "openNow": true,
+        "startTime": "2026-05-08T08:00:00-07:00",
+        "endTime": "2026-05-08T18:30:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 6,
+        "displayTime": "08:00 - 18:30",
+        "openNow": false,
+        "startTime": "2026-05-09T08:00:00-07:00",
+        "endTime": "2026-05-09T18:30:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 7,
+        "displayTime": "08:00 - 18:30",
+        "openNow": false,
+        "startTime": "2026-05-10T08:00:00-07:00",
+        "endTime": "2026-05-10T18:30:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 1,
+        "displayTime": "08:00 - 18:30",
+        "openNow": false,
+        "startTime": "2026-05-11T08:00:00-07:00",
+        "endTime": "2026-05-11T18:30:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 2,
+        "displayTime": "08:00 - 18:30",
+        "openNow": false,
+        "startTime": "2026-05-12T08:00:00-07:00",
+        "endTime": "2026-05-12T18:30:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 3,
+        "displayTime": "08:00 - 18:30",
+        "openNow": false,
+        "startTime": "2026-05-13T08:00:00-07:00",
+        "endTime": "2026-05-13T18:30:00-07:00"
+      },
+      {
+        "__typename": "DealOpenHours",
+        "dayOfWeek": 4,
+        "displayTime": "08:00 - 18:30",
+        "openNow": false,
+        "startTime": "2026-05-14T08:00:00-07:00",
+        "endTime": "2026-05-14T18:30:00-07:00"
+      }
+    ],
+    "amenities": [
+      {
+        "name": "Good for Groups",
+        "available": true
+      },
+      {
+        "name": "Price Point",
+        "available": false
+      },
+      {
+        "name": "Parking",
+        "available": false
+      },
+      {
+        "name": "Good for Kids",
+        "available": true
+      },
+      {
+        "name": "Takes Reservations",
+        "available": true
+      }
+    ]
+  },
+  "urgency": {
+    "text": "500+ viewed today",
+    "count": 500,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [
+    {
+      "name": "Good for Groups",
+      "available": true
+    },
+    {
+      "name": "Price Point",
+      "available": false
+    },
+    {
+      "name": "Parking",
+      "available": false
+    },
+    {
+      "name": "Good for Kids",
+      "available": true
+    },
+    {
+      "name": "Takes Reservations",
+      "available": true
+    }
+  ],
+  "ends_at": "2026-12-30T07:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": true,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "Flagship Cruises & Events - From $33.60 - San Diego | Groupon",
+    "meta_description": "San Diego Harbor Tour Deals & Discounts - Two-Hour Cruise from Flagship Cruises (Up to 20% Off)",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/deal/46tDrmKJBY7AFg7CH3rdui9znhNS/46-750x450/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/gl-san-diego-harbor-excursion",
+    "h1": [
+      "San Diego Harbor Tour Deals & Discounts - Two-Hour Cruise from Flagship Cruises (Up to 20% Off)"
+    ],
+    "h2": [
+      "2-Hr Harbor Tour",
+      "Amenities",
+      "Need To Know Info",
+      "About Flagship Cruises & Events",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "⚓ Flagship Cruises & Events ⚓",
+      "⚓ Flagship Cruises & Events ⚓",
+      "Flagship Cruises & Events",
+      "Dinner Cruises from Flagship Cruises & Events",
+      "⚡ 30-Minute Jet Boat Thrill Ride from Flagship Cruises & Events",
+      "Weekend Champagne Brunch Cruise from Flagship Cruises & Events",
+      "San Diego Whale & Dolphin Watching from City Experiences",
+      "San Diego Best of the Bay Tour City Cruises",
+      "Hall of Justice Parking Deals",
+      "USS Midway Museum Parking Deals",
+      "Seaport Village Parking Deals",
+      "San Diego Best of the Bay Tour City Cruises",
+      "Amphibious Bus Tour from San Diego SEAL Tours",
+      "San Diego Whale & Dolphin Watching from City Experiences",
+      "FLASH SALE! San Diego Attraction Deals",
+      "FLASH SALE! San Diego Explorer Pass Deals & Discounts",
+      "San Diego CityPASS Discount Tickets - LEGOLAND, SeaWorld & More - Save Up to 48%",
+      "Motorcycle Intro, Photoshoot or Motorcycle Ride",
+      "Explore San Diego's Waterfront with a Guided Tour & VIP Lounge",
+      "90-Minute Chicago Architecture Boat Tour in Chicago River",
+      "Chicago Boat Tour Deals & Special Offers",
+      "Chicago Seadog River and Lake Architectural Tour at City Experiences",
+      "Shoreline Sightseeing - Architecture Boat Tour and Skyline Lake Cruise",
+      "Open Air Party Boat Cruise with Live DJ – Chicago",
+      "Up to 55% Off Boat Tours out of Navy Pier with Tall Ship Windy",
+      "Sightseeing River & Lake Cruise in Chicago",
+      "Lake Michigan Signature Dining Cruises with City Cruises",
+      "Private Boat Charters 2, 3, or 4 Hours for Up to 13 People",
+      "Big Bus Tours (Save up to 10%)",
+      "Summer Kickoff & Mother's Day Luxury Cruises - 15% Off)",
+      "Chicago by Night River and Lake Cruise with Dazzling Skyline Views",
+      "General Admission to 360 Chicago Observation Deck",
+      "Admission to the Iconic Skydeck and The Ledge at Willis Tower",
+      "Sunset or Firework Cruises at Chicago Cruise Events",
+      "City Cruises Chicago Premier Dining Cruises",
+      "Experience Chicago's Essence with Wateriders’ Kayak Tours & Rentals!",
+      "Memorial Day Weekend Sunset, Evening, and Fireworks Cruises - Up to 53% Off!",
+      "Choose Your Adventure: Ghost Tour, Food Tour, or Minibus Tour",
+      "Explore vineyard tours and wine tasting appreciation seminars",
+      "Secret Interiors Architecture Walking Tour for All Ages – Chicago",
+      "Gangster Tour Chicago: Iconic Crime Scenes",
+      "Dolphin Experience Deals: Up to 42% Off at Dolphin Discovery",
+      "Enjoy Wine & Chocolate or Popcorn Tastings for 2 or 4"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Things To Do",
+      "Sightseeing & Tours",
+      "Boat Tours"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1753327,
+    "script_count": 159,
+    "stylesheet_count": 3,
+    "image_tag_count": 68,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "TouristAttraction",
+      "ProductGroup",
+      "BreadcrumbList"
+    ]
+  }
+}

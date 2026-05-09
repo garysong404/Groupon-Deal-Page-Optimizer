@@ -1,0 +1,106 @@
+{
+  "title_rewrite": {
+    "current": "Up to 41% Off Spa Pass Admission for One or Two at The SPA Club",
+    "proposed": "Korean Spa & Sauna Full-Day Pass for One or Two at The SPA Club NYC — Up to 41% Off",
+    "reasoning": "Current title omits 'Korean spa' and 'sauna' — the primary search terms buyers use for this category. Adding these keywords captures intent-based search traffic ('Korean spa NYC', 'sauna pass Midtown') while keeping the format identical. 'Full-Day Pass' reinforces the value proposition over a single treatment.",
+    "seo_keywords_added": [
+      "Korean spa NYC",
+      "sauna pass Manhattan",
+      "jjimjilbang New York",
+      "Korean spa day pass"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "Groupon displays -37% for the single pass ($63 vs. $90) but titles the deal 'Up to 41% Off' which only applies to the two-person option. Minor inconsistency — not an FTC risk but slightly misleading for solo buyers."
+    ],
+    "recommendations": [
+      "Lead with the promo code RELAX price: $51.03 per person is the strongest value claim and undercuts every competitor in Koreatown."
+    ],
+    "proposed_price_framing": "From $51.03 per person (with code RELAX) | Regular deal $63/person | Direct price $90 — save up to 43% on NYC's top Korean spa day pass"
+  },
+  "highlights_rewrite": {
+    "analysis": "The existing highlights are unusually thorough for a Groupon deal — 12 bullets covering all rooms, the nudity policy, the sexual behavior zero-tolerance policy, inclusions, and no-appointment policy. This is the right approach for a Korean spa where first-timer confusion is the #1 source of negative reviews. Minor additions: surfacing what's provided on arrival and the cafeteria.",
+    "proposed_highlights": [
+      "Largest Korean spa & sauna in Midtown NYC — located in the heart of Koreatown, 22 W 32nd St (4th floor)",
+      "Red Clay Room: bio-infrared rays from Korean red clay — detoxifies and purifies",
+      "Salt Room: ceiling and walls lined with Himalayan salt blocks — warms joints and promotes circulation",
+      "Jjimjilbang (heated rest room): Korean red clay, clay blocks, sage, and straw construction",
+      "Dry Sauna, Steam Room, and Soaking Hot Tub — all included in general admission",
+      "Bath area: clothing-optional (swimsuits permitted); all guests must shower before entering",
+      "On arrival: spa loungewear (white for men, pink for women), Korean face mask, personal locker, towel, and toiletries provided — nothing extra to bring",
+      "Cafeteria on-site for food and beverages (additional cost, open 10am–9pm)",
+      "Food, beverages, and spa treatments (massage, scrub, facial) available for an additional fee — not included in admission",
+      "No appointment needed for general admission — open daily 8am–12am; valid any day except Federal Holidays",
+      "Use promo code RELAX at checkout — reduces per-person price to $51.03"
+    ],
+    "reasoning": "Retained all existing critical policy bullets. Added: Koreatown location anchor, what's provided on arrival (top buyer FAQ), cafeteria availability, and promo code. The zero-tolerance sexual behavior bullet is retained verbatim as it is both a legal and safety disclosure."
+  },
+  "missing_content": [
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: What do I need to bring? A: Nothing — The SPA Club provides everything on arrival: spa loungewear, a Korean face mask, personal locker, towels, and toiletries. Just bring yourself (and flip-flops if you prefer your own). A swimsuit is optional for the bath area.",
+      "data_source": "Groupon reviewer: 'They provided you with the uniform you need to wear, washcloth and towels.' Merchant website confirms loungewear, locker, towel, face mask all included. First-timer 'what to bring' is the most commonly asked pre-visit question for Korean spas.",
+      "expected_impact": "Eliminates the #1 pre-purchase anxiety for first-time Korean spa visitors. Buyers who know what's provided arrive confident and relaxed rather than anxious."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: Are massages and treatments included in the admission price? A: No — general admission covers access to all sauna rooms, steam room, bath area, soaking tubs, lounging areas, and Wi-Fi. Spa treatments (Korean body scrub, massage, facial, reflexology) are booked and paid for separately at the spa.",
+      "data_source": "Merchant website lists treatments separately from general admission. Fine print states 'Food, beverages, and spa treatments are available for an additional fee.' Inclusions ambiguity is a documented conversion friction point for day-spa deals.",
+      "expected_impact": "Prevents post-visit disappointment from buyers who expected a massage to be included. Also converts buyers who want a treatment to add one at the time of booking."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "Photos likely show the sauna rooms and common areas. The red clay room and salt cave are visually distinctive and highly shareable.",
+    "recommendations": [
+      {
+        "image_type": "Photo of the salt cave room showing Himalayan salt-covered walls and ceiling",
+        "rationale": "The salt cave is a unique visual differentiator — most NYC spas don't have one. This image alone drives curiosity clicks."
+      },
+      {
+        "image_type": "Photo of guests in the provided spa loungewear in the jjimjilbang rest area",
+        "rationale": "Shows first-timers exactly what the experience looks like — removes the anxiety of the unknown and reinforces the 'everything provided' value signal."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "The SPA Club - From $56.70 - New York | Groupon",
+    "proposed_meta_title": "Korean Spa & Sauna Day Pass at The SPA Club NYC Koreatown | From $51.03 | Groupon",
+    "current_meta_description": "Up to 41% Off Spa Pass Admission for One or Two at The SPA Club",
+    "proposed_meta_description": "Full-day Korean spa & sauna pass at The SPA Club, NYC Koreatown. Red clay room, salt cave, steam, bath. Loungewear + towels included. From $51.03 with code RELAX.",
+    "schema_recommendations": "Add LocalBusiness schema with 'amenityFeature' listing red clay room, salt cave, jjimjilbang, dry sauna, steam room, soaking tub — these are the unique facility keywords driving organic search.",
+    "heading_recommendations": []
+  },
+  "competitive_positioning": {
+    "analysis": "The SPA Club is the dominant Korean spa deal in NYC with 25,000+ sold and a 4.5-star rating. Its primary differentiator vs. Juvenex (two doors away) is price — $63 full-day pass vs. $140+ for a single treatment at Juvenex. The Groupon deal is already converting well; recommendations are incremental.",
+    "key_claims_to_add": [
+      "NYC's most-reviewed Korean spa Groupon — 25,000+ sold, 4.5 stars",
+      "Full-day access from $51.03 with code RELAX — the best-value Korean spa pass in Midtown Manhattan",
+      "6 distinct sauna and wellness rooms including a rare Himalayan salt cave and Korean red clay room",
+      "Everything provided on arrival: loungewear, Korean face mask, locker, towels, toiletries"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Add title keyword 'Korean Spa & Sauna' to capture intent-based search traffic",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Current title has no category keywords. Buyers searching 'Korean spa NYC' or 'sauna pass Manhattan' cannot find this deal by keyword. One title change improves discoverability for the highest-intent buyer segment."
+    },
+    {
+      "rank": 2,
+      "change": "Add FAQ: 'What do I need to bring?' — confirm everything is provided on arrival",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "First-timer 'what to bring' is the most common pre-visit anxiety for Korean spas. A clear answer converts hesitant first-timers who are unsure about the format."
+    },
+    {
+      "rank": 3,
+      "change": "Add FAQ: 'Are treatments included?' — clarify admission vs. add-on services",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Fine print mentions treatments cost extra but this is easy to miss. A FAQ prevents post-visit disappointment from buyers expecting a massage to be included in the pass price."
+    }
+  ]
+}

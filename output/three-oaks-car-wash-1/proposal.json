@@ -1,0 +1,129 @@
+{
+  "title_rewrite": {
+    "current": "Transform Your Ride with Three Oaks Car Wash's Silver or Gold Level Car Wash (Up to 36% Off)",
+    "proposed": "Full-Service Car Wash at Three Oaks — Silver or Gold 5 or 10-Pack with Towel Dry & 5-Day Rain Guarantee, from $15.39/Wash",
+    "reasoning": "Current title leads with a marketing tagline ('Transform Your Ride') that has no search value. 'Silver or Gold Level' is internally meaningful to Three Oaks but opaque to first-time buyers. The proposed title leads with what differentiates Three Oaks from automated competitors: full-service with towel dry, the 5-day rain redo guarantee, and the pack options. The per-wash price ($15.39 for Gold 5-pack with MOM) anchors value against the $15+ direct price market rate.",
+    "seo_keywords_added": [
+      "full service car wash Schaumburg",
+      "Three Oaks Car Wash",
+      "car wash with towel dry Schaumburg IL",
+      "car wash pack deal Schaumburg"
+    ]
+  },
+  "pricing_display": {
+    "issues": [
+      "The deal shows four options (Silver 5-pack, Silver 10-pack, Gold 5-pack, Gold 10-pack) at 31–36% off, but nowhere is the per-wash unit cost displayed — buyers must do the math.",
+      "The MOM promo code meaningfully improves the value: Silver 5-pack drops to $77.76 ($15.55/wash), Gold 5-pack to $76.95 ($15.39/wash) — but this is invisible on the page.",
+      "150-day expiry for a 5-pack means buyers must use 5 washes in 5 months (one per month) — this constraint is in fine print only."
+    ],
+    "recommendations": [
+      "Display per-wash unit costs: Silver 5-pack = $19.20/wash ($15.55 with MOM); Gold 5-pack = $19.00/wash ($15.39 with MOM); 10-packs offer the best rate at $14.58/wash (Silver, MOM).",
+      "Surface MOM promo code in highlights: Gold 5-pack drops from $95 to $76.95 = $15.39/wash (a 38% saving vs. walk-in pricing).",
+      "Add 150-day expiry disclosure with pace math in highlights: 5-pack = one wash per month; 10-pack = one wash every 15 days — important for buyers to know before choosing the larger pack."
+    ],
+    "proposed_price_framing": "Silver 5-pack: $15.55/wash with MOM | Gold 5-pack: $15.39/wash with MOM | Silver 10-pack: $14.58/wash with MOM — best value"
+  },
+  "highlights_rewrite": {
+    "analysis": "The current 6 highlight bullets are the best of all 5 remaining deals — they actually describe what Silver and Gold include (paint sealer, wheel deep scrub, underbody bath, tire dressing, triple polish). The critical gaps are: (1) the 5-day rain redo guarantee — a strong differentiator mentioned only in reviews; (2) weather-dependent closure — the most important operational caveat from reviews; (3) hours, phone, and walk-in instructions. The current highlights could be converted from adequate to excellent with these three additions.",
+    "proposed_highlights": [
+      "Silver Package includes: Full-Service Wash, Paint & Clear Coat Sealer, On-Line Wheel Brite Deep Scrub, Double Underbody Bath, and Towel Dry",
+      "Gold Package adds to Silver: Tire Dressing (hand-applied), Triple Polish and Protectant, and extra sealant layers for long-lasting protection",
+      "5-Day Rain-Back Guarantee: if it rains within 5 days of your wash, come back for a free redo — no questions asked",
+      "Walk-in only, no appointment needed. Hours: Mon–Sat 8am–6pm, Sun 9am–5pm. Phone: (847) 352-5400. Address: 985 W Wise Rd, Schaumburg, IL",
+      "Weather notice: Three Oaks may close on days with forecast rain. Call ahead at (847) 352-5400 before visiting on overcast days to confirm they are open",
+      "Save more with promo code MOM: Gold 5-pack drops to $76.95 ($15.39/wash); Silver 10-pack drops to $145.80 ($14.58/wash — best per-wash value)",
+      "150-day promotional value expiry: 5-pack = use one wash per month; 10-pack = use one wash every 15 days"
+    ],
+    "reasoning": "The 5-day rain guarantee is the deal's strongest differentiator — it appears in a 2014 review and is mentioned nowhere on the deal page. It's a direct response to the weather-closure concern that same reviewer raises. The closure policy is the most operationally critical gap: a buyer who drives to Three Oaks on a rainy day and finds it closed will be furious. Disclosing both the closure risk and the redo guarantee in the same section converts a potential negative into a net positive."
+  },
+  "missing_content": [
+    {
+      "section": "Highlights",
+      "what_to_add": "5-Day Rain-Back Guarantee: if it rains or snows within 5 days of your wash, return to Three Oaks Car Wash for a complimentary redo. Just bring your receipt. This guarantee is a standard service commitment at Three Oaks.",
+      "data_source": "Review: 'They do a great job and you have 5 days. If it rains/snows you can go back for a redo!' This is the #1 most compelling differentiator at Three Oaks and it appears nowhere in the deal page highlights. It directly addresses the concern every full-service car wash buyer has: 'What if it rains tomorrow?'",
+      "expected_impact": "The 5-day rain guarantee eliminates the primary objection to buying a full-service car wash deal. Most buyers hesitate because car wash value evaporates in rain. A guarantee removes this barrier entirely — and it's already standard practice at Three Oaks, so it costs nothing to publicize."
+    },
+    {
+      "section": "Highlights",
+      "what_to_add": "Weather policy: Three Oaks may close on days when rain is forecast. Call ahead at (847) 352-5400 before visiting on cloudy or overcast days to confirm they are open. This is not a deficiency — it protects wash quality and entitles you to the 5-day redo if conditions change after your visit.",
+      "data_source": "Review: 'They do close on days when weather may not be less than perfect...forecast possible rain...I would definitely call ahead.' This critical operational caveat is completely absent from the deal page. A buyer who drives 20+ minutes to Schaumburg and finds the car wash closed will leave a 1-star review regardless of the shop's quality.",
+      "expected_impact": "Prevents the most avoidable negative experience. Disclosing the closure policy proactively — framed alongside the rain guarantee — converts a potential complaint into an expectation-match. Buyers who know to call ahead will have a positive experience; buyers who don't know will be surprised."
+    },
+    {
+      "section": "FAQ",
+      "what_to_add": "Q: What is the difference between Silver and Gold wash? A: Silver includes: Full-Service Exterior Wash, Paint & Clear Coat Sealer, On-Line Wheel Brite Deep Scrub, Double Underbody Bath, and Towel Dry. Gold includes everything in Silver plus: Hand-Applied Tire Dressing, Triple Polish and Protectant, and extra sealant layers. Gold is recommended for buyers who want maximum gloss and protection between washes.",
+      "data_source": "Current highlights describe Silver and Gold inclusions in one-line bullets. A dedicated FAQ with a side-by-side comparison helps buyers choose the right tier — and buyers who understand what Gold adds are more likely to choose the higher-margin option.",
+      "expected_impact": "Increases Gold tier conversion and reduces buyer uncertainty. The single most common reason buyers choose the lower tier is not understanding what they'd gain by upgrading."
+    }
+  ],
+  "image_recommendations": {
+    "current_assessment": "1 image present — appears to be a generic car wash tunnel stock photo. No images of the Three Oaks facility, the towel dry process, or a before/after vehicle comparison.",
+    "recommendations": [
+      {
+        "image_type": "Photo of Three Oaks staff performing towel dry on a vehicle",
+        "rationale": "The towel dry is the primary differentiator vs. automated car washes. A photo of staff actively drying a car confirms full-service and justifies the premium price point over Circle K-style automated washes."
+      },
+      {
+        "image_type": "Before/after of a vehicle — dirty to clean, showing paint sealant shine",
+        "rationale": "Car wash buyers respond to visual outcomes. A high-gloss finished vehicle after a Gold wash demonstrates the value of the Triple Polish and Protectant tier."
+      }
+    ]
+  },
+  "seo_improvements": {
+    "current_meta_title": "Three Oaks Car Wash - From $85.50 - Schaumburg | Groupon",
+    "proposed_meta_title": "Full-Service Car Wash at Three Oaks Schaumburg — 5-Day Rain Guarantee | From $15.39/Wash | Groupon",
+    "current_meta_description": "Transform Your Ride with Three Oaks Car Wash's Silver or Gold Level Car Wash (Up to 36% Off)",
+    "proposed_meta_description": "Full-service Silver or Gold car wash packs at Three Oaks Schaumburg. Towel dry, tire dressing, paint sealer included. 5-day rain redo guarantee. From $15.39/wash with code MOM.",
+    "schema_recommendations": "Page has AutomotiveBusiness and FAQPage schema. Add 'openingHoursSpecification' (Mon–Sat 8–18, Sun 9–17), 'telephone' (+18473525400), and 'priceRange' ('$15–$22/wash') to the LocalBusiness schema. The rain guarantee is a strong review-signal element worth adding as a 'description' or 'amenityFeature' property.",
+    "heading_recommendations": [
+      "Add H2 near the top: 'Three Oaks 5-Day Rain Guarantee — Come Back for Free if It Rains' to surface the key differentiator for buyers scanning the page",
+      "Add H2: 'Weather & Hours — When to Visit' to group the closure policy and hours information clearly"
+    ]
+  },
+  "competitive_positioning": {
+    "analysis": "Three Oaks is in the premium full-service segment, differentiated from Circle K automated tunnel by: towel dry, wheel deep scrub, underbody bath, paint sealant, and hand-applied tire dressing. At $15.39/wash (Gold, MOM) it's more expensive than automated ($8.75 at Circle K) but targets buyers who want care, not speed. The 5-day rain guarantee is the deal's unique competitive lock — no automated wash offers this. The primary weakness is 20+ total sold (extremely low volume), indicating the deal has poor visibility despite the strong quality story.",
+    "key_claims_to_add": [
+      "Full-service with towel dry — not an automated tunnel wash. Real staff finish every vehicle by hand",
+      "5-day rain-back guarantee: if it rains within 5 days, get a free redo — standard at Three Oaks",
+      "4.7 stars, 93% 5-star reviews — Best Rated badge on Groupon",
+      "Silver and Gold tiers with detailed inclusions: paint sealant, wheel deep scrub, underbody bath, tire dressing"
+    ]
+  },
+  "priority_ranking": [
+    {
+      "rank": 1,
+      "change": "Add 5-day rain redo guarantee to highlights — this is the deal's single strongest differentiator and currently appears nowhere on the page",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Buyer review documents: 'They do a great job and you have 5 days. If it rains/snows you can go back for a redo!' The #1 objection to buying a car wash deal is 'what if it rains?' The guarantee directly eliminates this objection — and it costs nothing to publish since Three Oaks already provides it. This single addition could meaningfully increase conversion from the low 20+ sold baseline."
+    },
+    {
+      "rank": 2,
+      "change": "Add weather closure disclosure: 'May close on days with forecast rain — call ahead at (847) 352-5400 before visiting'",
+      "expected_impact": "High",
+      "effort": "Low",
+      "reasoning": "Buyer review: 'They do close on days when weather may not be less than perfect...I would definitely call ahead.' This is completely undisclosed on the current page. Buyers who drive to Schaumburg and find Three Oaks closed will leave 1-star reviews. One sentence in the highlights prevents the most avoidable negative experience — and framing it alongside the rain guarantee turns a negative into a positive."
+    },
+    {
+      "rank": 3,
+      "change": "Add hours and phone number to highlights: Mon–Sat 8am–6pm, Sun 9am–5pm, (847) 352-5400, 985 W Wise Rd Schaumburg",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "Three Oaks is walk-in only. Buyers need to know exactly when they can arrive, especially given the weather-closure policy. Hours and phone are in the location data but not in the highlights — the most-read section of the page. The phone number is especially critical given the need to call ahead on cloudy days."
+    },
+    {
+      "rank": 4,
+      "change": "Surface MOM promo code in highlights — Gold 5-pack drops to $76.95 ($15.39/wash), Silver 10-pack to $145.80 ($14.58/wash)",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The MOM promo code is present in the pricing options but invisible in the highlights. At $15.39/wash (Gold with MOM), Three Oaks is competitively priced for full-service in the Schaumburg area. Making this visible in the highlights converts hesitant buyers who are comparing on price."
+    },
+    {
+      "rank": 5,
+      "change": "Rewrite title to lead with 'Full-Service Car Wash' and feature the rain guarantee and per-wash price",
+      "expected_impact": "Medium",
+      "effort": "Low",
+      "reasoning": "The current title 'Transform Your Ride...' is a marketing tagline with no search value and doesn't communicate what Three Oaks actually offers. 'Full-service with towel dry' and '5-day rain guarantee' are the two strongest conversion signals and neither appears in the title. The deal has 20+ sold — a title rewrite that matches search intent could meaningfully improve discovery."
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "url": "https://www.groupon.com/deals/american-beauty-institute-5-1?redemptionLocationId=e65a00e0-4780-b06a-747e-013a914fcdb4",
+  "final_url": "https://www.groupon.com/deals/american-beauty-institute-5-1?redemptionLocationId=e65a00e0-4780-b06a-747e-013a914fcdb4",
+  "slug": "american-beauty-institute-5-1",
+  "scraped_at": "2026-05-08T19:54:10Z",
+  "title": "Relax and Unwind with American Beauty Institute's Mani, Pedi, or a Combo Experience (Up to 37% Off)",
+  "subtitle": "",
+  "seo_title": "American Beauty Institute - From $9.45 - San Diego | Groupon",
+  "deal_url": "https://www.groupon.com/deals/american-beauty-institute-5-1",
+  "merchant_name": "American Beauty Institute",
+  "merchant_website": "https://americanbeautyinst.org/",
+  "merchant_rating": 4.14,
+  "merchant_review_total": 657,
+  "category_path": [
+    "Local",
+    "Beauty And Spas",
+    "Nail Salons",
+    "Mani Pedi",
+    "Salons",
+    "V Nail Salons"
+  ],
+  "breadcrumbs": [
+    "local",
+    "beauty-and-spas",
+    "nail-salons",
+    "mani-pedi"
+  ],
+  "badges": [],
+  "flags": {
+    "__typename": "DealFlags",
+    "isLocalDeal": true,
+    "isGoodsDeal": false,
+    "isGiftable": true,
+    "isTravelDeal": false,
+    "isGetawaysDeal": false,
+    "isGetawaysBookableDeal": false,
+    "isCoupon": false,
+    "isClo": false,
+    "isG1G2": true,
+    "isGlive": false,
+    "is3Pip": false,
+    "isHotelDeal": false,
+    "isGrouponGiftCard": false,
+    "isUITreatmentEmpty": false,
+    "isMerchantNameInTitle": false,
+    "isBookable": false,
+    "isEnterpriseDeal": false,
+    "isTopRatedDeal": false
+  },
+  "groupon_rating": "4.1",
+  "sold_quantity_message": "360+",
+  "pricing_options": [
+    {
+      "id": "00ed3ef7-a850-47b6-9ec1-47b48fe41cf7",
+      "title": "1 Manicure",
+      "deal_price": 10.5,
+      "original_price": 15.0,
+      "discount_pct": 37.0,
+      "discount_label": "-37%",
+      "savings": 4.5,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "40+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $1.05 Off Ends 5/8",
+        "price": 9.45,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 8.51,
+      "promo_message": "Extra $0.94 off",
+      "address": "4625 Convoy Street, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/american-beauty-institute-5-1/confirmation?pledge_id=00ed3ef7-a850-47b6-9ec1-47b48fe41cf7"
+    },
+    {
+      "id": "e03fbb0b-d670-436b-9afb-53c5c41cde51",
+      "title": "1 Pedicure",
+      "deal_price": 13.3,
+      "original_price": 19.0,
+      "discount_pct": 37.0,
+      "discount_label": "-37%",
+      "savings": 5.7,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "110+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $1.33 Off Ends 5/8",
+        "price": 11.97,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 10.77,
+      "promo_message": "Extra $1.2 off",
+      "address": "4625 Convoy Street, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/american-beauty-institute-5-1/confirmation?pledge_id=e03fbb0b-d670-436b-9afb-53c5c41cde51"
+    },
+    {
+      "id": "d7ce3f57-5acf-4908-8693-a3bba0b1fc64",
+      "title": "1 Manicure + Pedicure",
+      "deal_price": 23.8,
+      "original_price": 34.0,
+      "discount_pct": 37.0,
+      "discount_label": "-37%",
+      "savings": 10.2,
+      "currency": "USD",
+      "is_sold_out": false,
+      "sold_quantity_message": "210+",
+      "expires_at": "2026-08-06T00:00:00Z",
+      "limited_sale": {
+        "label": "Extra $2.38 Off Ends 5/8",
+        "price": 21.42,
+        "ends_at": "2026-05-09T06:59:59Z"
+      },
+      "promo_code": "RELAX",
+      "promo_price": 19.28,
+      "promo_message": "Extra $2.14 off",
+      "address": "4625 Convoy Street, San Diego, CA US",
+      "buy_url": "https://www.groupon.com/deals/american-beauty-institute-5-1/confirmation?pledge_id=d7ce3f57-5acf-4908-8693-a3bba0b1fc64"
+    }
+  ],
+  "highlights": [
+    "All services are performed by a supervised student",
+    "Service does not include polish",
+    "Add-ons available: Hand Polish: $3 Pedi Polish: $3 Gel Polish: $6",
+    "Hand Polish: $3",
+    "Pedi Polish: $3",
+    "Gel Polish: $6",
+    "Hours: Wednesday to Friday, 6:00 PM – 10:00 PM.",
+    "Customers must call or text in advance to schedule an appointment prior to visiting; walk-ins are not permitted.",
+    "Same-day appointments only",
+    "Tips are not included in Groupon; please bring cash tips for students"
+  ],
+  "fine_print": [
+    "Redemption & Booking Appointment/Reservation required. Merchant contact information will be available for you after purchase in your voucher. Customers must call or text in advance to schedule an appointment prior to visiting; walk-ins are not permitted. Valid Working ?Hours: Wednesday to Friday, 6:00 PM – 10:00 PM.",
+    "Appointment/Reservation required. Merchant contact information will be available for you after purchase in your voucher. Customers must call or text in advance to schedule an appointment prior to visiting; walk-ins are not permitted. Valid Working ?Hours: Wednesday to Friday, 6:00 PM – 10:00 PM.",
+    "Terms & Conditions Not valid with other offers or promotions. May be repurchased every 30 days. Limit 3 per person.",
+    "Not valid with other offers or promotions.",
+    "May be repurchased every 30 days.",
+    "Limit 3 per person.",
+    "Legal Disclosures Promotional value expires 90 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+    "Promotional value expires 90 days after purchase. Amount paid never expires.",
+    "Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services.",
+    "Learn about Strike-Through Pricing and Savings"
+  ],
+  "fine_print_raw": "Redemption & Booking Appointment/Reservation required. Merchant contact information will be available for you after purchase in your voucher. Customers must call or text in advance to schedule an appointment prior to visiting; walk-ins are not permitted. Valid Working ?Hours: Wednesday to Friday, 6:00 PM – 10:00 PM. Terms & Conditions Not valid with other offers or promotions. May be repurchased every 30 days. Limit 3 per person. Legal Disclosures Promotional value expires 90 days after purchase. Amount paid never expires. Merchant is solely responsible to purchasers for the care and quality of the advertised goods and services. Learn about Strike-Through Pricing and Savings",
+  "faqs": [
+    {
+      "__ref": "FaqItem:b3be3d07-7eca-450f-9d96-696e401d9212"
+    },
+    {
+      "__ref": "FaqItem:89019d82-d8f3-48a2-9d83-c2c91add8738"
+    },
+    {
+      "__ref": "FaqItem:abb2609e-b738-4e65-9a6d-b0924a0f337c"
+    },
+    {
+      "__ref": "FaqItem:1843e589-b12d-48dc-8de1-215c0d15b471"
+    },
+    {
+      "__ref": "FaqItem:f7bc3166-8ddb-4956-83f3-17b51cb5c352"
+    },
+    {
+      "__ref": "FaqItem:aa12bf10-38b4-4a0b-908b-7db5af76bc52"
+    }
+  ],
+  "reviews": {
+    "total": 657,
+    "rating": "4.1",
+    "distribution": {
+      "_5": {
+        "count": 439,
+        "percentage": 67
+      },
+      "_4": {
+        "count": 65,
+        "percentage": 10
+      },
+      "_3": {
+        "count": 46,
+        "percentage": 7
+      },
+      "_2": {
+        "count": 22,
+        "percentage": 3
+      },
+      "_1": {
+        "count": 85,
+        "percentage": 13
+      }
+    },
+    "samples": [
+      {
+        "id": "f956e92a-3b27-11f1-a2ad-42010ab7caaf",
+        "rating": 5,
+        "text": "Excellent pedicure by Kayla.",
+        "created_at": "2026-04-18T13:10:29.849Z",
+        "author": "Guest",
+        "has_media": false
+      },
+      {
+        "id": "6a625c58-1373-11f1-9dbf-42010ab7caaf",
+        "rating": 5,
+        "text": "Jenna was wonderful - engaging and did an excellent job on my facial. Will definitely be back!",
+        "created_at": "2026-02-27T00:29:45.250Z",
+        "author": "Gloria",
+        "has_media": false
+      },
+      {
+        "id": "206342c0-0edc-11f1-9620-42010ab7caaf",
+        "rating": 5,
+        "text": "Just get there early. Parking is limited.",
+        "created_at": "2026-02-21T04:16:42.459Z",
+        "author": "Johnny",
+        "has_media": false
+      },
+      {
+        "id": "3566b6fe-f21f-11f0-92e2-42010ab7cae4",
+        "rating": 5,
+        "text": "The staff was very kind and observed the students doing the manicure . The student did a great job and took pride in her work accepting instructor feedback graciously",
+        "created_at": "2026-01-15T14:33:50.265Z",
+        "author": "Kathleen",
+        "has_media": false
+      },
+      {
+        "id": "abc66454-efc5-11f0-9fed-42010ab7cae4",
+        "rating": 5,
+        "text": "The students did a great job, and the price was reasonable",
+        "created_at": "2026-01-12T14:47:52.018Z",
+        "author": "Sharmistha",
+        "has_media": false
+      }
+    ]
+  },
+  "deal_images": [
+    {
+      "url": "https://img.grouponcdn.com/deal/32wrFwku9XXEPk2jM2JQ4r7BaAXp/32-2048x1229/v1/t600x362.webp",
+      "large_url": "https://img.grouponcdn.com/deal/32wrFwku9XXEPk2jM2JQ4r7BaAXp/32-2048x1229/v1/t2100x1260.webp",
+      "thumb_url": "https://img.grouponcdn.com/deal/32wrFwku9XXEPk2jM2JQ4r7BaAXp/32-2048x1229/v1/sc100x100.webp"
+    }
+  ],
+  "videos": [],
+  "location": {
+    "name": "Kearny Mesa",
+    "address": "4625 Convoy Street, San Diego",
+    "street": "4625 Convoy Street",
+    "city": "Kearny Mesa",
+    "state": "CA",
+    "country": "US",
+    "lat": 32.8244363,
+    "lng": -117.1543067,
+    "phone": "+18585601088",
+    "website": "https://americanbeautyinst.org/",
+    "google_place_id": null,
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=32.8244363,-117.1543067",
+    "distance": "1.7K mi",
+    "open_hours": [],
+    "amenities": []
+  },
+  "urgency": {
+    "text": "60+ viewed today",
+    "count": 60,
+    "type": "DAILY_VIEWS"
+  },
+  "amenities": [],
+  "ends_at": "2050-01-08T07:59:59Z",
+  "show_groupon_guarantee": false,
+  "is_top_rated": false,
+  "is_giftable": true,
+  "seo": {
+    "page_title": "American Beauty Institute - From $9.45 - San Diego | Groupon",
+    "meta_description": "Relax and Unwind with American Beauty Institute's Mani, Pedi, or a Combo Experience (Up to 37% Off)",
+    "meta_keywords": "",
+    "og_title": "",
+    "og_description": "",
+    "og_image": "https://img.grouponcdn.com/deal/32wrFwku9XXEPk2jM2JQ4r7BaAXp/32-2048x1229/v1/t2100x1260.webp",
+    "canonical": "https://www.groupon.com/deals/american-beauty-institute-5-1",
+    "h1": [
+      "Relax and Unwind with American Beauty Institute's Mani, Pedi, or a Combo Experience (Up to 37% Off)"
+    ],
+    "h2": [
+      "1 Manicure",
+      "1 Pedicure",
+      "1 Manicure + Pedicure",
+      "Need To Know Info",
+      "Frequently Asked Questions",
+      "About American Beauty Institute",
+      "Where To Redeem",
+      "Customer Photos & Videos",
+      "Customer Reviews",
+      "Explore more",
+      "Nearby deals",
+      "Related deals",
+      "Similar deals",
+      "Recommended deals"
+    ],
+    "h3": [
+      "Redemption & Booking",
+      "Terms & Conditions",
+      "Legal Disclosures",
+      "What deal options are available for the Treat Yourself with a Mani-Pedi Experience at American Beauty Institute?",
+      "Who performs the nail services at American Beauty Institute?",
+      "How long should I expect the Treat Yourself with a Mani-Pedi Experience to take?",
+      "Where is the American Beauty Institute located in San Diego, CA?",
+      "What types of services does American Beauty Institute offer beyond the Treat Yourself with a Mani-Pedi Experience?",
+      "Kearny Mesa",
+      "Ultimate Hair Refresh: Keratin Treatment with Haircut",
+      "Single or Two Blowouts with Deep Conditioning Treatments",
+      "Up to 46% Off on Beauty School Classes at American Beauty Institute",
+      "Up to 19% Off on Salon - Men's Haircut / Barber at American Beauty Institute",
+      "One Men's Haircut",
+      "$6 Off One Pedicure at American Beauty Institute",
+      "Unlock Your Glam with American Beauty Institute: Women's Haircut & More! (Up to 66% Off)",
+      "$13.50 Off Custom Facial at American Beauty Institute",
+      "Up to 52% Off on Salon-Shellac/No-Chip Mani at Nails by Allana",
+      "Treat Yourself with 1 or 2 No-Chip Manicure, Full Set Acrylic or Gel X",
+      "$6 Off One Pedicure at American Beauty Institute",
+      "Up to 19% Off on Salon - Men's Haircut / Barber at American Beauty Institute",
+      "Ultimate Hair Refresh: Keratin Treatment with Haircut",
+      "Unlock Your Glam with American Beauty Institute: Women's Haircut & More! (Up to 66% Off)",
+      "$13.50 Off Custom Facial at American Beauty Institute",
+      "One Men's Haircut",
+      "Nail Day at Heavenly Massage — Manicure, Pedicure & Aromatherapy",
+      "Up to 42% Off on Nail Salon - Mani-Pedi at Artis Nail and Spa Inc",
+      "Refresh Your Style with No Chip Manicure and/or No Chip Pedicure",
+      "Spa Pedicure, Gel X Manicure or Gel Mani & Spa Pedi Combo",
+      "Rejuvenate With a Manicure, Pedicure, Massage & Scrub",
+      "Pedicure, No Chip Manicure, Gel X Manicure Extended Nails/Spa Pedicure",
+      "Up to 47% Off on Mani-Pedi at The Nail House On Clybourn",
+      "Up to 55% Off on Nail Salon - Mani-Pedi at Casa Glam Spa",
+      "Get Nail Salon - Pedicure Service",
+      "Treat Yourself to One Classic or Gel Manicure or/and Pedicure Sessions",
+      "Pamper Yourself with One Spa Manicure, Pedicure or Both",
+      "No Chip and Classic Mani Pedi Services for First Time Guests",
+      "Full Spa Day at Heavenly Massage —Massage, Facial & Nail Care Packages",
+      "Couples Massage or Manicure & Pedicure, Facial, or More",
+      "Pamper Yourself with Massage, Facial & Manicure at Tamor Wellness Spa",
+      "Up to 56% Off on Spray Tanning at Celebrity Skin",
+      "Sparkle and Shine: One or Two No-Chip Manicures at Hollywood Nail Bar",
+      "Transform your Look with Eyebrow Lamination with Tint and Shaping",
+      "Get a Sun-Kissed Look with Airbrush Spray Tanning Options",
+      "Manicure and Pedicure Combo with Collagen Mask, Reflexology & More",
+      "Luxury Spa Day w/ Massage, Facial, Manicure or Pedicure & Champagne",
+      "Get a no-chip manicure and pedicure or deep tissue massage",
+      "Elevate Your Nails: Select Nail Spa & Boutique's Dip Powder and No-Chip Manicures or Gel Full Set- Up to 20% Off",
+      "Get a Customized Airbrush Spray Tan for a Radiant Glow"
+    ]
+  },
+  "schema_markup": {
+    "breadcrumbs": [
+      "Local",
+      "Beauty & Spas",
+      "Nail Salons",
+      "Mani Pedis"
+    ]
+  },
+  "page_tech": {
+    "html_size_bytes": 1782519,
+    "script_count": 159,
+    "stylesheet_count": 3,
+    "image_tag_count": 53,
+    "has_next_data": true,
+    "has_json_ld": true,
+    "json_ld_types": [
+      "WebSite",
+      "Organization",
+      "NailSalon",
+      "ProductGroup",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
+  }
+}
